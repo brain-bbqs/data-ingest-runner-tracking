@@ -1,0 +1,14 @@
+{
+  "force_overwrite": true,
+  "image": "docker://ghcr.io/brain-bbqs/suthana-seeber-2024-r61mh135106-ingest@sha256:ef4c27d897a70a7e2866fe189d9e7104493ef901081fdb1087bc0f32b00352a6",
+  "incoming_dandiset_id": "000530",
+  "project": "suthana/seeber-2024",
+  "script_path": "labs/suthana/seeber-2024/code/seeber_2024_group_subject_to_nwb.py",
+  "script_sha256": "71856c83c83cbfef5c5cd251aa415f2a4cce660749cb29188033fe1161a121a3",
+  "sessions": [
+    "Seeber_etal_2024_data_code"
+  ],
+  "standardized_dandiset_id": "000531",
+  "step": "convert",
+  "task_force_commit": "b22fb7a928baea72bac2c02ff012fa07d634c976"
+}
