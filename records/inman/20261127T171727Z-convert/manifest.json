@@ -1,0 +1,26 @@
+{
+  "command": [
+    "python3",
+    "-m",
+    "labs.inman.code.batch_convert",
+    "--input",
+    "/mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000519",
+    "--output",
+    "/mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-standardized/000638",
+    "--config",
+    "/mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/inman/code/config.yaml",
+    "--overwrite"
+  ],
+  "exit_code": 0,
+  "finished_at": "2026-11-27T17:17:52+00:00",
+  "removed": [],
+  "root": "/mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-standardized/000638",
+  "started_at": "2026-11-27T17:17:45+00:00",
+  "written": [
+    {
+      "path": "sub-3/sub-3_ses-walk1_behavior+ecephys.nwb",
+      "sha256": "a64fab44e22b7eb3d8c64ff6a3a59cc6739422ef1eb69ee5406eae72ecc2a73c",
+      "size": 44735582
+    }
+  ]
+}
