@@ -5,7 +5,7 @@
 	image = envs/dandi-cli.sif
 	cmdexec = duct --fail-time 0 apptainer exec --cleanenv {img} {cmd}
 [datalad "containers.kemere-r34da059514-ingest"]
-	updateurl = docker://ghcr.io/brain-bbqs/kemere-r34da059514-ingest@sha256:97cfbf6633bf834bdf15fd77a7049af4674e851b8e96fcce012ccfb35cabda01
+	updateurl = docker://ghcr.io/brain-bbqs/kemere-r34da059514-ingest@sha256:f6043239b269d8c393334630d03890a10cdcccba0bcdae2a8a3321b977f8ddc9
 	image = envs/kemere-r34da059514-ingest.sif
 	cmdexec = duct --fail-time 0 apptainer exec --cleanenv {img} {cmd}
 [datalad "containers.shepherd-r34da059723-ingest"]
