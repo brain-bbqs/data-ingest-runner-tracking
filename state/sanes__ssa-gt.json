@@ -1,0 +1,392 @@
+{
+  "converted_sessions": {
+    "experiment_280": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_280",
+      "uploaded": true
+    },
+    "experiment_281": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_281",
+      "uploaded": true
+    },
+    "experiment_282": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_282",
+      "uploaded": true
+    },
+    "experiment_283": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_283",
+      "uploaded": true
+    },
+    "experiment_284": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_284",
+      "uploaded": true
+    },
+    "experiment_285": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_285",
+      "uploaded": true
+    },
+    "experiment_286": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_286",
+      "uploaded": true
+    },
+    "experiment_287": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_287",
+      "uploaded": true
+    },
+    "experiment_288": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_288",
+      "uploaded": true
+    },
+    "experiment_308": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_308",
+      "uploaded": true
+    },
+    "experiment_309": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_309",
+      "uploaded": true
+    },
+    "experiment_310": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_310",
+      "uploaded": true
+    },
+    "experiment_311": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_311",
+      "uploaded": true
+    },
+    "experiment_312": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_312",
+      "uploaded": true
+    },
+    "experiment_313": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_313",
+      "uploaded": true
+    },
+    "experiment_314": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_314",
+      "uploaded": true
+    },
+    "experiment_315": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_315",
+      "uploaded": true
+    },
+    "experiment_316": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_316",
+      "uploaded": true
+    },
+    "experiment_317": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_317",
+      "uploaded": true
+    },
+    "experiment_318": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_318",
+      "uploaded": true
+    },
+    "experiment_319": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_319",
+      "uploaded": true
+    },
+    "experiment_320": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_320",
+      "uploaded": true
+    },
+    "experiment_321": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_321",
+      "uploaded": true
+    },
+    "experiment_345": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_345",
+      "uploaded": true
+    },
+    "experiment_346": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_346",
+      "uploaded": true
+    },
+    "experiment_347": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_347",
+      "uploaded": true
+    },
+    "experiment_348": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_348",
+      "uploaded": true
+    },
+    "experiment_349": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_349",
+      "uploaded": true
+    },
+    "experiment_350": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_350",
+      "uploaded": true
+    },
+    "experiment_351": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_351",
+      "uploaded": true
+    },
+    "experiment_384": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_384",
+      "uploaded": true
+    },
+    "experiment_385": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_385",
+      "uploaded": true
+    },
+    "experiment_387": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_387",
+      "uploaded": true
+    },
+    "experiment_388": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_388",
+      "uploaded": true
+    },
+    "experiment_389": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_389",
+      "uploaded": true
+    },
+    "experiment_395": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_395",
+      "uploaded": true
+    },
+    "experiment_396": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_396",
+      "uploaded": true
+    },
+    "experiment_398": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_398",
+      "uploaded": true
+    },
+    "experiment_400": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_400",
+      "uploaded": true
+    },
+    "experiment_401": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_401",
+      "uploaded": true
+    },
+    "experiment_402": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_402",
+      "uploaded": true
+    },
+    "experiment_403": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_403",
+      "uploaded": true
+    },
+    "experiment_404": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_404",
+      "uploaded": true
+    },
+    "experiment_405": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_405",
+      "uploaded": true
+    },
+    "experiment_408": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_408",
+      "uploaded": true
+    },
+    "experiment_411": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_411",
+      "uploaded": true
+    },
+    "experiment_412": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_412",
+      "uploaded": true
+    },
+    "experiment_413": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_413",
+      "uploaded": true
+    },
+    "experiment_414": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_414",
+      "uploaded": true
+    },
+    "experiment_416": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_416",
+      "uploaded": true
+    },
+    "experiment_417": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_417",
+      "uploaded": true
+    },
+    "experiment_420": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_420",
+      "uploaded": true
+    },
+    "experiment_422": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_422",
+      "uploaded": true
+    },
+    "experiment_423": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_423",
+      "uploaded": true
+    },
+    "experiment_426": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_426",
+      "uploaded": true
+    },
+    "experiment_433": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_433",
+      "uploaded": true
+    },
+    "experiment_436": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_436",
+      "uploaded": true
+    },
+    "experiment_437": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_437",
+      "uploaded": true
+    },
+    "experiment_438": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_438",
+      "uploaded": true
+    },
+    "experiment_439": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_439",
+      "uploaded": true
+    },
+    "experiment_442": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_442",
+      "uploaded": true
+    },
+    "experiment_443": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_443",
+      "uploaded": true
+    },
+    "experiment_444": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_444",
+      "uploaded": true
+    },
+    "experiment_445": {
+      "converted_at": null,
+      "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+      "source_path": "sourcedata/raw/ssa_gt_data/experiment_445",
+      "uploaded": true
+    }
+  },
+  "last_run_at": null,
+  "script_sha256": "b3d4ec24461f7bed87646663fed5454e83468e7fa088c966738b160389eb8551",
+  "unconverted": {},
+  "upload_pending": false
+}
