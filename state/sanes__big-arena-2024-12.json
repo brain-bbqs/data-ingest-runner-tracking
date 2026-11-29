@@ -33,6 +33,11 @@
       "kind": "pending",
       "reason": "Timing conflict for audio duration 000: measured 359.948s, expected 360s"
     },
+    "experiment_116": {
+      "fingerprint": "e0a2da44bea10595ca65d576d043bc081ec0192d6dfc9a6b241c7fb6c99b44f0",
+      "kind": "pending",
+      "reason": "Invalid or duplicate sync.csv filename: channel_0_0"
+    },
     "experiment_97": {
       "fingerprint": "c2f0069a02c6a17bea5b462fefdf91433d37792e92e73f56fbcb992e25b5bed5",
       "kind": "pending",
