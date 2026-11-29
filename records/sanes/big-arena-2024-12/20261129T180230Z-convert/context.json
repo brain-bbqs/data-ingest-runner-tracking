@@ -1,0 +1,17 @@
+{
+  "downloaded": [
+    "sourcedata/raw/experiment_114/"
+  ],
+  "force_overwrite": false,
+  "image": "docker://ghcr.io/brain-bbqs/sanes-r34da059513-ingest@sha256:2b413fd9b8d360a4bca7773a38e880ecd798c91cb8ed81588c5997ef9df0af60",
+  "incoming_dandiset_id": "000601",
+  "project": "sanes/big-arena-2024-12",
+  "script_path": "labs/sanes/code/_sanes_to_nwb.py",
+  "script_sha256": "9f99903b1204c155f2ac68615dd85ca7ee65a2c38ba07d090f00d3e9607a0c83",
+  "sessions": [
+    "experiment_114"
+  ],
+  "standardized_dandiset_id": "000629",
+  "step": "convert",
+  "task_force_commit": "f28213dc8d6a9a357cb7a88fa806b79759d91a8f"
+}
