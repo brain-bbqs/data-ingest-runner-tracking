@@ -32,6 +32,11 @@
       "fingerprint": "fcbe68a5ddda6d8ff89e92b076934909805238625ce5a7f29ba617b082613638",
       "kind": "pending",
       "reason": "Timing conflict for audio duration 000: measured 359.948s, expected 360s"
+    },
+    "experiment_99": {
+      "fingerprint": "fff6c4057e9fbe9d18b16ee20b1e0aa5094be67ca930f2825b8bbfdd11554f5f",
+      "kind": "pending",
+      "reason": "Missing manifest media: /mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000601/sourcedata/raw/experiment_99/concatenated_data_cam_mic_sync/video_underground_003.mp4"
     }
   },
   "upload_pending": false
