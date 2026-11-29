@@ -33,6 +33,11 @@
       "kind": "pending",
       "reason": "Timing conflict for audio duration 000: measured 359.948s, expected 360s"
     },
+    "experiment_97": {
+      "fingerprint": "c2f0069a02c6a17bea5b462fefdf91433d37792e92e73f56fbcb992e25b5bed5",
+      "kind": "pending",
+      "reason": "Missing manifest media: /mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000601/sourcedata/raw/experiment_97/concatenated_data_cam_mic_sync/video_underground_006.mp4"
+    },
     "experiment_98": {
       "fingerprint": "c85676d9a6848ee8717e69b998a3682c705fb946d4a52c8d142b9af58fc9f938",
       "kind": "pending",
