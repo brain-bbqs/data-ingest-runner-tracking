@@ -1,0 +1,14 @@
+{
+  "converted_sessions": {
+    "Suthana-R61MH135106_In-Lab": {
+      "converted_at": null,
+      "script_sha256": "b3a5dd74b11b98ef3d3693c1cac5288e2bead4a3e9fac13199669a9c2f22a178",
+      "source_path": "sourcedata/raw/Suthana-R61MH135106_In-Lab",
+      "uploaded": true
+    }
+  },
+  "last_run_at": null,
+  "script_sha256": "b3a5dd74b11b98ef3d3693c1cac5288e2bead4a3e9fac13199669a9c2f22a178",
+  "unconverted": {},
+  "upload_pending": false
+}
