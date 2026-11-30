@@ -1,0 +1,14 @@
+{
+  "converted_sessions": {
+    "Seeber_etal_2024_data_code": {
+      "converted_at": null,
+      "script_sha256": "71856c83c83cbfef5c5cd251aa415f2a4cce660749cb29188033fe1161a121a3",
+      "source_path": "sourcedata/raw/Seeber_etal_2024_data_code",
+      "uploaded": true
+    }
+  },
+  "last_run_at": null,
+  "script_sha256": "71856c83c83cbfef5c5cd251aa415f2a4cce660749cb29188033fe1161a121a3",
+  "unconverted": {},
+  "upload_pending": false
+}
