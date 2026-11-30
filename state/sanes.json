@@ -1,0 +1,14 @@
+{
+  "converted_sessions": {
+    "experiment_135": {
+      "converted_at": null,
+      "script_sha256": "ba225e28575f4861cc4b6883343e3d2ae12d1df77bee68f8c070a2e29e17d383",
+      "source_path": "sourcedata/raw/experiment_135",
+      "uploaded": true
+    }
+  },
+  "last_run_at": null,
+  "script_sha256": "ba225e28575f4861cc4b6883343e3d2ae12d1df77bee68f8c070a2e29e17d383",
+  "unconverted": {},
+  "upload_pending": false
+}
