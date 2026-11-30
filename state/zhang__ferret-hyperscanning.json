@@ -645,6 +645,12 @@
   },
   "last_run_at": null,
   "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
-  "unconverted": {},
+  "unconverted": {
+    "0236HS3_0237HS4_20260401_130419.rec": {
+      "fingerprint": "039cab3c695c7cfb78792e3fc42baea9dc2ed4e767e0ebeb3882aaf7ac81dee6",
+      "kind": "pending",
+      "reason": "no merged ephys file at /mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.01.2026/0236HS3_0237HS4_20260401_130419.rec/0236HS3/0236HS3_0237HS4_20260401_130419_0236HS3_merged.rec, /mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.01.2026/0236HS3_0237HS4_20260401_130419.rec/0237HS4/0236HS3_0237HS4_20260401_130419_0237HS4_merged.rec"
+    }
+  },
   "upload_pending": false
 }
