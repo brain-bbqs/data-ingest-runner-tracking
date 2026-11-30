@@ -1,5 +1,11 @@
 {
   "converted_sessions": {
+    "10072022133702": {
+      "converted_at": "2026-11-30T11:59:32+00:00",
+      "script_sha256": "65cd632eb48b63a577e62fdf6964f231b5708274d46f68dcd4393b83df3b71cd",
+      "source_path": "sourcedata/raw/luc3d/SLAP-2M/sessions/2022-10-07/10072022133702",
+      "uploaded": false
+    },
     "10072022134804": {
       "converted_at": "2026-11-30T11:56:54+00:00",
       "script_sha256": "65cd632eb48b63a577e62fdf6964f231b5708274d46f68dcd4393b83df3b71cd",
@@ -391,8 +397,8 @@
       "uploaded": true
     }
   },
-  "last_run_at": "2026-11-30T11:56:54+00:00",
+  "last_run_at": "2026-11-30T11:59:32+00:00",
   "script_sha256": "65cd632eb48b63a577e62fdf6964f231b5708274d46f68dcd4393b83df3b71cd",
   "unconverted": {},
-  "upload_pending": false
+  "upload_pending": true
 }
