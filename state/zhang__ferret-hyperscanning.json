@@ -1,0 +1,650 @@
+{
+  "converted_sessions": {
+    "02355HS6_0236HS5_20260408_134217.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/04.08.2026/02355HS6_0236HS5_20260408_134217.rec",
+      "uploaded": true
+    },
+    "0235HS3_0236HS4_20260309_165419.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.09.2026/0235HS3_0236HS4_20260309_165419.rec",
+      "uploaded": true
+    },
+    "0235HS3_0237HS4_20260313_102520.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.13.2026/0235HS3_0237HS4_20260313_102520.rec",
+      "uploaded": true
+    },
+    "0235HS3_0237HS4_20260319_105012.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.19.2026/Session1/0235HS3_0237HS4_20260319_105012.rec",
+      "uploaded": true
+    },
+    "0235HS3_0237HS4_20260319_154244.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.19.2026/Session2/0235HS3_0237HS4_20260319_154244.rec",
+      "uploaded": true
+    },
+    "0235HS3_0237HS4_20260320_102109.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.20.2026/0235HS3_0237HS4_20260320_102109.rec",
+      "uploaded": true
+    },
+    "0235HS3_0237HS4_20260325_124806.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.25.2026/0235HS3_0237HS4_20260325_124806.rec",
+      "uploaded": true
+    },
+    "0235HS3_0237HS4_20260326_151316.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.26.2026/0235HS3_0237HS4_20260326_151316.rec",
+      "uploaded": true
+    },
+    "0235HS3_0237HS4_20260327_153625.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.27.2026/0235HS3_0237HS4_20260327_153625.rec",
+      "uploaded": true
+    },
+    "0235HS3_0237HS4_20260330_150816.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.30.2026/0235HS3_0237HS4_20260330_150816.rec",
+      "uploaded": true
+    },
+    "0235HS3_0237HS4_Session1_20260308_142653.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.08.2026/0235HS3_0237HS4_Session1_20260308_142653.rec",
+      "uploaded": true
+    },
+    "0235HS3_0237HS4_sess1_20260318_111532.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.18.2026/0235HS3_0237HS4_sess1_20260318_111532.rec",
+      "uploaded": true
+    },
+    "0235HS4_0236HS3_20260308_164051.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.08.2026/0235HS4_0236HS3_20260308_164051.rec",
+      "uploaded": true
+    },
+    "0235HS4_0236HS3_20260310_114913.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.10.2026/0235HS4_0236HS3_20260310_114913.rec",
+      "uploaded": true
+    },
+    "0235HS4_0236HS3_20260313_114931.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.13.2026/0235HS4_0236HS3_20260313_114931.rec",
+      "uploaded": true
+    },
+    "0235HS4_0236HS3_20260316_163942.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.16.2026/0235HS4_0236HS3_20260316_163942.rec",
+      "uploaded": true
+    },
+    "0235HS4_0236HS3_20260317_153709.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.17.2026/0235HS4_0236HS3_20260317_153709.rec",
+      "uploaded": true
+    },
+    "0235HS4_0236HS3_20260319_130321.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.19.2026/0235HS4_0236HS3_20260319_130321.rec",
+      "uploaded": true
+    },
+    "0235HS4_0236HS3_20260320_121930.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.20.2026/0235HS4_0236HS3_20260320_121930.rec",
+      "uploaded": true
+    },
+    "0235HS4_0236HS3_20260323_154740.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.23.2026/0235HS4_0236HS3_20260323_154740.rec",
+      "uploaded": true
+    },
+    "0235HS4_0236HS3_20260326_160846.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.26.2026/0235HS4_0236HS3_20260326_160846.rec",
+      "uploaded": true
+    },
+    "0235HS4_0236HS3_20260327_132810.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.27.2026/0235HS4_0236HS3_20260327_132810.rec",
+      "uploaded": true
+    },
+    "0235HS4_0236HS3_20260330_160710.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.30.2026/0235HS4_0236HS3_20260330_160710.rec",
+      "uploaded": true
+    },
+    "0235HS4_0236HS3_20260331_090629.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.31.2026/0235HS4_0236HS3_20260331_090629.rec",
+      "uploaded": true
+    },
+    "0235HS4_0236HS3_Sess1_20260318_102354.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.18.2026/Session1/0235HS4_0236HS3_Sess1_20260318_102354.rec",
+      "uploaded": true
+    },
+    "0235HS4_0236HS3_Session1_20260306_154144.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.06.2026/0235HS4_0236HS3_Session1_20260306_154144.rec",
+      "uploaded": true
+    },
+    "0235HS4_0236HS3_sess2_20260318_152545.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.18.2026/Session2/0235HS4_0236HS3_sess2_20260318_152545.rec",
+      "uploaded": true
+    },
+    "0235HS5_0236HS6_20260416_135624.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/04.16.2026/0235HS5_0236HS6_20260416_135624.rec",
+      "uploaded": true
+    },
+    "0235HS5_0236HS6_20260417_122833.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/04.17.2026/0235HS5_0236HS6_20260417_122833.rec",
+      "uploaded": true
+    },
+    "0235HS5_0236HS6_20260424_144606.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/04.24.2026/0235HS5_0236HS6_20260424_144606.rec",
+      "uploaded": true
+    },
+    "0235HS5_0236HS6_20260428_120159.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/04.28.2026/0235HS5_0236HS6_20260428_120159.rec",
+      "uploaded": true
+    },
+    "0235HS5_0236HS6_20260429_112554.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/04.29.2026/0235HS5_0236HS6_20260429_112554.rec",
+      "uploaded": true
+    },
+    "0235HS5_0236HS6_20260430_144826.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/04.30.2026/0235HS5_0236HS6_20260430_144826.rec",
+      "uploaded": true
+    },
+    "0235HS5_0236HS6_20260501_103824.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/05.01.2026/0235HS5_0236HS6_20260501_103824.rec",
+      "uploaded": true
+    },
+    "0235HS5_0236HS8_Merge20260423_142917.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/04.23.2026/Session_2/0235HS5_0236HS8_Merge20260423_142917.rec",
+      "uploaded": true
+    },
+    "0235HS5_0237HS6_20260401_145148.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.01.2026/0235HS5_0237HS6_20260401_145148.rec",
+      "uploaded": true
+    },
+    "0235HS5_0237HS6_20260402_130232.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.02.2026/0235HS5_0237HS6_20260402_130232.rec",
+      "uploaded": true
+    },
+    "0235HS5_0237HS6_20260409_172216.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.09.2026/0235HS5_0237HS6_20260409_172216.rec",
+      "uploaded": true
+    },
+    "0235HS5_0237HS6_20260410_125035.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.10.2026/0235HS5_0237HS6_20260410_125035.rec",
+      "uploaded": true
+    },
+    "0235HS5_0237HS6_20260423_092353.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.23.2026/Session_1/0235HS5_0237HS6_20260423_092353.rec",
+      "uploaded": true
+    },
+    "0235HS5_0237HS6_20260428_150446.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.28.2026/Session_2/0235HS5_0237HS6_20260428_150446.rec",
+      "uploaded": true
+    },
+    "0235HS5_0237HS6_20260430_104623.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.30.2026/0235HS5_0237HS6_20260430_104623.rec",
+      "uploaded": true
+    },
+    "0235HS5_0237HS6_20260501_142511.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/05.01.2026/0235HS5_0237HS6_20260501_142511.rec",
+      "uploaded": true
+    },
+    "0235HS5_0237HS6_20260507_154953.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/05.07.2026/Session_2/0235HS5_0237HS6_20260507_154953.rec",
+      "uploaded": true
+    },
+    "0235HS5_0237HS6_20260512_153155.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/05.12.2026/0235HS5_0237HS6_20260512_153155.rec",
+      "uploaded": true
+    },
+    "0235HS5_0237HS6_20260513_151008.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/05.13.2026/Session_2/0235HS5_0237HS6_20260513_151008.rec",
+      "uploaded": true
+    },
+    "0235HS5_0237HS6_20260518_130304.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/05.18.2026/0235HS5_0237HS6_20260518_130304.rec",
+      "uploaded": true
+    },
+    "0235HS5_0237HS6_20260519_103735.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/05.19.2026/0235HS5_0237HS6_20260519_103735.rec",
+      "uploaded": true
+    },
+    "0235HS5_0237HS6_20260520_101819.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/05.20.2026/Session_1/0235HS5_0237HS6_20260520_101819.rec",
+      "uploaded": true
+    },
+    "0235HS5_0237HS6_20260521_102105.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/05.21.2026/0235HS5_0237HS6_20260521_102105.rec",
+      "uploaded": true
+    },
+    "0235HS5_0237HS6_20260522_115355.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/05.22.2026/0235HS5_0237HS6_20260522_115355.rec",
+      "uploaded": true
+    },
+    "0235HS6_0236HS5_20260401_155014.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/04.01.2026/0235HS6_0236HS5_20260401_155014.rec",
+      "uploaded": true
+    },
+    "0235HS6_0236HS5_20260409_151033.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/04.09.2026/0235HS6_0236HS5_20260409_151033.rec",
+      "uploaded": true
+    },
+    "0235HS6_0236HS5_20260414_145344.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/04.14.2026/0235HS6_0236HS5_20260414_145344.rec",
+      "uploaded": true
+    },
+    "0235HS6_0237HS6_20260425_132118.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.25.2026/0235HS6_0237HS6_20260425_132118.rec",
+      "uploaded": true
+    },
+    "0235HS6_0237HS8_20260515_145341.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/05.15.2026/0235HS6_0237HS8_20260515_145341.rec",
+      "uploaded": true
+    },
+    "0235HS6_0237HS8_20260520_132059.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/05.20.2026/Session_2/0235HS6_0237HS8_20260520_132059.rec",
+      "uploaded": true
+    },
+    "0235HS7_0236HS5_20260402_144945.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/04.02.2026/0235HS7_0236HS5_20260402_144945.rec",
+      "uploaded": true
+    },
+    "0235HS7_0236HS6_20260423_123345.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/04.23.2026/Session_1/0235HS7_0236HS6_20260423_123345.rec",
+      "uploaded": true
+    },
+    "0235HS7_0236HS8_20260410_141630.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/04.10.2026/0235HS7_0236HS8_20260410_141630.rec",
+      "uploaded": true
+    },
+    "0235HS7_0236HS8_20260425_144227.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/04.25.2026/0235HS7_0236HS8_20260425_144227.rec",
+      "uploaded": true
+    },
+    "0235HS7_0236HS8_20260507_132947.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/05.07.2026/0235HS7_0236HS8_20260507_132947.rec",
+      "uploaded": true
+    },
+    "0235HS7_0236HS8_20260508_114107.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/05.08.2026/0235HS7_0236HS8_20260508_114107.rec",
+      "uploaded": true
+    },
+    "0235HS7_0237HS8_20260408_143920.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.08.2026/0235HS7_0237HS8_20260408_143920.rec",
+      "uploaded": true
+    },
+    "0235HS7_0237HS8_20260414_164051.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.14.2026/0235HS7_0237HS8_20260414_164051.rec",
+      "uploaded": true
+    },
+    "0235HS7_0237HS8_20260415_164755.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.15.2026/0235HS7_0237HS8_20260415_164755.rec",
+      "uploaded": true
+    },
+    "0235HS7_0237HS8_20260416_112924.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.16.2026/0235HS7_0237HS8_20260416_112924.rec",
+      "uploaded": true
+    },
+    "0235HS7_0237HS8_20260417_134302.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.17.2026/0235HS7_0237HS8_20260417_134302.rec",
+      "uploaded": true
+    },
+    "0235HS7_0237HS8_20260424_132017.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.24.2026/0235HS7_0237HS8_20260424_132017.rec",
+      "uploaded": true
+    },
+    "0235HS7_0237HS8_20260428_105233.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.28.2026/Session_1/0235HS7_0237HS8_20260428_105233.rec",
+      "uploaded": true
+    },
+    "0235HS7_0237HS8_20260429_133224.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.29.2026/0235HS7_0237HS8_20260429_133224.rec",
+      "uploaded": true
+    },
+    "0235HS7_0237HS8_20260507_103040.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/05.07.2026/Session_1/0235HS7_0237HS8_20260507_103040.rec",
+      "uploaded": true
+    },
+    "0235HS7_0237HS8_20260508_160604.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/05.08.2026/0235HS7_0237HS8_20260508_160604.rec",
+      "uploaded": true
+    },
+    "0235HS7_0237HS8_20260513_113552.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/05.13.2026/Session_1/0235HS7_0237HS8_20260513_113552.rec",
+      "uploaded": true
+    },
+    "0235HS8_0237HS7_20260423_171313.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.23.2026/Session_2/0235HS8_0237HS7_20260423_171313.rec",
+      "uploaded": true
+    },
+    "0236HS3_0237HS4_20260313_125809.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.13.2026/0236HS3_0237HS4_20260313_125809.rec",
+      "uploaded": true
+    },
+    "0236HS3_0237HS4_20260316_154046.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.16.2026/0236HS3_0237HS4_20260316_154046.rec",
+      "uploaded": true
+    },
+    "0236HS3_0237HS4_20260317_142954.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.17.2026/0236HS3_0237HS4_20260317_142954.rec",
+      "uploaded": true
+    },
+    "0236HS3_0237HS4_20260319_143327.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.19.2026/0236HS3_0237HS4_20260319_143327.rec",
+      "uploaded": true
+    },
+    "0236HS3_0237HS4_20260320_111100.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.20.2026/0236HS3_0237HS4_20260320_111100.rec",
+      "uploaded": true
+    },
+    "0236HS3_0237HS4_20260324_123138.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.24.2026/0236HS3_0237HS4_20260324_123138.rec",
+      "uploaded": true
+    },
+    "0236HS3_0237HS4_20260326_141014.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.26.2026/0236HS3_0237HS4_20260326_141014.rec",
+      "uploaded": true
+    },
+    "0236HS3_0237HS4_20260327_142403.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.27.2026/0236HS3_0237HS4_20260327_142403.rec",
+      "uploaded": true
+    },
+    "0236HS3_0237HS4_Session1_20260306_114321.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.06.2026/0236HS3_0237HS4_Session1_20260306_114321.rec",
+      "uploaded": true
+    },
+    "0236HS3_0237HS4_Session1_20260308_130347.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.08.2026/0236HS3_0237HS4_Session1_20260308_130347.rec",
+      "uploaded": true
+    },
+    "0236HS3_0237HS4_sess1_20260318_140526.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.18.2026/Session1/0236HS3_0237HS4_sess1_20260318_140526.rec",
+      "uploaded": true
+    },
+    "0236HS3_0237HS4_sess2_20260318_164616.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.18.2026/Session2/0236HS3_0237HS4_sess2_20260318_164616.rec",
+      "uploaded": true
+    },
+    "0236HS5_0237HS6_20260408_155939.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.08.2026/0236HS5_0237HS6_20260408_155939.rec",
+      "uploaded": true
+    },
+    "0236HS5_0237HS6_20260410_151755.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.10.2026/0236HS5_0237HS6_20260410_151755.rec",
+      "uploaded": true
+    },
+    "0236HS5_0237HS6_20260413_160009.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.13.2026/0236HS5_0237HS6_20260413_160009.rec",
+      "uploaded": true
+    },
+    "0236HS5_0237HS6_20260415_120527.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.15.2026/0236HS5_0237HS6_20260415_120527.rec",
+      "uploaded": true
+    },
+    "0236HS5_0237HS6_20260416_100056.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.16.2026/0236HS5_0237HS6_20260416_100056.rec",
+      "uploaded": true
+    },
+    "0236HS5_0237HS6_20260417_150304.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.17.2026/0236HS5_0237HS6_20260417_150304.rec",
+      "uploaded": true
+    },
+    "0236HS5_0237HS6_20260507_115853.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/05.07.2026/0236HS5_0237HS6_20260507_115853.rec",
+      "uploaded": true
+    },
+    "0236HS5_0237HS6_20260508_143352.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/05.08.2026/0236HS5_0237HS6_20260508_143352.rec",
+      "uploaded": true
+    },
+    "0236HS6_0237HS7_20260423_153827.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.23.2026/Session_2/0236HS6_0237HS7_20260423_153827.rec",
+      "uploaded": true
+    },
+    "0236HS6_0237HS8_20260402_164537.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.02.2026/0236HS6_0237HS8_20260402_164537.rec",
+      "uploaded": true
+    },
+    "0236HS7_0237HS8_20260409_162054.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.09.2026/0236HS7_0237HS8_20260409_162054.rec",
+      "uploaded": true
+    },
+    "0236HS7_0237HS8_20260423_103710.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.23.2026/Session_1/0236HS7_0237HS8_20260423_103710.rec",
+      "uploaded": true
+    },
+    "0236HS7_0237HS8_20260424_160756.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.24.2026/0236HS7_0237HS8_20260424_160756.rec",
+      "uploaded": true
+    },
+    "0236HS7_0237HS8_20260425_115534.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.25.2026/0236HS7_0237HS8_20260425_115534.rec",
+      "uploaded": true
+    },
+    "0236HS7_0237HS8_20260428_131255.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.28.2026/Session_1/0236HS7_0237HS8_20260428_131255.rec",
+      "uploaded": true
+    },
+    "0236HS7_0237HS8_20260428_161814.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.28.2026/Session_2/0236HS7_0237HS8_20260428_161814.rec",
+      "uploaded": true
+    },
+    "0236HS7_0237HS8_20260430_121633.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.30.2026/0236HS7_0237HS8_20260430_121633.rec",
+      "uploaded": true
+    },
+    "0236HS7_0237HS8_20260501_123736.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/05.01.2026/0236HS7_0237HS8_20260501_123736.rec",
+      "uploaded": true
+    },
+    "0236HS7_0237HS8_20260512_163836.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/05.12.2026/0236HS7_0237HS8_20260512_163836.rec",
+      "uploaded": true
+    },
+    "0236HS8_0237HS6_20260429_152344.rec": {
+      "converted_at": null,
+      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.29.2026/0236HS8_0237HS6_20260429_152344.rec",
+      "uploaded": true
+    }
+  },
+  "last_run_at": null,
+  "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+  "unconverted": {},
+  "upload_pending": false
+}
