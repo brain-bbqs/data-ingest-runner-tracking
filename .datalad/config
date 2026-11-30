@@ -25,7 +25,7 @@
 	image = envs/suthana-seeber-2024-r61mh135106-ingest.sif
 	cmdexec = duct --fail-time 0 apptainer exec --cleanenv {img} {cmd}
 [datalad "containers.zhang-ferret-hyperscanning-r34da061924-ingest"]
-	updateurl = docker://ghcr.io/brain-bbqs/zhang-ferret-hyperscanning-r34da061924-ingest@sha256:19a19a60fdb2b14adc7c58466371c5e603fe900268731fb159e6f1601ec5ebd5
+	updateurl = docker://ghcr.io/brain-bbqs/zhang-ferret-hyperscanning-r34da061924-ingest@sha256:901e0105dfa7b1221934f4bfce98ff30dbf179945f964f11548e5f35ae59329c
 	image = envs/zhang-ferret-hyperscanning-r34da061924-ingest.sif
 	cmdexec = duct --fail-time 0 apptainer exec --cleanenv {img} {cmd}
 [datalad "containers.inman-r61mh135109-ingest"]
