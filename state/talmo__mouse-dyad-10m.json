@@ -1,5 +1,11 @@
 {
   "converted_sessions": {
+    "20250903_153433": {
+      "converted_at": "2026-11-30T07:05:47+00:00",
+      "script_sha256": "e4a9885a30ba265404a0d4441474cebb3653bae0912dd1f27b1e1628072535ff",
+      "source_path": "sourcedata/raw/luc3d/MouseDyad-10M/sessions/20250903_153433",
+      "uploaded": false
+    },
     "20250904_131913": {
       "converted_at": "2026-11-30T07:01:42+00:00",
       "script_sha256": "e4a9885a30ba265404a0d4441474cebb3653bae0912dd1f27b1e1628072535ff",
@@ -211,8 +217,8 @@
       "uploaded": true
     }
   },
-  "last_run_at": "2026-11-30T07:01:42+00:00",
+  "last_run_at": "2026-11-30T07:05:47+00:00",
   "script_sha256": "e4a9885a30ba265404a0d4441474cebb3653bae0912dd1f27b1e1628072535ff",
   "unconverted": {},
-  "upload_pending": false
+  "upload_pending": true
 }
