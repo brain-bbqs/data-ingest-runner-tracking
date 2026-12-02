@@ -1,0 +1,17 @@
+{
+  "downloaded": [
+    "sourcedata/raw/07102026-Session1/"
+  ],
+  "force_overwrite": true,
+  "image": "docker://ghcr.io/brain-bbqs/kemere-r34da059514-ingest@sha256:891c4f7fba694e73c800bad045dd7f9e9911512783b9e90bf06b176c99b31845",
+  "incoming_dandiset_id": "000477",
+  "project": "kemere",
+  "script_path": "labs/kemere/code/convert_raw_to_bids.py",
+  "script_sha256": "770c7a38871748fbab14d7d2578b44cdb5ecde55bc0783ef0cf1d98d7f059ce3",
+  "sessions": [
+    "07102026-Session1"
+  ],
+  "standardized_dandiset_id": "000525",
+  "step": "convert",
+  "task_force_commit": "b9c851f452fe4bc0df10f3e7304db5b37b45a89a"
+}
