@@ -1,0 +1,706 @@
+{
+  "command": [
+    "python3",
+    "/mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/talmo/code/convert_luc3d_to_bids.py",
+    "--input",
+    "/mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000641",
+    "--output",
+    "/mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-standardized/000642",
+    "--config",
+    "/mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/talmo/code/config.yaml",
+    "--dataset",
+    "slap-2m",
+    "--results",
+    "/mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-tracking/records/talmo/slap-2m/20261202T135841Z-convert/results.json",
+    "--tables",
+    "/mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/talmo/code/slap2m_sessions_animals.csv",
+    "--overwrite"
+  ],
+  "exit_code": 0,
+  "finished_at": "2026-12-02T13:59:02+00:00",
+  "removed": [],
+  "root": "/mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-standardized/000642",
+  "started_at": "2026-12-02T13:58:44+00:00",
+  "written": [
+    {
+      "path": "README",
+      "sha256": "86ae8edc08d9de4009b9bed0d0457a9dad7cba8fa5209d911e326b7d88087bd9",
+      "size": 1064
+    },
+    {
+      "path": "dataset_description.json",
+      "sha256": "b643a0798b3f8cadfb7d3365783c7b560393d79bfdd3cbbe6c3752ff939e0991",
+      "size": 1396
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/README",
+      "sha256": "417e19cf25a1002f4f97c1084db493c82e4b3bfde0c6499ee103e023deb5a548",
+      "size": 1090
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/dataset_description.json",
+      "sha256": "cc66f05b8b78d36f63f93c9476e597fd11285358ab6b44dcbb6aa83718ad7462",
+      "size": 1902
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_013736.centroid.n_9068/best_model.h5",
+      "sha256": "2d0b2c2f961e5da0a723445311d72364ba123ec0634cf0dfc3788a8266185965",
+      "size": 282048628
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_013736.centroid.n_9068/initial_config.json",
+      "sha256": "d18b69abb1ecb95580acb410dd3ebc0e573fc18f7d186a96e1989112fb453a74",
+      "size": 5492
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_013736.centroid.n_9068/labels_gt.train.slp",
+      "sha256": "5feb3a07df13fb955378f7e7397582a371f9b61577dfb105b4dba59c87eea21d",
+      "size": 6316432
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_013736.centroid.n_9068/labels_gt.val.slp",
+      "sha256": "0723815574dc0973857200d3de1e41fa7393117cdc6f69f1dc2bd1af1b44c5f6",
+      "size": 488056
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_013736.centroid.n_9068/labels_pr.train.slp",
+      "sha256": "b10f2d9281b2c02d072137c86b05828e7e371e7870a1cf19cc0c03c8f950ccae",
+      "size": 8393520
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_013736.centroid.n_9068/labels_pr.val.slp",
+      "sha256": "3d0e1b70a9ab52b310a66eaa59d9b7c68d2a4c2b38f6b8d5bd489c95a74ac6b9",
+      "size": 497792
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_013736.centroid.n_9068/metrics.train.npz",
+      "sha256": "c8dd8100c01892fa5b7f5c79f1a27f808df06126242dac71cc65561dc463c44d",
+      "size": 1751078
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_013736.centroid.n_9068/metrics.val.npz",
+      "sha256": "028c88b1b72d0c470af723e77e4210230502ab1e60f4e05b3a242376375c29fc",
+      "size": 93522
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_013736.centroid.n_9068/training_config.json",
+      "sha256": "3d8f480f2a1d498911b0b859776941faa5c63736dddebd2029e580aef9ee1494",
+      "size": 227789
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_013736.centroid.n_9068/training_log.csv",
+      "sha256": "075abb7b191914042ad9a43a315f9761b5443cb87e1cbcf247acc1f849b918cd",
+      "size": 5585
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_053443.centered_instance.n_9068/best_model.h5",
+      "sha256": "b34d1bd85fddc09d3794877c8bb9e249a4f82d6ef4d961d25d02a17af21e8f12",
+      "size": 504025512
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_053443.centered_instance.n_9068/initial_config.json",
+      "sha256": "eead4cc1cf2e90ff129c19bf82558ba8a9d255e8bffa826dca4106d244f93d84",
+      "size": 5546
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_053443.centered_instance.n_9068/labels_gt.train.slp",
+      "sha256": "4513c41eca2d397182e7ca08a7f63001f8681f4be8b063920a346c417403154f",
+      "size": 6318736
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_053443.centered_instance.n_9068/labels_gt.val.slp",
+      "sha256": "de16833ccac21cf9621900a04936c54da4974aedb9a597207e984e8843528a73",
+      "size": 485296
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_053443.centered_instance.n_9068/labels_pr.train.slp",
+      "sha256": "a2fb51a5b32259b46fb68faacf07d1049f02f094329d47ed22e9e36e1468dae6",
+      "size": 8443488
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_053443.centered_instance.n_9068/labels_pr.val.slp",
+      "sha256": "536ea2af2044ae794531ae9dfc830d175c75a513d19a562034dd4b8ae5c8fae2",
+      "size": 499592
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_053443.centered_instance.n_9068/metrics.train.npz",
+      "sha256": "19f6673d9f2ef4616f630439d81372e901d2eaeb3266bf6573bd57f450d4ae80",
+      "size": 2322672
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_053443.centered_instance.n_9068/metrics.val.npz",
+      "sha256": "18b13868f3af3a22cd5bbd87fa20e8266fb84b841b959d5a5afd8915345a0fd0",
+      "size": 125669
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_053443.centered_instance.n_9068/training_config.json",
+      "sha256": "ec542063af204a4dba2bb85f98763db28a0d03a47045304bd693d39c51ac6ce4",
+      "size": 228337
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-legacy/221106_053443.centered_instance.n_9068/training_log.csv",
+      "sha256": "8c45ed4ee625b7a9bad1eada862e2b3a4a3de67802cee378eb865d9e5cc1b47b",
+      "size": 56634
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_013736.centroid.n_9068/best.ckpt",
+      "sha256": "40bdb19f6747f0a17c3c2c94fb510c5c5803a039807697f8374967b11e02fbad",
+      "size": 70466301
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_013736.centroid.n_9068/initial_config.json",
+      "sha256": "d18b69abb1ecb95580acb410dd3ebc0e573fc18f7d186a96e1989112fb453a74",
+      "size": 5492
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_013736.centroid.n_9068/labels_gt.train.slp",
+      "sha256": "5feb3a07df13fb955378f7e7397582a371f9b61577dfb105b4dba59c87eea21d",
+      "size": 6316432
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_013736.centroid.n_9068/labels_gt.val.slp",
+      "sha256": "0723815574dc0973857200d3de1e41fa7393117cdc6f69f1dc2bd1af1b44c5f6",
+      "size": 488056
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_013736.centroid.n_9068/labels_pr.train.slp",
+      "sha256": "b10f2d9281b2c02d072137c86b05828e7e371e7870a1cf19cc0c03c8f950ccae",
+      "size": 8393520
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_013736.centroid.n_9068/labels_pr.val.slp",
+      "sha256": "3d0e1b70a9ab52b310a66eaa59d9b7c68d2a4c2b38f6b8d5bd489c95a74ac6b9",
+      "size": 497792
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_013736.centroid.n_9068/legacy/training_config.json",
+      "sha256": "3d8f480f2a1d498911b0b859776941faa5c63736dddebd2029e580aef9ee1494",
+      "size": 227789
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_013736.centroid.n_9068/metrics.train.npz",
+      "sha256": "c8dd8100c01892fa5b7f5c79f1a27f808df06126242dac71cc65561dc463c44d",
+      "size": 1751078
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_013736.centroid.n_9068/metrics.val.npz",
+      "sha256": "028c88b1b72d0c470af723e77e4210230502ab1e60f4e05b3a242376375c29fc",
+      "size": 93522
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_013736.centroid.n_9068/training_config.yaml",
+      "sha256": "e3d9a72f44d2097ed2793ff39fcf76a1b8d4e7f308c8a13feb695ecdf0467e90",
+      "size": 6858
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_013736.centroid.n_9068/training_log.csv",
+      "sha256": "075abb7b191914042ad9a43a315f9761b5443cb87e1cbcf247acc1f849b918cd",
+      "size": 5585
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_053443.centered_instance.n_9068/best.ckpt",
+      "sha256": "e37b92c86da5ecd55500f672ca6f2c7c0192a4ebd2169a9133d1d30933d611f1",
+      "size": 125956325
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_053443.centered_instance.n_9068/initial_config.json",
+      "sha256": "eead4cc1cf2e90ff129c19bf82558ba8a9d255e8bffa826dca4106d244f93d84",
+      "size": 5546
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_053443.centered_instance.n_9068/labels_gt.train.slp",
+      "sha256": "4513c41eca2d397182e7ca08a7f63001f8681f4be8b063920a346c417403154f",
+      "size": 6318736
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_053443.centered_instance.n_9068/labels_gt.val.slp",
+      "sha256": "de16833ccac21cf9621900a04936c54da4974aedb9a597207e984e8843528a73",
+      "size": 485296
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_053443.centered_instance.n_9068/labels_pr.train.slp",
+      "sha256": "a2fb51a5b32259b46fb68faacf07d1049f02f094329d47ed22e9e36e1468dae6",
+      "size": 8443488
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_053443.centered_instance.n_9068/labels_pr.val.slp",
+      "sha256": "536ea2af2044ae794531ae9dfc830d175c75a513d19a562034dd4b8ae5c8fae2",
+      "size": 499592
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_053443.centered_instance.n_9068/legacy/training_config.json",
+      "sha256": "ec542063af204a4dba2bb85f98763db28a0d03a47045304bd693d39c51ac6ce4",
+      "size": 228337
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_053443.centered_instance.n_9068/metrics.train.npz",
+      "sha256": "19f6673d9f2ef4616f630439d81372e901d2eaeb3266bf6573bd57f450d4ae80",
+      "size": 2322672
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_053443.centered_instance.n_9068/metrics.val.npz",
+      "sha256": "18b13868f3af3a22cd5bbd87fa20e8266fb84b841b959d5a5afd8915345a0fd0",
+      "size": 125669
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_053443.centered_instance.n_9068/training_config.yaml",
+      "sha256": "577998f01bdd502881fe72e524eb9b12abfced82ace6dae4debccc17e5502979",
+      "size": 7007
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/models/sleap-nn/221106_053443.centered_instance.n_9068/training_log.csv",
+      "sha256": "8c45ed4ee625b7a9bad1eada862e2b3a4a3de67802cee378eb865d9e5cc1b47b",
+      "size": 56634
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_calibration.json",
+      "sha256": "4b0298036af53f98f3a2654277c582a2c7ea03feaff761ad5a6aa78d26469ac2",
+      "size": 1139
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_calibration.toml",
+      "sha256": "5e513e24811438a73b372924d118316d588fd63181b775d1814626ba8d88e5b2",
+      "size": 2950
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_desc-arena_calibration.json",
+      "sha256": "3b6517a176afca1fdbe4fb5d7b4e9c9570cd26bd58195bd101fa7cc39fa5ba25",
+      "size": 1139
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_desc-arena_calibration.toml",
+      "sha256": "baf5c0a912a1459681ff43e700a0f638146202d67240af359d2b12c07dc2524a",
+      "size": 2308
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_desc-arena_pose.h5",
+      "sha256": "8370e9b2aea0016d250fba5b9f331eeffc7d0672ad3a23c4a688f72b06d5eb68",
+      "size": 12544633
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_desc-arena_pose.json",
+      "sha256": "b65c065c8a529e7abeed170462a165b96bc9114bdcba39578dc2f655d01f4594",
+      "size": 2599
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_desc-arenalandmarks_pose.h5",
+      "sha256": "011ebb7a1602407b79e5fc3d69f3a07a3c0f39889cdb2ecb2141d4331b11cbbd",
+      "size": 13248
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_desc-arenalandmarks_pose.json",
+      "sha256": "3d721fa8aa42aad0eca518aa446e23d9d6b99f1c7958b410ca73567cd0bfbb75",
+      "size": 1534
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_desc-camera_pose.h5",
+      "sha256": "483f90e6fcbd5b0e4b12532c8080c17b61903eac0f5664026c7222a9d160522b",
+      "size": 12151628
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_desc-camera_pose.json",
+      "sha256": "ec83a22ddb53ade4484d00cd8b1f28dab756477813042bfc9fedd9e9f0a79120",
+      "size": 2605
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_desc-reprojections_pose.h5",
+      "sha256": "099bbce5e11d6f2526b588282cb6e6add9d35bf9c5c8bf82e757bc21d51987b9",
+      "size": 63953672
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_desc-reprojections_pose.json",
+      "sha256": "7702bfc57e0c486669470ace8d984a28b38a7c652cce99c3653a05c25834ff13",
+      "size": 4074
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-backL_desc-proofread_pose.h5",
+      "sha256": "993f7985fd039ed36d80580267dd0bed5cf6c7dd282a2160345b328f2beee533",
+      "size": 4488301
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-backL_desc-proofread_pose.json",
+      "sha256": "98b080e6bd0e62cbdad747bc65787676886f0184fe77bcb700eeb57aab5657ef",
+      "size": 5600
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-backL_desc-proofread_pose.slp",
+      "sha256": "7df4295240f4e1038824bd43d9e5b708afa0b1cb94ff5c875951f7f0c86f63c0",
+      "size": 16150520
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-backL_desc-reprojections_pose.h5",
+      "sha256": "c739730dc2a59935f11fc21a70145900e83d692513de2c9ac81359cd07aa45ad",
+      "size": 10878117
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-backL_desc-reprojections_pose.json",
+      "sha256": "181145f027e2d4ff8c38dc5325d60917d7ae603c666114380bced32c035f89ee",
+      "size": 5592
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-backL_desc-reprojections_pose.slp",
+      "sha256": "51b5a99d26ab9d92ea9f810615ae495e238d792ecc8f72447a240f2b9431a2bc",
+      "size": 16872192
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-back_desc-proofread_pose.h5",
+      "sha256": "2fa184b94fa3a56c28543c1d621d8668c315877b6cf23fbdd1c91e6b02fba3e2",
+      "size": 4482871
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-back_desc-proofread_pose.json",
+      "sha256": "2d4293e1ff940ee81b9577c4a52c9991df1e28c16edaa11c018180df57a40827",
+      "size": 5588
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-back_desc-proofread_pose.slp",
+      "sha256": "384bd4d2febf5fc19238f4057998f5b1df93b011722c03aa5d7e2abbd416c9b5",
+      "size": 16190464
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-back_desc-reprojections_pose.h5",
+      "sha256": "10d8860c7ac746d1f3491f1db45134d0dbf3567fc5604de460c7cfc1f627425b",
+      "size": 10875682
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-back_desc-reprojections_pose.json",
+      "sha256": "f01b55aa532179871e36d386aa26dc281c4d889e3d43acb5f6f585c6eedd03a0",
+      "size": 5580
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-back_desc-reprojections_pose.slp",
+      "sha256": "aaa066a75f813ac4f4dc9e3f248d082afd1faa248a0e59262233cd7fc6b73f27",
+      "size": 16872184
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-midL_desc-proofread_pose.h5",
+      "sha256": "335a6163dd24e9298555df30a32c10662269d87f680462f9f4a969076d444bda",
+      "size": 4362593
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-midL_desc-proofread_pose.json",
+      "sha256": "dde6c7acb2bc4996b0d15d85d0e44b4208b96f92f1baec4da8995bfaab9ddf8b",
+      "size": 5588
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-midL_desc-proofread_pose.slp",
+      "sha256": "9df8e9cb7c8325f4a1d0c6aad09cba2a7fa8f76e1de6cf99b176cac34ea33bc6",
+      "size": 14752496
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-midL_desc-reprojections_pose.h5",
+      "sha256": "6fac1bb50d39832587c9f967bfe1ee4dead07ea991b905fb4c203e05a5dfbd20",
+      "size": 10808788
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-midL_desc-reprojections_pose.json",
+      "sha256": "c2dce3eb34344f60c79ce4a4053334fe6e2a79ffa5dde6a1334487d67f28fa1e",
+      "size": 5580
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-midL_desc-reprojections_pose.slp",
+      "sha256": "92959eabddf6502f041971a3ad9be4e373e1a538a5a9b41126363726d932b42e",
+      "size": 16872184
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-mid_desc-proofread_pose.h5",
+      "sha256": "41d220199c15ca97d4ab041d3ce503f070cfac016f9451087e643741ef67bb29",
+      "size": 3948670
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-mid_desc-proofread_pose.json",
+      "sha256": "d3aef063786fe3dbba4e5ebaf660b91bd2b64a6ab81df252db51bd2617def502",
+      "size": 5576
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-mid_desc-proofread_pose.slp",
+      "sha256": "a8f7c0162212f4251acbf239eec4a2ac8805ee3b529539a9db97b4b2367b0672",
+      "size": 14206200
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-mid_desc-reprojections_pose.h5",
+      "sha256": "6b9e2b2a97c3220880b2023f2a4e59e60e56143b8ea0a785674f098a84f754f7",
+      "size": 10501517
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-mid_desc-reprojections_pose.json",
+      "sha256": "4fb538eb48d76fe27a28840bc4b5e11a3027a5b1737d18d0376198cc3abe39ce",
+      "size": 5568
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-mid_desc-reprojections_pose.slp",
+      "sha256": "139115a3f7db6a13f888ec29646872008e5c3fa8a6c637df15414c099c97e39b",
+      "size": 16872200
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-sideL_desc-predictions_pose.json",
+      "sha256": "b46ccf0850827a2cc7b5d8bfde08cb44e34bcfa9f528860b8cfedaa67bcf4542",
+      "size": 9898
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-sideL_desc-predictions_pose.slp",
+      "sha256": "2488c2c696727b080c1cea4a11d2aa2232d1285178e1810ceec48cfbf8e48a36",
+      "size": 13806480
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-sideL_desc-reprojections_pose.h5",
+      "sha256": "08a4745cd5147103a82dc147d47cef813bbd85ca85705e3de1602afc1339b4c8",
+      "size": 8025997
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-sideL_desc-reprojections_pose.json",
+      "sha256": "749a0c850c8ff7980236472849618b959832ff9626f549856e32e01ff1854f32",
+      "size": 5489
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-sideL_desc-reprojections_pose.slp",
+      "sha256": "f3298e192047b81eaef7a9f7c1f9592b44e0b16a7040844d00af3643fffa9dfb",
+      "size": 16872192
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-side_desc-predictions_pose.json",
+      "sha256": "aed33ce47a87895b9d02e63feb485d969d2c6e0b8122906883df79add70ab386",
+      "size": 6405
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-side_desc-predictions_pose.slp",
+      "sha256": "e6e3506fdaca37bdfe41c730735f149fa6a9428f34f4a94d823b07d9c6c1ac45",
+      "size": 15539687
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-side_desc-reprojections_pose.h5",
+      "sha256": "f42927c366fc8e0d208ffafa637371a94aaca8fb5e03c0cb9fbf4c08b515b31c",
+      "size": 8024292
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-side_desc-reprojections_pose.json",
+      "sha256": "c739b74bc0ce6c99df1753e61972c775d0d49246f7dc8667c89d864706402696",
+      "size": 5477
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-side_desc-reprojections_pose.slp",
+      "sha256": "86d525853640763c0c6bce588a24f8b228bbce00de06c7dedd1be9bdb4f8088a",
+      "size": 16872192
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-topL_desc-proofread_pose.h5",
+      "sha256": "db0bdca76dfabdfbf3c0d6e508cc4a216522ffdcbd4eda0d052b9734665eb27f",
+      "size": 4453651
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-topL_desc-proofread_pose.json",
+      "sha256": "4c9ded527f09a92ac145e926d4252710834fd86efa9e7135ee002657c8ff2319",
+      "size": 5588
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-topL_desc-proofread_pose.slp",
+      "sha256": "550ddfd39ecc86e2470ce94f4490fa3cd92000f1181eb3e7e5a4ae478c16d8f0",
+      "size": 14715312
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-topL_desc-reprojections_pose.h5",
+      "sha256": "de13a4ba25885da400ae55344b278c79dcfbd5ce8603028c2e39810cdbdbf4b9",
+      "size": 10864855
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-topL_desc-reprojections_pose.json",
+      "sha256": "035302176c2b02d7fc98707c2f6c434675031446ba478b7fafe752a9a144932b",
+      "size": 5580
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-topL_desc-reprojections_pose.slp",
+      "sha256": "13eb6d04f5fd68cb27d16e970bfb2617c796c8d029299d3e3024c3df05a005a6",
+      "size": 16872192
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-top_desc-proofread_pose.h5",
+      "sha256": "3b102f0b318c4919ac2fb2a4e763ae8c0662fea69559649cce9572793c4b3471",
+      "size": 4354573
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-top_desc-proofread_pose.json",
+      "sha256": "e19c0638dea4b776baa6a4f4e9f64f1f33f150e3e8f2d7f8e6ba785d8aaf46c6",
+      "size": 5576
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-top_desc-proofread_pose.slp",
+      "sha256": "b93a1560845b18b2e03a94d886323ca13645c84232db266550e20dba34e80fd3",
+      "size": 14884776
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-top_desc-reprojections_pose.h5",
+      "sha256": "d0bc66c43b9b21dbb4748d8778f6415ae37ea8425ba0e7e6117195f16efc5cd3",
+      "size": 10794194
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-top_desc-reprojections_pose.json",
+      "sha256": "3b77f5126d7cdc94a0018b72dcae285ba55139ac3a66ffdc4997d8a76555b447",
+      "size": 5568
+    },
+    {
+      "path": "derivatives/pipeline-luc3d/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_recording-top_desc-reprojections_pose.slp",
+      "sha256": "ca2fbf73889f44359a6895e59d662c204caff26c03c2393884f87978647e9ec9",
+      "size": 16872184
+    },
+    {
+      "path": "rawbids/README",
+      "sha256": "5893eb5933343cc4c8f8b1eca730194bcf4246ce96a4afafbe40fc9ec4938311",
+      "size": 907
+    },
+    {
+      "path": "rawbids/dataset_description.json",
+      "sha256": "abdbc4a3e80f05c132051c5e3a427840bf843af2d2043e25b01a54b75240c48a",
+      "size": 1560
+    },
+    {
+      "path": "rawbids/participants.json",
+      "sha256": "da1d4a3fc48358c73865d8bcffe23721562b44cf3e146b2b9f801e44cc2352f9",
+      "size": 453
+    },
+    {
+      "path": "rawbids/participants.tsv",
+      "sha256": "4ec1f14a66c0e9c6f95575fbaebda2934b4e1246b80fab72b444085177812929",
+      "size": 166
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/beh/sub-multi_ses-20221007162233_recording-backL_video.json",
+      "sha256": "b92935d153ef9fc459388455ed89c6f2c0d7096032984e06503ed0c07561a2f5",
+      "size": 2253
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/beh/sub-multi_ses-20221007162233_recording-backL_video.mp4",
+      "sha256": "3a7dcc34629f7abe8aa62ca44144f15aee690fe7110a07e6b3feda55d476c9de",
+      "size": 109564882
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/beh/sub-multi_ses-20221007162233_recording-back_video.json",
+      "sha256": "dc9ea88db444ffbd0d8b44e1d49580f627b6421d853c0b5443655e4decb77f60",
+      "size": 2240
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/beh/sub-multi_ses-20221007162233_recording-back_video.mp4",
+      "sha256": "a01b63fa034dc815caef52e84d883e78245e44c379f8b4ea5f77b7d7ec8940e1",
+      "size": 98981912
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/beh/sub-multi_ses-20221007162233_recording-midL_video.json",
+      "sha256": "b300ea6c06b277924fc90ca3fc3a2423420a56fd13df636717ea25b9d55d6555",
+      "size": 2242
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/beh/sub-multi_ses-20221007162233_recording-midL_video.mp4",
+      "sha256": "0b761f45ab6e233d4a45a49c7a0fb48e6b63ea42b6e9493755254beb3b2775cd",
+      "size": 114513037
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/beh/sub-multi_ses-20221007162233_recording-mid_video.json",
+      "sha256": "f5575aaa5ac93990103e10e0fb3b9054d2c61fd581bebff0b2862c97580b2c1e",
+      "size": 2242
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/beh/sub-multi_ses-20221007162233_recording-mid_video.mp4",
+      "sha256": "a45bba32d2a5d460452a1a7b7543430f4404906320d0617af046c81efbdd0bf3",
+      "size": 101765307
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/beh/sub-multi_ses-20221007162233_recording-sideL_video.json",
+      "sha256": "06e0053f7e1f4c54e6ba3455ab4a2eb7d37e2fe1cbe5fe5c60b2b2559d835203",
+      "size": 2248
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/beh/sub-multi_ses-20221007162233_recording-sideL_video.mp4",
+      "sha256": "b59b7867de51a88707aa824ce3f9af3d512ccb96c8bf22c39c4edba9564b1a68",
+      "size": 98185585
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/beh/sub-multi_ses-20221007162233_recording-side_video.json",
+      "sha256": "3553171abb467628d3dd7d18c663da0796c2154915d25719f0d65defec250edb",
+      "size": 2243
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/beh/sub-multi_ses-20221007162233_recording-side_video.mp4",
+      "sha256": "bd95b66de5f43963274184c70bc5f2ff320e53b9572d1679b847f3d300c8a5f6",
+      "size": 94032553
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/beh/sub-multi_ses-20221007162233_recording-topL_video.json",
+      "sha256": "36bed8c5bbb4a3ddfdc884a154ac496abb96cff39185fd9ae0bbf5c603dce542",
+      "size": 2245
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/beh/sub-multi_ses-20221007162233_recording-topL_video.mp4",
+      "sha256": "f6b0da9957fd615f73dde1356979807749749baa721c754bf6d1c9d606b7c848",
+      "size": 120031829
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/beh/sub-multi_ses-20221007162233_recording-top_video.json",
+      "sha256": "6115c1c457205eefe6dc6f839a03f9b935cae126b7514e920adf4de9aac0614e",
+      "size": 2241
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/beh/sub-multi_ses-20221007162233_recording-top_video.mp4",
+      "sha256": "1ad4d9f43ec084cfb4ec05fc607bf635196e308264f30b4fa2d5108ab95489cf",
+      "size": 113065138
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_scans.json",
+      "sha256": "e8b1df3b28e7598e7a530b402c6cc83a479c78098457502a1fb4bcdd8e23c9b7",
+      "size": 280
+    },
+    {
+      "path": "rawbids/sub-multi/ses-20221007162233/sub-multi_ses-20221007162233_scans.tsv",
+      "sha256": "8c1182cc4e7a53f0ae5bec4fa64de03bf81b8dcaca6811e9b5b2f13751c7d1a4",
+      "size": 642
+    },
+    {
+      "path": "rawbids/sub-multi/sub-multi_sessions.json",
+      "sha256": "c85574480bb942c72b1cdc77d496f9b7b4f9a5179c815f8de06a712e03aadefc",
+      "size": 1767
+    },
+    {
+      "path": "rawbids/sub-multi/sub-multi_sessions.tsv",
+      "sha256": "bd7338df44c455a7b99cff5c1c07472831015557eaf10cff7a5e3c881e855d9d",
+      "size": 5578
+    },
+    {
+      "path": "sourcedata/README.md",
+      "sha256": "6f515f20d165e74ce86e159eb89c926a9c0ceebd70981c076866ba25db14ab64",
+      "size": 4090
+    },
+    {
+      "path": "sourcedata/manifest.csv",
+      "sha256": "fe05d150c0e414aaaf6d816e6c6f8baf0688fbf50222a5c05b4bb3ca843e4ce5",
+      "size": 404040
+    },
+    {
+      "path": "sourcedata/master_sheet.tsv",
+      "sha256": "e5794e47a073b92d5f3ee954ab0bb6bc4c0d1bfd9583375fa41646fe69c52a5a",
+      "size": 170340
+    },
+    {
+      "path": "sourcedata/master_sheet_side_model.tsv",
+      "sha256": "d6ff6a30748d248c6b09589348b05c83dac82445f8fd234bb581be794c784440",
+      "size": 184456
+    },
+    {
+      "path": "sourcedata/mouse_skeleton.toml",
+      "sha256": "732bd1ec8520dc913b9a64d2b439f024bc7709f66e9c9eea60a5d4617abd7107",
+      "size": 668
+    },
+    {
+      "path": "sourcedata/qc_sessions.csv",
+      "sha256": "f9719c93b9d44ea57c326ea50aebc4f298f46478b016fa0426f1280072d8bc87",
+      "size": 50230
+    },
+    {
+      "path": "sourcedata/qc_views.csv",
+      "sha256": "57d2af66d5bd1ac3c3838710cdc96e1e18112bdcc07a1efeab4a024f80789c71",
+      "size": 500408
+    },
+    {
+      "path": "sourcedata/slap2m_sessions_animals.csv",
+      "sha256": "10bfbcf57ac70c1ede847127cb49a9e434ac3da8ea9a6d0b9f89c403fc0c07aa",
+      "size": 3765
+    }
+  ]
+}
