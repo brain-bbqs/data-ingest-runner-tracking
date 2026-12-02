@@ -1,0 +1,14 @@
+{
+  "converted_sessions": {
+    "07102026-Session1": {
+      "converted_at": "2026-12-02T05:46:45+00:00",
+      "script_sha256": "770c7a38871748fbab14d7d2578b44cdb5ecde55bc0783ef0cf1d98d7f059ce3",
+      "source_path": "sourcedata/raw/07102026-Session1",
+      "uploaded": false
+    }
+  },
+  "last_run_at": "2026-12-02T05:46:45+00:00",
+  "script_sha256": "770c7a38871748fbab14d7d2578b44cdb5ecde55bc0783ef0cf1d98d7f059ce3",
+  "unconverted": {},
+  "upload_pending": true
+}
