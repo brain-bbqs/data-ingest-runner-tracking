@@ -1,0 +1,6 @@
+SLAP-2M: 1 sessions under /mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000641/sourcedata/raw/luc3d/SLAP-2M
+  models: 42 files
+1 converted, 0 skipped, 0 pending, 0 failed
+Ignored 2 source files that no mapping rule covers:
+  sessions/2022-10-21/10212022175626/top/top-10212022175626-0000_h265_CRF12_denoised.mp4.predictions.proofread.slpanalysis.h5
+  sessions/2022-10-21/10212022175626/topL/topL-10212022175619-0000_h265_CRF12_denoised.mp4.predictions.proofread.slpanalysis.h5
