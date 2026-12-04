@@ -647,9 +647,9 @@
   "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
   "unconverted": {
     "0236HS3_0237HS4_20260331_101851.rec": {
-      "fingerprint": "8c6f28d262c79056cce13f90afc8c18d676739c793deec38b6520ec649d5e45d",
+      "fingerprint": "ed48b2aa6c0d1b0967dcc5576254eacc7b52cb4f7ee8403840a859a9944beb30",
       "kind": "pending",
-      "reason": "no merged ephys file at /mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_101851.rec/0236HS3/0236HS3_0237HS4_20260331_101851_0236HS3_merged.rec, /mnt/d/coals/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_101851.rec/0237HS4/0236HS3_0237HS4_20260331_101851_0237HS4_merged.rec"
+      "reason": "no merged ephys file at /vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_101851.rec/0236HS3/0236HS3_0237HS4_20260331_101851_0236HS3_merged.rec, /vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_101851.rec/0237HS4/0236HS3_0237HS4_20260331_101851_0237HS4_merged.rec"
     },
     "0236HS3_0237HS4_20260331_110624.rec": {
       "fingerprint": "4269c1c6b1b989fd3b376a128061f62bf7c68c3bf0f3500bec0838de1f086d29",
