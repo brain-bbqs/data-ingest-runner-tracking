@@ -6,6 +6,12 @@
       "source_path": "sourcedata/raw/01_-_Self_Reward/20260924_Mele_Mew",
       "uploaded": true
     },
+    "20260930_Mew_Mele": {
+      "converted_at": "2026-12-04T19:35:20+00:00",
+      "script_sha256": "8c21b18b3255b3d18fe4ace7c3f99704d5d23d4cbfb25c629c3b2e8d6009ef87",
+      "source_path": "sourcedata/raw/01_-_Self_Reward/20260930_Mew_Mele",
+      "uploaded": false
+    },
     "20261105_Mele_Mew": {
       "converted_at": "2026-12-04T19:34:38+00:00",
       "script_sha256": "8c21b18b3255b3d18fe4ace7c3f99704d5d23d4cbfb25c629c3b2e8d6009ef87",
@@ -13,8 +19,8 @@
       "uploaded": true
     }
   },
-  "last_run_at": "2026-12-04T19:34:59+00:00",
+  "last_run_at": "2026-12-04T19:35:20+00:00",
   "script_sha256": "8c21b18b3255b3d18fe4ace7c3f99704d5d23d4cbfb25c629c3b2e8d6009ef87",
   "unconverted": {},
-  "upload_pending": false
+  "upload_pending": true
 }
