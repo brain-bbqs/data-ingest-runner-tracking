@@ -1,0 +1,20 @@
+{
+  "command": [
+    "python3",
+    "/vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/bbqs-ash/labs/zhang/ferret-hyperscanning/code/batch_convert.py",
+    "--input",
+    "/vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-incoming/000480",
+    "--output",
+    "/vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000547",
+    "--config",
+    "/vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/bbqs-ash/labs/zhang/ferret-hyperscanning/code/config.yaml",
+    "--results",
+    "/vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-tracking/records/zhang/ferret-hyperscanning/20261204T200114Z-convert/results.json"
+  ],
+  "exit_code": 1,
+  "finished_at": "2026-12-04T20:01:19+00:00",
+  "removed": [],
+  "root": "/vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000547",
+  "started_at": "2026-12-04T20:01:15+00:00",
+  "written": []
+}
