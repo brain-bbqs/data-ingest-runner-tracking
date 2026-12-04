@@ -1,0 +1,17 @@
+{
+  "ash_commit": "70727c25351ca7ca50e55aed53ee78466a5a7369",
+  "downloaded": [
+    "sourcedata/raw/sample-1/"
+  ],
+  "force_overwrite": false,
+  "image": "docker://ghcr.io/brain-bbqs/inman-r61mh135109-ingest@sha256:254cefe377cae90139619aa0fe15916892903e8ecd3849db0497a621ccd33d5b",
+  "incoming_dandiset_id": "000519",
+  "project": "inman",
+  "script_path": "labs/inman/code/_inman_to_nwb.py",
+  "script_sha256": "604f6d18670551001cc583f93f5ec3a34788f93b49688bea8a09bf140903513a",
+  "sessions": [
+    "sample-1"
+  ],
+  "standardized_dandiset_id": "000638",
+  "step": "convert"
+}

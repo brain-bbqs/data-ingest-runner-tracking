@@ -1,0 +1,25 @@
+{
+  "command": [
+    "python3",
+    "-m",
+    "labs.inman.code.batch_convert",
+    "--input",
+    "/vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-incoming/000519",
+    "--output",
+    "/vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000638",
+    "--config",
+    "/vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/bbqs-ash/labs/inman/code/config.yaml"
+  ],
+  "exit_code": 0,
+  "finished_at": "2026-12-04T19:38:41+00:00",
+  "removed": [],
+  "root": "/vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000638",
+  "started_at": "2026-12-04T19:38:23+00:00",
+  "written": [
+    {
+      "path": "sub-3/sub-3_ses-walk1_behavior+ecephys.nwb",
+      "sha256": "18431c6837a78c746ce451586ac91f172a2f40f2fdcf5e5467f0143ab658a8ec",
+      "size": 44735582
+    }
+  ]
+}
