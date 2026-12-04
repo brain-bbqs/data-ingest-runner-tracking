@@ -29,7 +29,7 @@
 	image = envs/zhang-ferret-hyperscanning-r34da061924-ingest.sif
 	cmdexec = duct --fail-time 0 apptainer exec --cleanenv {img} {cmd}
 [datalad "containers.inman-r61mh135109-ingest"]
-	updateurl = docker://ghcr.io/brain-bbqs/inman-r61mh135109-ingest@sha256:ff01aeb43cee1d7836844111f16dbb6788bba74a85181727a4b607f5decb7bfc
+	updateurl = docker://ghcr.io/brain-bbqs/inman-r61mh135109-ingest@sha256:254cefe377cae90139619aa0fe15916892903e8ecd3849db0497a621ccd33d5b
 	image = envs/inman-r61mh135109-ingest.sif
 	cmdexec = duct --fail-time 0 apptainer exec --cleanenv {img} {cmd}
 [datalad "containers.talmo-u01da063581-ingest"]
