@@ -1,7 +1,14 @@
 {
-  "converted_sessions": {},
-  "last_run_at": null,
+  "converted_sessions": {
+    "sample-1": {
+      "converted_at": "2026-12-04T19:38:42+00:00",
+      "script_sha256": "604f6d18670551001cc583f93f5ec3a34788f93b49688bea8a09bf140903513a",
+      "source_path": "sourcedata/raw/sample-1",
+      "uploaded": false
+    }
+  },
+  "last_run_at": "2026-12-04T19:38:42+00:00",
   "script_sha256": "604f6d18670551001cc583f93f5ec3a34788f93b49688bea8a09bf140903513a",
   "unconverted": {},
-  "upload_pending": false
+  "upload_pending": true
 }
