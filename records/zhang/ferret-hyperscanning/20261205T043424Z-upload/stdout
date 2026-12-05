@@ -1,0 +1,17 @@
+PATH                                                        SIZE     ERRORS PROGRESS STATUS                MESSAGE                                                                                      
+dandiset.yaml                                               2.0 kB                   skipped               should be edited online                                                                      
+sub-0235/sub-0235_ses-20260316T163942_behavior+ecephys.nwb  1.2 GB     0             ERROR                 Failed to extract metadata: HTTPSConnectionPool(host='ontobee.org', port=443): Read timed ...
+sub-0235/sub-0235_ses-20260316T163942_cam14_calibration.avi 3.9 GB     0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260316T163942_cam14_video.avi       20.9 GB    0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260316T163942_cam46_calibration.avi 3.9 GB     0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260316T163942_cam46_video.avi       20.9 GB    0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260316T163942_cam58_calibration.avi 3.9 GB     0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260316T163942_cam58_video.avi       20.9 GB    0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260316T163942_cam67_calibration.avi 3.9 GB     0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260316T163942_cam67_video.avi       20.9 GB    0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260316T163942_cam68_calibration.avi 3.9 GB     0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260316T163942_cam68_video.avi       20.9 GB    0             skipped               file exists                                                                                  
+sub-0236/sub-0236_ses-20260316T163942_behavior+ecephys.nwb  1.1 GB     0             skipped               file exists                                                                                  
+Summary:                                                    126.1 GB                 12 skipped            1 should be edited online                                                                    
+                                                                                     1 ERROR               1 Failed to extract metadata: HTTPSConnectionPool(host='ontobee.org', port=some): Read tim...
+                                                                                                           11 file exists                                                                               
