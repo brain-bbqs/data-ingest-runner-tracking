@@ -1,0 +1,26 @@
+PATH                                                                                                               SIZE      ERRORS    PROGRESS STATUS                MESSAGE                  
+dandiset.yaml                                                                                                      1.3 kB                       skipped               should be edited online  
+sourcedata/rawbids/README                                                                                          236 Bytes   0           100% done                                           
+sourcedata/rawbids/dataset_description.json                                                                        631 Bytes   0           100% done                                           
+sourcedata/rawbids/participants.json                                                                               346 Bytes   0           100% done                                           
+sourcedata/rawbids/participants.tsv                                                                                79 Bytes    0           100% done                                           
+sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera1_video.avi  6.9 GB      0                done                                           
+sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera1_video.json 502 Bytes   0           100% done                                           
+sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera2_video.avi  6.9 GB      0                done                                           
+sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera2_video.json 502 Bytes   0           100% done                                           
+sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera3_video.avi  7.0 GB      0                done                                           
+sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera3_video.json 502 Bytes   0           100% done                                           
+sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera4_video.avi  6.9 GB      0                done                                           
+sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera4_video.json 502 Bytes   0           100% done                                           
+sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera5_video.avi  7.0 GB      0                done                                           
+sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera5_video.json 502 Bytes   0           100% done                                           
+sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera6_video.avi  7.1 GB      0                done                                           
+sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera6_video.json 502 Bytes   0           100% done                                           
+sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera7_video.avi  6.3 GB      0                done                                           
+sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera7_video.json 502 Bytes   0           100% done                                           
+sourcedata/rawbids/sub-cohort1/ses-20261105/sub-cohort1_ses-20261105_scans.json                                    239 Bytes   0           100% done                                           
+sourcedata/rawbids/sub-cohort1/ses-20261105/sub-cohort1_ses-20261105_scans.tsv                                     690 Bytes   0           100% done                                           
+sourcedata/rawbids/sub-cohort1/sub-cohort1_sessions.json                                                           305 Bytes   0           100% done                                           
+sourcedata/rawbids/sub-cohort1/sub-cohort1_sessions.tsv                                                            80 Bytes    0           100% done                                           
+Summary:                                                                                                           48.1 GB           81 Bytes/s 1 skipped             1 should be edited online
+                                                                                                                                                22 done                                        
