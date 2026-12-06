@@ -1,0 +1,13 @@
+PATH                                                                                                 SIZE      ERRORS PROGRESS STATUS                MESSAGE                       
+dandiset.yaml                                                                                        1.6 kB                    skipped               should be edited online       
+sourcedata/rawbids/README                                                                            236 Bytes   0             skipped               file exists                   
+sourcedata/rawbids/dataset_description.json                                                          631 Bytes   0             skipped               file exists                   
+sourcedata/rawbids/participants.json                                                                 346 Bytes   0             skipped               file exists                   
+sourcedata/rawbids/participants.tsv                                                                  79 Bytes    0             skipped               file exists                   
+sourcedata/rawbids/sub-cohort1/ses-20260924/beh/sub-cohort1_ses-20260924_task-selfreward_events.json 4.2 kB      0        100% done                                                
+sourcedata/rawbids/sub-cohort1/ses-20260924/beh/sub-cohort1_ses-20260924_task-selfreward_events.tsv  16.6 kB     0        100% done                                                
+sourcedata/rawbids/sub-cohort1/sub-cohort1_sessions.json                                             305 Bytes   0             skipped               file exists                   
+sourcedata/rawbids/sub-cohort1/sub-cohort1_sessions.tsv                                              84 Bytes    0        100% done                  exists (older) - reuploading  
+Summary:                                                                                             24.1 kB          5.1 kB/s 6 skipped             1 should be edited online     
+                                                                                                                               3 done                5 file exists                 
+                                                                                                                                                     1 exists (older) - reuploading
