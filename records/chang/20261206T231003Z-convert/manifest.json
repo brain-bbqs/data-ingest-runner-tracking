@@ -1,0 +1,142 @@
+{
+  "command": [
+    "python3",
+    "/vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/bbqs-ash/labs/chang/code/convert_raw_to_bids.py",
+    "--input",
+    "/vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-incoming/000517/sourcedata/raw",
+    "--output",
+    "/vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000556",
+    "--config",
+    "/vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/bbqs-ash/labs/chang/code/config.yaml",
+    "--results",
+    "/vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-tracking/records/chang/20261206T231003Z-convert/results.json",
+    "--overwrite"
+  ],
+  "exit_code": 0,
+  "finished_at": "2026-12-06T23:12:19+00:00",
+  "removed": [],
+  "root": "/vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000556",
+  "started_at": "2026-12-06T23:10:39+00:00",
+  "written": [
+    {
+      "path": "sourcedata/raw/participants.json",
+      "sha256": "7b9b1d07ddfcb2651e66ea12a31d56482a66ea44f4dceaf752defe5facefb2cc",
+      "size": 263
+    },
+    {
+      "path": "sourcedata/raw/participants.tsv",
+      "sha256": "e6e43f586cc5f8d0163f775a5103191501f54e001d26f3eaa00d5bccd7eef43c",
+      "size": 189
+    },
+    {
+      "path": "sourcedata/rawbids/README",
+      "sha256": "8fb964acf0a3be3e668f7a73d2be7eda0122773a9c4b689f63eabaa46523fbd7",
+      "size": 236
+    },
+    {
+      "path": "sourcedata/rawbids/dataset_description.json",
+      "sha256": "37740f9c57cb9160134d52e681594b2a0a91dd941f42c5ce8f015f41e5b6eaea",
+      "size": 631
+    },
+    {
+      "path": "sourcedata/rawbids/participants.json",
+      "sha256": "ffa57fc0286ec791fd4b633424a999dfee633e00b4868a320a91a904c5ef04ae",
+      "size": 346
+    },
+    {
+      "path": "sourcedata/rawbids/participants.tsv",
+      "sha256": "fb85b20154cc2a2e154a0f77e2f9776a80f382c681bd0945422794a98caca76d",
+      "size": 79
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera1_video.avi",
+      "sha256": "aef5b27dd5fd3ef20c2536d146f3fcd6fe4addd98a5462fcdc406a1ddcdc6b18",
+      "size": 6885074554
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera1_video.json",
+      "sha256": "fb0395e21a0895fa2c42a9711534223f98c38464a8dc37c5b5a3ca9870e253e8",
+      "size": 502
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera2_video.avi",
+      "sha256": "f80b929dfa08633852f72ce6faaab209729187502c31fd57452c2a888c152dfc",
+      "size": 6904034268
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera2_video.json",
+      "sha256": "e807d6b4be41b12a3b2316c146f99cdc77ca3e0c622b90f9a3fcee044c8e0015",
+      "size": 502
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera3_video.avi",
+      "sha256": "8fad2e8522a0cc2369e451474d020f8f07c97703ff691b86de10c5ec599bfb86",
+      "size": 6975098978
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera3_video.json",
+      "sha256": "ddd38be2f93a50d67ce26e092e963f55f0b07e9e91c805ee965b35aa9aa1c485",
+      "size": 502
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera4_video.avi",
+      "sha256": "0191c5ece688216217ceb7cabcf863519f205ede98cdf8d28f5c006993962e74",
+      "size": 6914804814
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera4_video.json",
+      "sha256": "c3311fa654aeba0782297f53ca2b62f47bc3c0a214846a305fa7166b02e62378",
+      "size": 502
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera5_video.avi",
+      "sha256": "5a3966e38619c5bf770a2fd1ea9911b8cd70d266dccadbde8185c69c7a296d00",
+      "size": 7049704544
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera5_video.json",
+      "sha256": "a7543bd00d690e59028c0423b19ac2f02b3253639d6e595f797240535f4b92e8",
+      "size": 502
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera6_video.avi",
+      "sha256": "604e9041ef3abe83cbab0f38d7ea121d456213f077889d2ab717a95602cad2bf",
+      "size": 7057152290
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera6_video.json",
+      "sha256": "d6df5b6c40b1fadf95efe307f418731717237f02592d476fd77edb7459d6036a",
+      "size": 502
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera7_video.avi",
+      "sha256": "83b3d59f31696f38b969cae267eb3c8abd6622fb08e07d0e4d5c9a876a525791",
+      "size": 6316905756
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera7_video.json",
+      "sha256": "582cd6a261c5408f124995a332807d194a58349a0b088a46dad4f92c96c3d6cc",
+      "size": 502
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/sub-cohort1_ses-20261105_scans.json",
+      "sha256": "b63f6b2ee8278f738ff0a129c14023ebd4ad0bd46e36ffe380adcfcdd24bff3d",
+      "size": 239
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/sub-cohort1_ses-20261105_scans.tsv",
+      "sha256": "ef75ab8b3b7a32ce5eb08c20e416896bb0475fd1dc88e536adfbf4e359831c54",
+      "size": 690
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/sub-cohort1_sessions.json",
+      "sha256": "10a94cc21a9b3445ea3fd2faf3d09b5c6fd286030a7a46bf8e58d5dccafc67d3",
+      "size": 305
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/sub-cohort1_sessions.tsv",
+      "sha256": "1da4afe7dc8196d859f09c6109b0f8e52cb73c9a23811ab1eabb2412d3986445",
+      "size": 80
+    }
+  ]
+}
