@@ -1,0 +1,5 @@
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+2026-12-06 23:17:00,848 [ WARNING] Server uses schema version 0.7.0 older than client's 0.8.0 (dandischema library 0.14.0). Library will attempt (but might fail) to downgrade outgoing metadata to this schema version on upload. Server might fail to validate such assets and you might not be able to publish this dandiset until server is upgraded. Alternatively, you may downgrade dandischema and reupload.
+2026-12-06 23:17:02,895 [    INFO] Found 9 files to consider
+2026-12-06 23:17:07,178 [ WARNING] 1 path not uploaded (not recognized as DANDI assets): sourcedata/raw. Review the paths or use --allow-any-path if intentional.
+2026-12-06 23:17:07,185 [    INFO] Logs saved in /home/cbaker/.local/state/dandi-cli/log/2026.12.06-23.17.00Z-1816246.log
