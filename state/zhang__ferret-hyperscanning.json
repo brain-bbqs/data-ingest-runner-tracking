@@ -127,10 +127,10 @@
       "uploaded": false
     },
     "0235HS4_0236HS3_20260327_132810.rec": {
-      "converted_at": null,
-      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "converted_at": "2026-12-07T05:22:33+00:00",
+      "script_sha256": "723673ba1e2173f2915a4662850b374826368f0ef40cc1a34ef13502e879bbcf",
       "source_path": "sourcedata/raw/Ferret_Hyperscanning/0235-0236/03.27.2026/0235HS4_0236HS3_20260327_132810.rec",
-      "uploaded": true
+      "uploaded": false
     },
     "0235HS4_0236HS3_20260330_160710.rec": {
       "converted_at": "2026-12-07T04:14:04+00:00",
@@ -643,7 +643,7 @@
       "uploaded": true
     }
   },
-  "last_run_at": "2026-12-07T04:14:04+00:00",
+  "last_run_at": "2026-12-07T05:22:33+00:00",
   "script_sha256": "723673ba1e2173f2915a4662850b374826368f0ef40cc1a34ef13502e879bbcf",
   "unconverted": {
     "0236HS3_0237HS4_20260331_101851.rec": {
