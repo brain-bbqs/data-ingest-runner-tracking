@@ -1,0 +1,4 @@
+Converting 1 recording(s) across 1 worker(s)
+02355HS6_0236HS5_20260408_134217.rec: read through its correction. The recording name has an extra 5 in 0235. The pair folder, the 0235HS6/ folder and its merged file name say 0235, and its serial matches HS6.
+Converted 02355HS6_0236HS5_20260408_134217.rec -> /vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000547/sub-0235/sub-0235_ses-20260408T134217_behavior+ecephys.nwb, /vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000547/sub-0236/sub-0236_ses-20260408T134217_behavior+ecephys.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
