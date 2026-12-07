@@ -1,0 +1,5 @@
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+2026-12-07 02:55:23,212 [ WARNING] Server uses schema version 0.7.0 older than client's 0.8.0 (dandischema library 0.14.0). Library will attempt (but might fail) to downgrade outgoing metadata to this schema version on upload. Server might fail to validate such assets and you might not be able to publish this dandiset until server is upgraded. Alternatively, you may downgrade dandischema and reupload.
+2026-12-07 02:55:25,266 [    INFO] Found 49 files to consider
+2026-12-07 03:08:08,557 [    INFO] Logs saved in /home/cbaker/.local/state/dandi-cli/log/2026.12.07-02.55.22Z-2730305.log
+Error: Failed to extract metadata: HTTPSConnectionPool(host='ontobee.org', port=443): Read timed out. (read timeout=30). Verify the file format is correct and supported.
