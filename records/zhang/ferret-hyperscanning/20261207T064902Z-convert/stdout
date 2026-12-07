@@ -1,0 +1,18 @@
+Converting 1 recording(s) across 1 worker(s)
+Ignoring unrecognized file in Videos/: cam14-cal-03312026085045-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.csv
+Ignoring unrecognized file in Videos/: cam14-cal-03312026085045-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.h5
+Ignoring unrecognized file in Videos/: cam14-cal-03312026085045-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000_meta.pickle
+Ignoring unrecognized file in Videos/: cam46-cal-03312026085014-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.csv
+Ignoring unrecognized file in Videos/: cam46-cal-03312026085014-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.h5
+Ignoring unrecognized file in Videos/: cam46-cal-03312026085014-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000_meta.pickle
+Ignoring unrecognized file in Videos/: cam58-cal-03312026085029-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.csv
+Ignoring unrecognized file in Videos/: cam58-cal-03312026085029-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.h5
+Ignoring unrecognized file in Videos/: cam58-cal-03312026085029-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000_meta.pickle
+Ignoring unrecognized file in Videos/: cam67-cal-03312026085103-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.csv
+Ignoring unrecognized file in Videos/: cam67-cal-03312026085103-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.h5
+Ignoring unrecognized file in Videos/: cam67-cal-03312026085103-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000_meta.pickle
+Ignoring unrecognized file in Videos/: cam68-cal-03312026084956-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.csv
+Ignoring unrecognized file in Videos/: cam68-cal-03312026084956-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.h5
+Ignoring unrecognized file in Videos/: cam68-cal-03312026084956-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000_meta.pickle
+Converted 0235HS4_0236HS3_20260331_090629.rec -> /vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000547/sub-0235/sub-0235_ses-20260331T090629_behavior+ecephys.nwb, /vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000547/sub-0236/sub-0236_ses-20260331T090629_behavior+ecephys.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
