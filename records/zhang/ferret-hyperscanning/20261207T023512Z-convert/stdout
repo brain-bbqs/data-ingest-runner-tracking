@@ -1,0 +1,18 @@
+Converting 1 recording(s) across 1 worker(s)
+Ignoring unrecognized file in Videos/: cam14-03262026160802-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.csv
+Ignoring unrecognized file in Videos/: cam14-03262026160802-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.h5
+Ignoring unrecognized file in Videos/: cam14-03262026160802-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000_meta.pickle
+Ignoring unrecognized file in Videos/: cam46-03262026160806-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.csv
+Ignoring unrecognized file in Videos/: cam46-03262026160806-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.h5
+Ignoring unrecognized file in Videos/: cam46-03262026160806-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000_meta.pickle
+Ignoring unrecognized file in Videos/: cam58-03262026160813-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.csv
+Ignoring unrecognized file in Videos/: cam58-03262026160813-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.h5
+Ignoring unrecognized file in Videos/: cam58-03262026160813-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000_meta.pickle
+Ignoring unrecognized file in Videos/: cam67-03262026160810-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.csv
+Ignoring unrecognized file in Videos/: cam67-03262026160810-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.h5
+Ignoring unrecognized file in Videos/: cam67-03262026160810-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000_meta.pickle
+Ignoring unrecognized file in Videos/: cam68-03262026160759-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.csv
+Ignoring unrecognized file in Videos/: cam68-03262026160759-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.h5
+Ignoring unrecognized file in Videos/: cam68-03262026160759-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000_meta.pickle
+Converted 0235HS4_0236HS3_20260326_160846.rec -> /vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000547/sub-0235/sub-0235_ses-20260326T160846_behavior+ecephys.nwb, /vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000547/sub-0236/sub-0236_ses-20260326T160846_behavior+ecephys.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
