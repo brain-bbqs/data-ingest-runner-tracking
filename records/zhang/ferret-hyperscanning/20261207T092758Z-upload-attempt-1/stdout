@@ -1,0 +1,101 @@
+PATH                                                        SIZE     ERRORS  PROGRESS STATUS                MESSAGE                        
+dandiset.yaml                                               2.1 kB                    skipped               should be edited online        
+sub-0235/sub-0235_ses-20260319T130321_behavior+ecephys.nwb  2.2 GB     0         100% done                  exists (older) - reuploading   
+sub-0235/sub-0235_ses-20260319T130321_cam14_calibration.avi 5.3 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260319T130321_cam14_video.avi       33.5 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260319T130321_cam46_calibration.avi 5.3 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260319T130321_cam46_video.avi       33.5 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260319T130321_cam58_calibration.avi 5.3 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260319T130321_cam58_video.avi       33.5 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260319T130321_cam67_calibration.avi 5.3 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260319T130321_cam67_video.avi       33.5 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260319T130321_cam68_calibration.avi 5.3 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260319T130321_cam68_video.avi       33.5 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260320T121930_behavior+ecephys.nwb  2.1 GB     0         100% done                  exists (older) - reuploading   
+sub-0235/sub-0235_ses-20260320T121930_cam14_calibration.avi 3.4 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260320T121930_cam14_video.avi       31.5 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260320T121930_cam46_calibration.avi 3.4 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260320T121930_cam46_video.avi       31.5 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260320T121930_cam58_calibration.avi 3.4 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260320T121930_cam58_video.avi       31.5 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260320T121930_cam67_calibration.avi 3.4 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260320T121930_cam67_video.avi       31.5 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260320T121930_cam68_calibration.avi 3.4 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260320T121930_cam68_video.avi       31.5 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260323T154740_behavior+ecephys.nwb  2.5 GB     0         100% done                  exists (older) - reuploading   
+sub-0235/sub-0235_ses-20260323T154740_cam14_calibration.avi 3.4 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260323T154740_cam14_video.avi       38.9 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260323T154740_cam46_calibration.avi 3.4 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260323T154740_cam46_video.avi       38.9 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260323T154740_cam58_calibration.avi 3.4 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260323T154740_cam58_video.avi       38.9 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260323T154740_cam67_calibration.avi 3.4 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260323T154740_cam67_video.avi       38.9 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260323T154740_cam68_calibration.avi 3.4 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260323T154740_cam68_video.avi       38.9 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260326T160846_behavior+ecephys.nwb  1.8 GB     0         100% done                  exists (older) - reuploading   
+sub-0235/sub-0235_ses-20260326T160846_cam14_calibration.avi 4.0 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260326T160846_cam14_video.avi       28.6 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260326T160846_cam46_calibration.avi 4.0 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260326T160846_cam46_video.avi       28.6 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260326T160846_cam58_calibration.avi 4.0 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260326T160846_cam58_video.avi       28.6 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260326T160846_cam67_calibration.avi 4.0 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260326T160846_cam67_video.avi       28.6 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260326T160846_cam68_calibration.avi 4.0 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260326T160846_cam68_video.avi       28.6 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260327T132810_behavior+ecephys.nwb  740.6 MB   0         100% done                  exists (older) - reuploading   
+sub-0235/sub-0235_ses-20260327T132810_cam14_calibration.avi 3.4 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260327T132810_cam14_video.avi       12.2 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260327T132810_cam46_calibration.avi 3.4 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260327T132810_cam46_video.avi       12.2 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260327T132810_cam58_calibration.avi 3.4 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260327T132810_cam58_video.avi       12.2 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260327T132810_cam67_calibration.avi 3.4 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260327T132810_cam67_video.avi       12.2 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260327T132810_cam68_calibration.avi 3.4 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260327T132810_cam68_video.avi       12.2 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260330T160710_behavior+ecephys.nwb  1.6 GB     0         100% done                  exists (older) - reuploading   
+sub-0235/sub-0235_ses-20260330T160710_cam14_calibration.avi 3.5 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260330T160710_cam14_video.avi       25.3 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260330T160710_cam46_calibration.avi 3.5 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260330T160710_cam46_video.avi       25.3 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260330T160710_cam58_calibration.avi 3.5 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260330T160710_cam58_video.avi       25.3 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260330T160710_cam67_calibration.avi 3.5 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260330T160710_cam67_video.avi       25.3 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260330T160710_cam68_calibration.avi 3.5 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260330T160710_cam68_video.avi       25.3 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260331T090629_behavior+ecephys.nwb  2.4 GB     0         100% done                  exists (older) - reuploading   
+sub-0235/sub-0235_ses-20260331T090629_cam14_calibration.avi 4.8 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260331T090629_cam14_video.avi       42.2 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260331T090629_cam46_calibration.avi 4.8 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260331T090629_cam46_video.avi       42.2 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260331T090629_cam58_calibration.avi 4.8 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260331T090629_cam58_video.avi       42.2 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260331T090629_cam67_calibration.avi 4.8 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260331T090629_cam67_video.avi       42.2 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260331T090629_cam68_calibration.avi 4.8 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260331T090629_cam68_video.avi       42.2 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260402T144945_behavior+ecephys.nwb  2.8 GB     0         100% done                  exists (older) - reuploading   
+sub-0235/sub-0235_ses-20260402T144945_cam14_calibration.avi 4.2 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260402T144945_cam14_video.avi       48.6 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260402T144945_cam46_calibration.avi 4.2 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260402T144945_cam46_video.avi       48.6 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260402T144945_cam58_calibration.avi 4.2 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260402T144945_cam58_video.avi       48.6 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260402T144945_cam67_calibration.avi 4.2 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260402T144945_cam67_video.avi       48.6 GB    0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260402T144945_cam68_calibration.avi 4.2 GB     0              skipped               file exists                    
+sub-0235/sub-0235_ses-20260402T144945_cam68_video.avi       48.6 GB    0              skipped               file exists                    
+sub-0236/sub-0236_ses-20260319T130321_behavior+ecephys.nwb  1.6 GB     0              skipped               file exists                    
+sub-0236/sub-0236_ses-20260320T121930_behavior+ecephys.nwb  1.5 GB     0         100% done                  exists (older) - reuploading   
+sub-0236/sub-0236_ses-20260323T154740_behavior+ecephys.nwb  1.9 GB     0         100% done                  exists (older) - reuploading   
+sub-0236/sub-0236_ses-20260326T160846_behavior+ecephys.nwb  1.4 GB     0         100% done                  exists (older) - reuploading   
+sub-0236/sub-0236_ses-20260327T132810_behavior+ecephys.nwb  591.5 MB   0         100% done                  exists (older) - reuploading   
+sub-0236/sub-0236_ses-20260330T160710_behavior+ecephys.nwb  1.3 GB     0         100% done                  exists (older) - reuploading   
+sub-0236/sub-0236_ses-20260331T090629_behavior+ecephys.nwb  2.2 GB     0         100% done                  exists (older) - reuploading   
+sub-0236/sub-0236_ses-20260402T144945_behavior+ecephys.nwb  2.4 GB     0         100% done                  exists (older) - reuploading   
+Summary:                                                    1.5 TB          23.6 MB/s 82 skipped            1 should be edited online      
+                                                                                      15 done               15 exists (older) - reuploading
+                                                                                                            81 file exists                 
