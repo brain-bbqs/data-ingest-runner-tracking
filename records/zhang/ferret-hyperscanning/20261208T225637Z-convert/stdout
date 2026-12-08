@@ -1,0 +1,4 @@
+Converting 1 recording(s) across 1 worker(s)
+0235HS6_0237HS6_20260425_132118.rec: read through its correction. The recording name puts both animals on HS6. The 0235HS5/ folder, both merged file names and 0235's serial say 0235 wore HS5.
+Converted 0235HS6_0237HS6_20260425_132118.rec -> /vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000547/sub-0235/sub-0235_ses-20260425T132118_behavior+ecephys.nwb, /vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000547/sub-0237/sub-0237_ses-20260425T132118_behavior+ecephys.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
