@@ -1,0 +1,2 @@
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+Converting recordings:   0%|          | 0/1 [00:00<?, ?rec/s]                                                             Converting recordings:   0%|          | 0/1 [16:21<?, ?rec/s]Converting recordings: 100%|██████████| 1/1 [16:21<00:00, 981.11s/rec]Converting recordings: 100%|██████████| 1/1 [16:21<00:00, 981.11s/rec]
