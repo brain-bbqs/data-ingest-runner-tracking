@@ -1,0 +1,7 @@
+{
+  "attempt": 2,
+  "image": "docker://ghcr.io/brain-bbqs/dandi-cli@sha256:d6ca5cc4508aaddfbb55647c709b4d8e52fce9f21ced105f0ccff6528a79a40e",
+  "project": "zhang/ferret-hyperscanning",
+  "standardized_dandiset_id": "000547",
+  "step": "upload"
+}
