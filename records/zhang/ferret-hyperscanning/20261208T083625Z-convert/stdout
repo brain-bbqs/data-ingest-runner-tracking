@@ -1,0 +1,4 @@
+Converting 1 recording(s) across 1 worker(s)
+0235HS3_0237HS4_20260325_124806.rec: read through its correction. The merged file in 0235HS3/ is named for 0236. It carries HS3's serial, and 0236 was not recorded that day.
+Converted 0235HS3_0237HS4_20260325_124806.rec -> /vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000547/sub-0235/sub-0235_ses-20260325T124806_behavior+ecephys.nwb, /vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000547/sub-0237/sub-0237_ses-20260325T124806_behavior+ecephys.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
