@@ -1,0 +1,4 @@
+Converting 1 recording(s) across 1 worker(s)
+0236HS3_0237HS4_Session1_20260308_130347.rec: read through its correction. The merged files are named HS30236 and with no headstage at all. Each sits in its animal's folder and carries that headstage's serial.
+Converted 0236HS3_0237HS4_Session1_20260308_130347.rec -> /vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000547/sub-0236/sub-0236_ses-20260308T130347_behavior+ecephys.nwb, /vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000547/sub-0237/sub-0237_ses-20260308T130347_behavior+ecephys.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
