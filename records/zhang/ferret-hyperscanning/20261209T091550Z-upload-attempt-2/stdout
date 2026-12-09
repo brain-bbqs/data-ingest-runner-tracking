@@ -1,0 +1,17 @@
+PATH                                                        SIZE     ERRORS  PROGRESS STATUS                MESSAGE                       
+dandiset.yaml                                               2.1 kB                    skipped               should be edited online       
+sub-0235/sub-0235_ses-20260512T153155_behavior+ecephys.nwb  1.8 GB     0         100% done                  exists (older) - reuploading  
+sub-0235/sub-0235_ses-20260512T153155_cam14_calibration.avi 6.9 GB     0              skipped               file exists                   
+sub-0235/sub-0235_ses-20260512T153155_cam14_video.avi       33.6 GB    0              skipped               file exists                   
+sub-0235/sub-0235_ses-20260512T153155_cam46_calibration.avi 6.9 GB     0              skipped               file exists                   
+sub-0235/sub-0235_ses-20260512T153155_cam46_video.avi       33.6 GB    0              skipped               file exists                   
+sub-0235/sub-0235_ses-20260512T153155_cam58_calibration.avi 6.9 GB     0              skipped               file exists                   
+sub-0235/sub-0235_ses-20260512T153155_cam58_video.avi       33.6 GB    0              skipped               file exists                   
+sub-0235/sub-0235_ses-20260512T153155_cam67_calibration.avi 6.9 GB     0              skipped               file exists                   
+sub-0235/sub-0235_ses-20260512T153155_cam67_video.avi       33.6 GB    0              skipped               file exists                   
+sub-0235/sub-0235_ses-20260512T153155_cam68_calibration.avi 6.9 GB     0              skipped               file exists                   
+sub-0235/sub-0235_ses-20260512T153155_cam68_video.avi       33.6 GB    0              skipped               file exists                   
+sub-0237/sub-0237_ses-20260512T153155_behavior+ecephys.nwb  1.7 GB     0              skipped               file exists                   
+Summary:                                                    206.2 GB         8.8 MB/s 12 skipped            1 should be edited online     
+                                                                                      1 done                1 exists (older) - reuploading
+                                                                                                            11 file exists                
