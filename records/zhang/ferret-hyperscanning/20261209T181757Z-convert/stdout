@@ -1,0 +1,4 @@
+Converting 1 recording(s) across 1 worker(s)
+0235HS5_0237HS6_20260521_102105.rec: no session-log row for 0235-0237 on 2026-05-21
+Converted 0235HS5_0237HS6_20260521_102105.rec -> /vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000547/sub-0235/sub-0235_ses-20260521T102105_behavior+ecephys.nwb, /vol/storage/ember/actions-runner/_work/ash-runner/ash-runner/ember-standardized/000547/sub-0237/sub-0237_ses-20260521T102105_behavior+ecephys.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
