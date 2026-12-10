@@ -1,0 +1,25 @@
+{
+  "ash_commit": "75a7a449f20b79dadaed89f2415bf3a1b86dbcc2",
+  "downloaded": [
+    "sourcedata/raw/luc3d/SLAP-2M/models/",
+    "sourcedata/raw/luc3d/SLAP-2M/sessions/2022-10-07/10072022164619/",
+    "sourcedata/raw/luc3d/SLAP-2M/README.md",
+    "sourcedata/raw/luc3d/SLAP-2M/manifest.csv",
+    "sourcedata/raw/luc3d/SLAP-2M/master_sheet.tsv",
+    "sourcedata/raw/luc3d/SLAP-2M/master_sheet_side_model.tsv",
+    "sourcedata/raw/luc3d/SLAP-2M/mouse_skeleton.toml",
+    "sourcedata/raw/luc3d/SLAP-2M/qc_sessions.csv",
+    "sourcedata/raw/luc3d/SLAP-2M/qc_views.csv"
+  ],
+  "force_overwrite": true,
+  "image": "docker://ghcr.io/brain-bbqs/talmo-u01da063581-ingest@sha256:fc967c336f18bf8829ec2e084a6383a71713ec860d8286ba4c2720f57c899354",
+  "incoming_dandiset_id": "000641",
+  "project": "talmo/slap-2m",
+  "script_path": "labs/talmo/code/convert_luc3d_to_bids.py",
+  "script_sha256": "b985ad0ad703b46d7d1ba457589df92c9e4156876e6bb7f54a007c88caec0764",
+  "sessions": [
+    "10072022164619"
+  ],
+  "standardized_dandiset_id": "000642",
+  "step": "convert"
+}
