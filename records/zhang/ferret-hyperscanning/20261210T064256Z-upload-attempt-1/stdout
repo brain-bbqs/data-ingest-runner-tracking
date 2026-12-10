@@ -1,0 +1,18 @@
+PATH                                                        SIZE     ERRORS   PROGRESS STATUS                MESSAGE                                                                                    
+dandiset.yaml                                               2.1 kB                     skipped               should be edited online                                                                    
+sub-0236/sub-0236_ses-20260408T155939_behavior+ecephys.nwb  1.8 GB     0               ERROR                 Failed to extract metadata: 500 Server Error: Internal Server Error for url: https://ont...
+sub-0236/sub-0236_ses-20260408T155939_cam14_calibration.avi 4.7 GB     0               skipped               file exists                                                                                
+sub-0236/sub-0236_ses-20260408T155939_cam14_video.avi       35.7 GB    0               skipped               file exists                                                                                
+sub-0236/sub-0236_ses-20260408T155939_cam46_calibration.avi 4.7 GB     0               skipped               file exists                                                                                
+sub-0236/sub-0236_ses-20260408T155939_cam46_video.avi       35.7 GB    0               skipped               file exists                                                                                
+sub-0236/sub-0236_ses-20260408T155939_cam58_calibration.avi 4.7 GB     0               skipped               file exists                                                                                
+sub-0236/sub-0236_ses-20260408T155939_cam58_video.avi       35.7 GB    0               skipped               file exists                                                                                
+sub-0236/sub-0236_ses-20260408T155939_cam67_calibration.avi 4.7 GB     0               skipped               file exists                                                                                
+sub-0236/sub-0236_ses-20260408T155939_cam67_video.avi       35.7 GB    0               skipped               file exists                                                                                
+sub-0236/sub-0236_ses-20260408T155939_cam68_calibration.avi 4.7 GB     0               skipped               file exists                                                                                
+sub-0236/sub-0236_ses-20260408T155939_cam68_video.avi       35.7 GB    0               skipped               file exists                                                                                
+sub-0237/sub-0237_ses-20260408T155939_behavior+ecephys.nwb  2.4 GB     0          100% done                  exists (older) - reuploading                                                               
+Summary:                                                    205.7 GB         12.0 MB/s 11 skipped            1 should be edited online                                                                  
+                                                                                       1 ERROR               1 Failed to extract metadata: some Server Error: Internal Server Error for url: https://...
+                                                                                       1 done                10 file exists                                                                             
+                                                                                                             1 exists (older) - reuploading                                                             
