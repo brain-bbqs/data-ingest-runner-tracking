@@ -1,0 +1,4 @@
+Converting 1 recording(s) across 1 worker(s)
+0236HS5_0237HS6_20260408_155939.rec: read through its correction. 0237's merged file sits in a folder named 0237HS8. Its own name and its serial say HS6.
+Converted 0236HS5_0237HS6_20260408_155939.rec -> /vol/storage/ember/ash-work/ember-standardized/000547/sub-0236/sub-0236_ses-20260408T155939_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0237/sub-0237_ses-20260408T155939_behavior+ecephys.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
