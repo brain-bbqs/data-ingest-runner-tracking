@@ -1,0 +1,5 @@
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+2026-12-10 12:11:27,493 [ WARNING] Server uses schema version 0.7.0 older than client's 0.8.0 (dandischema library 0.14.0). Library will attempt (but might fail) to downgrade outgoing metadata to this schema version on upload. Server might fail to validate such assets and you might not be able to publish this dandiset until server is upgraded. Alternatively, you may downgrade dandischema and reupload.
+2026-12-10 12:11:29,401 [    INFO] Found 13 files to consider
+2026-12-10 12:16:36,389 [    INFO] Logs saved in /home/cbaker/.local/state/dandi-cli/log/2026.12.10-12.11.27Z-798055.log
+Error: Failed to extract metadata: HTTPSConnectionPool(host='ontobee.org', port=443): Max retries exceeded with url: /ontology/rdf/NCBITaxon?iri=http://purl.obolibrary.org/obo/NCBITaxon_9669 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ontobee.org', port=443) at 0x7fb2494cc690>, 'Connection to ontobee.org timed out. (connect timeout=30)')). Verify the file format is correct and supported.
