@@ -13,7 +13,7 @@
 	image = envs/shepherd-r34da059723-ingest.sif
 	cmdexec = duct --fail-time 0 apptainer exec --cleanenv {img} {cmd}
 [datalad "containers.sanes-r34da059513-ingest"]
-	updateurl = docker://ghcr.io/brain-bbqs/sanes-r34da059513-ingest@sha256:2b413fd9b8d360a4bca7773a38e880ecd798c91cb8ed81588c5997ef9df0af60
+	updateurl = docker://ghcr.io/brain-bbqs/sanes-r34da059513-ingest@sha256:973f97d53eaee5ebaedb362c0bdcdbc998664801a3de20667d7c8dbe51fc465f
 	image = envs/sanes-r34da059513-ingest.sif
 	cmdexec = duct --fail-time 0 apptainer exec --cleanenv {img} {cmd}
 [datalad "containers.suthana-in-lab-r61mh135106-ingest"]
