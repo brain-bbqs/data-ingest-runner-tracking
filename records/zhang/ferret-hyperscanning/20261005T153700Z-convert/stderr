@@ -1,0 +1,218 @@
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+Converting recordings:   0%|          | 0/68 [00:00<?, ?rec/s]                                                              Converting recordings:   0%|          | 0/68 [07:58<?, ?rec/s]Converting recordings:   1%|▏         | 1/68 [07:58<8:54:48, 478.93s/rec]                                                                         Converting recordings:   1%|▏         | 1/68 [10:00<8:54:48, 478.93s/rec]Converting recordings:   3%|▎         | 2/68 [10:00<4:55:20, 268.50s/rec]                                                                         Converting recordings:   3%|▎         | 2/68 [20:45<4:55:20, 268.50s/rec]Converting recordings:   4%|▍         | 3/68 [20:45<7:57:18, 440.59s/rec]                                                                         Converting recordings:   4%|▍         | 3/68 [29:57<7:57:18, 440.59s/rec]Converting recordings:   6%|▌         | 4/68 [29:57<8:36:47, 484.49s/rec]                                                                         Converting recordings:   6%|▌         | 4/68 [42:49<8:36:47, 484.49s/rec]Converting recordings:   7%|▋         | 5/68 [42:49<10:17:42, 588.29s/rec]                                                                          Converting recordings:   7%|▋         | 5/68 [46:34<10:17:42, 588.29s/rec]Converting recordings:   9%|▉         | 6/68 [46:34<8:00:20, 464.84s/rec]                                                                          Converting recordings:   9%|▉         | 6/68 [1:01:56<8:00:20, 464.84s/rec]Converting recordings:  10%|█         | 7/68 [1:01:56<10:24:19, 614.09s/rec]                                                                            Converting recordings:  10%|█         | 7/68 [1:04:54<10:24:19, 614.09s/rec]Converting recordings:  12%|█▏        | 8/68 [1:04:54<7:55:21, 475.36s/rec]                                                                            Converting recordings:  12%|█▏        | 8/68 [1:16:18<7:55:21, 475.36s/rec]Converting recordings:  13%|█▎        | 9/68 [1:16:18<8:51:40, 540.69s/rec]                                                                           Converting recordings:  13%|█▎        | 9/68 [1:23:36<8:51:40, 540.69s/rec]Converting recordings:  15%|█▍        | 10/68 [1:23:36<8:11:59, 508.96s/rec]                                                                            Converting recordings:  15%|█▍        | 10/68 [1:37:30<8:11:59, 508.96s/rec]Converting recordings:  16%|█▌        | 11/68 [1:37:30<9:37:48, 608.23s/rec]                                                                            Converting recordings:  16%|█▌        | 11/68 [1:42:48<9:37:48, 608.23s/rec]Converting recordings:  18%|█▊        | 12/68 [1:42:48<8:05:26, 520.12s/rec]                                                                            Converting recordings:  18%|█▊        | 12/68 [1:55:55<8:05:26, 520.12s/rec]Converting recordings:  19%|█▉        | 13/68 [1:55:55<9:10:49, 600.90s/rec]                                                                            Converting recordings:  19%|█▉        | 13/68 [2:01:06<9:10:49, 600.90s/rec]Converting recordings:  21%|██        | 14/68 [2:01:06<7:42:07, 513.47s/rec]concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/concurrent/futures/process.py", line 254, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py", line 97, in convert_recording
+    written = convert_session(
+        rec=rec_dir, output_dir=standardized_dir, cfg=cfg, session_log=session_log, overwrite=overwrite
+    )
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/_zhang_ferret_hyperscanning_to_nwb.py", line 489, in convert_session
+    raise FileNotFoundError(f"no merged ephys file at {', '.join(str(path) for path in missing_ephys)}")
+FileNotFoundError: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.20.2026/0235HS3_0237HS4_20260320_102109.rec/0237HS4/0235HS3_0237HS4_20260320_102109_0237HS4_merged.rec
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py", line 192, in _convert_pending
+    yield rec_dir, future.result(), None
+                   ~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.20.2026/0235HS3_0237HS4_20260320_102109.rec/0237HS4/0235HS3_0237HS4_20260320_102109_0237HS4_merged.rec
+FAILED: /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.20.2026/0235HS3_0237HS4_20260320_102109.rec: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.20.2026/0235HS3_0237HS4_20260320_102109.rec/0237HS4/0235HS3_0237HS4_20260320_102109_0237HS4_merged.rec
+Converting recordings:  22%|██▏       | 15/68 [2:01:07<5:16:53, 358.75s/rec]concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/concurrent/futures/process.py", line 254, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py", line 97, in convert_recording
+    written = convert_session(
+        rec=rec_dir, output_dir=standardized_dir, cfg=cfg, session_log=session_log, overwrite=overwrite
+    )
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/_zhang_ferret_hyperscanning_to_nwb.py", line 489, in convert_session
+    raise FileNotFoundError(f"no merged ephys file at {', '.join(str(path) for path in missing_ephys)}")
+FileNotFoundError: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.25.2026/0235HS3_0237HS4_20260325_124806.rec/0235HS3/0235HS3_0237HS4_20260325_124806_0235HS3_merged.rec
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py", line 192, in _convert_pending
+    yield rec_dir, future.result(), None
+                   ~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.25.2026/0235HS3_0237HS4_20260325_124806.rec/0235HS3/0235HS3_0237HS4_20260325_124806_0235HS3_merged.rec
+FAILED: /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.25.2026/0235HS3_0237HS4_20260325_124806.rec: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.25.2026/0235HS3_0237HS4_20260325_124806.rec/0235HS3/0235HS3_0237HS4_20260325_124806_0235HS3_merged.rec
+                                                                            Converting recordings:  22%|██▏       | 15/68 [2:02:07<5:16:53, 358.75s/rec]Converting recordings:  25%|██▌       | 17/68 [2:02:07<2:55:47, 206.81s/rec]                                                                            Converting recordings:  25%|██▌       | 17/68 [2:13:13<2:55:47, 206.81s/rec]Converting recordings:  26%|██▋       | 18/68 [2:13:13<4:27:13, 320.68s/rec]concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/concurrent/futures/process.py", line 254, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py", line 97, in convert_recording
+    written = convert_session(
+        rec=rec_dir, output_dir=standardized_dir, cfg=cfg, session_log=session_log, overwrite=overwrite
+    )
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/_zhang_ferret_hyperscanning_to_nwb.py", line 489, in convert_session
+    raise FileNotFoundError(f"no merged ephys file at {', '.join(str(path) for path in missing_ephys)}")
+FileNotFoundError: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.30.2026/0235HS3_0237HS4_20260330_150816.rec/0235HS3/0235HS3_0237HS4_20260330_150816_0235HS3_merged.rec, /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.30.2026/0235HS3_0237HS4_20260330_150816.rec/0237HS4/0235HS3_0237HS4_20260330_150816_0237HS4_merged.rec
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py", line 192, in _convert_pending
+    yield rec_dir, future.result(), None
+                   ~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.30.2026/0235HS3_0237HS4_20260330_150816.rec/0235HS3/0235HS3_0237HS4_20260330_150816_0235HS3_merged.rec, /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.30.2026/0235HS3_0237HS4_20260330_150816.rec/0237HS4/0235HS3_0237HS4_20260330_150816_0237HS4_merged.rec
+FAILED: /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.30.2026/0235HS3_0237HS4_20260330_150816.rec: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.30.2026/0235HS3_0237HS4_20260330_150816.rec/0235HS3/0235HS3_0237HS4_20260330_150816_0235HS3_merged.rec, /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/03.30.2026/0235HS3_0237HS4_20260330_150816.rec/0237HS4/0235HS3_0237HS4_20260330_150816_0237HS4_merged.rec
+                                                                            Converting recordings:  26%|██▋       | 18/68 [2:14:29<4:27:13, 320.68s/rec]Converting recordings:  29%|██▉       | 20/68 [2:14:29<2:42:41, 203.37s/rec]                                                                            Converting recordings:  29%|██▉       | 20/68 [2:25:10<2:42:41, 203.37s/rec]Converting recordings:  31%|███       | 21/68 [2:25:10<3:57:46, 303.54s/rec]                                                                            Converting recordings:  31%|███       | 21/68 [2:25:56<3:57:46, 303.54s/rec]Converting recordings:  32%|███▏      | 22/68 [2:25:56<3:04:04, 240.10s/rec]                                                                            Converting recordings:  32%|███▏      | 22/68 [2:37:22<3:04:04, 240.10s/rec]Converting recordings:  34%|███▍      | 23/68 [2:37:22<4:27:04, 356.10s/rec]                                                                            Converting recordings:  34%|███▍      | 23/68 [2:40:33<4:27:04, 356.10s/rec]Converting recordings:  35%|███▌      | 24/68 [2:40:33<3:48:22, 311.41s/rec]                                                                            Converting recordings:  35%|███▌      | 24/68 [2:48:43<3:48:22, 311.41s/rec]Converting recordings:  37%|███▋      | 25/68 [2:48:43<4:18:48, 361.14s/rec]                                                                            Converting recordings:  37%|███▋      | 25/68 [2:50:39<4:18:48, 361.14s/rec]Converting recordings:  38%|███▊      | 26/68 [2:50:39<3:23:54, 291.30s/rec]                                                                            Converting recordings:  38%|███▊      | 26/68 [3:07:48<3:23:54, 291.30s/rec]Converting recordings:  40%|███▉      | 27/68 [3:07:48<5:44:53, 504.73s/rec]                                                                            Converting recordings:  40%|███▉      | 27/68 [3:22:59<5:44:53, 504.73s/rec]Converting recordings:  41%|████      | 28/68 [3:22:59<6:55:44, 623.61s/rec]                                                                            Converting recordings:  41%|████      | 28/68 [3:24:50<6:55:44, 623.61s/rec]Converting recordings:  43%|████▎     | 29/68 [3:24:50<5:07:09, 472.56s/rec]concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/concurrent/futures/process.py", line 254, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py", line 97, in convert_recording
+    written = convert_session(
+        rec=rec_dir, output_dir=standardized_dir, cfg=cfg, session_log=session_log, overwrite=overwrite
+    )
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/_zhang_ferret_hyperscanning_to_nwb.py", line 489, in convert_session
+    raise FileNotFoundError(f"no merged ephys file at {', '.join(str(path) for path in missing_ephys)}")
+FileNotFoundError: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.25.2026/0235HS6_0237HS6_20260425_132118.rec/0235HS6/0235HS6_0237HS6_20260425_132118_0235HS6_merged.rec, /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.25.2026/0235HS6_0237HS6_20260425_132118.rec/0237HS6/0235HS6_0237HS6_20260425_132118_0237HS6_merged.rec
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py", line 192, in _convert_pending
+    yield rec_dir, future.result(), None
+                   ~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.25.2026/0235HS6_0237HS6_20260425_132118.rec/0235HS6/0235HS6_0237HS6_20260425_132118_0235HS6_merged.rec, /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.25.2026/0235HS6_0237HS6_20260425_132118.rec/0237HS6/0235HS6_0237HS6_20260425_132118_0237HS6_merged.rec
+FAILED: /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.25.2026/0235HS6_0237HS6_20260425_132118.rec: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.25.2026/0235HS6_0237HS6_20260425_132118.rec/0235HS6/0235HS6_0237HS6_20260425_132118_0235HS6_merged.rec, /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0235-0237/04.25.2026/0235HS6_0237HS6_20260425_132118.rec/0237HS6/0235HS6_0237HS6_20260425_132118_0237HS6_merged.rec
+Converting recordings:  44%|████▍     | 30/68 [3:24:50<3:30:44, 332.74s/rec]                                                                            Converting recordings:  44%|████▍     | 30/68 [3:54:31<3:30:44, 332.74s/rec]Converting recordings:  46%|████▌     | 31/68 [3:54:31<7:50:44, 763.35s/rec]                                                                            Converting recordings:  46%|████▌     | 31/68 [3:55:25<7:50:44, 763.35s/rec]Converting recordings:  47%|████▋     | 32/68 [3:55:25<5:30:59, 551.64s/rec]                                                                            Converting recordings:  47%|████▋     | 32/68 [4:23:17<5:30:59, 551.64s/rec]Converting recordings:  49%|████▊     | 33/68 [4:23:17<8:37:01, 886.34s/rec]                                                                            Converting recordings:  49%|████▊     | 33/68 [4:25:17<8:37:01, 886.34s/rec]Converting recordings:  50%|█████     | 34/68 [4:25:17<6:12:21, 657.11s/rec]                                                                            Converting recordings:  50%|█████     | 34/68 [4:44:49<6:12:21, 657.11s/rec]Converting recordings:  51%|█████▏    | 35/68 [4:44:49<7:26:19, 811.49s/rec]                                                                            Converting recordings:  51%|█████▏    | 35/68 [4:49:48<7:26:19, 811.49s/rec]Converting recordings:  53%|█████▎    | 36/68 [4:49:48<5:50:47, 657.74s/rec]                                                                            Converting recordings:  53%|█████▎    | 36/68 [5:13:19<5:50:47, 657.74s/rec]Converting recordings:  54%|█████▍    | 37/68 [5:13:19<7:36:30, 883.57s/rec]                                                                            Converting recordings:  54%|█████▍    | 37/68 [5:15:29<7:36:30, 883.57s/rec]Converting recordings:  56%|█████▌    | 38/68 [5:15:29<5:28:53, 657.78s/rec]                                                                            Converting recordings:  56%|█████▌    | 38/68 [5:48:13<5:28:53, 657.78s/rec]Converting recordings:  57%|█████▋    | 39/68 [5:48:13<8:27:07, 1049.22s/rec]                                                                             Converting recordings:  57%|█████▋    | 39/68 [5:50:55<8:27:07, 1049.22s/rec]Converting recordings:  59%|█████▉    | 40/68 [5:50:55<6:05:33, 783.35s/rec]                                                                             Converting recordings:  59%|█████▉    | 40/68 [5:56:22<6:05:33, 783.35s/rec]Converting recordings:  60%|██████    | 41/68 [5:56:22<4:50:54, 646.46s/rec]                                                                            Converting recordings:  60%|██████    | 41/68 [6:07:22<4:50:54, 646.46s/rec]Converting recordings:  62%|██████▏   | 42/68 [6:07:22<4:41:55, 650.61s/rec]                                                                            Converting recordings:  62%|██████▏   | 42/68 [6:13:16<4:41:55, 650.61s/rec]Converting recordings:  63%|██████▎   | 43/68 [6:13:16<3:53:57, 561.49s/rec]                                                                            Converting recordings:  63%|██████▎   | 43/68 [6:13:25<3:53:57, 561.49s/rec]Converting recordings:  65%|██████▍   | 44/68 [6:13:25<2:38:16, 395.70s/rec]                                                                            Converting recordings:  65%|██████▍   | 44/68 [6:30:00<2:38:16, 395.70s/rec]Converting recordings:  66%|██████▌   | 45/68 [6:30:00<3:40:38, 575.59s/rec]                                                                            Converting recordings:  66%|██████▌   | 45/68 [6:30:40<3:40:38, 575.59s/rec]Converting recordings:  68%|██████▊   | 46/68 [6:30:40<2:32:06, 414.85s/rec]                                                                            Converting recordings:  68%|██████▊   | 46/68 [6:42:38<2:32:06, 414.85s/rec]Converting recordings:  69%|██████▉   | 47/68 [6:42:38<2:57:04, 505.93s/rec]                                                                            Converting recordings:  69%|██████▉   | 47/68 [6:44:34<2:57:04, 505.93s/rec]Converting recordings:  71%|███████   | 48/68 [6:44:34<2:09:35, 388.77s/rec]concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/concurrent/futures/process.py", line 254, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py", line 97, in convert_recording
+    written = convert_session(
+        rec=rec_dir, output_dir=standardized_dir, cfg=cfg, session_log=session_log, overwrite=overwrite
+    )
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/_zhang_ferret_hyperscanning_to_nwb.py", line 489, in convert_session
+    raise FileNotFoundError(f"no merged ephys file at {', '.join(str(path) for path in missing_ephys)}")
+FileNotFoundError: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_101851.rec/0236HS3/0236HS3_0237HS4_20260331_101851_0236HS3_merged.rec, /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_101851.rec/0237HS4/0236HS3_0237HS4_20260331_101851_0237HS4_merged.rec
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py", line 192, in _convert_pending
+    yield rec_dir, future.result(), None
+                   ~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_101851.rec/0236HS3/0236HS3_0237HS4_20260331_101851_0236HS3_merged.rec, /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_101851.rec/0237HS4/0236HS3_0237HS4_20260331_101851_0237HS4_merged.rec
+FAILED: /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_101851.rec: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_101851.rec/0236HS3/0236HS3_0237HS4_20260331_101851_0236HS3_merged.rec, /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_101851.rec/0237HS4/0236HS3_0237HS4_20260331_101851_0237HS4_merged.rec
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/concurrent/futures/process.py", line 254, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py", line 97, in convert_recording
+    written = convert_session(
+        rec=rec_dir, output_dir=standardized_dir, cfg=cfg, session_log=session_log, overwrite=overwrite
+    )
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/_zhang_ferret_hyperscanning_to_nwb.py", line 489, in convert_session
+    raise FileNotFoundError(f"no merged ephys file at {', '.join(str(path) for path in missing_ephys)}")
+FileNotFoundError: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_110624.rec/0236HS3/0236HS3_0237HS4_20260331_110624_0236HS3_merged.rec, /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_110624.rec/0237HS4/0236HS3_0237HS4_20260331_110624_0237HS4_merged.rec
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py", line 192, in _convert_pending
+    yield rec_dir, future.result(), None
+                   ~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_110624.rec/0236HS3/0236HS3_0237HS4_20260331_110624_0236HS3_merged.rec, /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_110624.rec/0237HS4/0236HS3_0237HS4_20260331_110624_0237HS4_merged.rec
+FAILED: /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_110624.rec: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_110624.rec/0236HS3/0236HS3_0237HS4_20260331_110624_0236HS3_merged.rec, /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/03.31.2026/0236HS3_0237HS4_20260331_110624.rec/0237HS4/0236HS3_0237HS4_20260331_110624_0237HS4_merged.rec
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/concurrent/futures/process.py", line 254, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py", line 97, in convert_recording
+    written = convert_session(
+        rec=rec_dir, output_dir=standardized_dir, cfg=cfg, session_log=session_log, overwrite=overwrite
+    )
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/_zhang_ferret_hyperscanning_to_nwb.py", line 489, in convert_session
+    raise FileNotFoundError(f"no merged ephys file at {', '.join(str(path) for path in missing_ephys)}")
+FileNotFoundError: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.01.2026/0236HS3_0237HS4_20260401_130419.rec/0236HS3/0236HS3_0237HS4_20260401_130419_0236HS3_merged.rec, /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.01.2026/0236HS3_0237HS4_20260401_130419.rec/0237HS4/0236HS3_0237HS4_20260401_130419_0237HS4_merged.rec
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py", line 192, in _convert_pending
+    yield rec_dir, future.result(), None
+                   ~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.01.2026/0236HS3_0237HS4_20260401_130419.rec/0236HS3/0236HS3_0237HS4_20260401_130419_0236HS3_merged.rec, /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.01.2026/0236HS3_0237HS4_20260401_130419.rec/0237HS4/0236HS3_0237HS4_20260401_130419_0237HS4_merged.rec
+FAILED: /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.01.2026/0236HS3_0237HS4_20260401_130419.rec: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.01.2026/0236HS3_0237HS4_20260401_130419.rec/0236HS3/0236HS3_0237HS4_20260401_130419_0236HS3_merged.rec, /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.01.2026/0236HS3_0237HS4_20260401_130419.rec/0237HS4/0236HS3_0237HS4_20260401_130419_0237HS4_merged.rec
+                                                                            Converting recordings:  71%|███████   | 48/68 [7:02:08<2:09:35, 388.77s/rec]Converting recordings:  76%|███████▋  | 52/68 [7:02:08<1:22:33, 309.61s/rec]concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/concurrent/futures/process.py", line 254, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py", line 97, in convert_recording
+    written = convert_session(
+        rec=rec_dir, output_dir=standardized_dir, cfg=cfg, session_log=session_log, overwrite=overwrite
+    )
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/_zhang_ferret_hyperscanning_to_nwb.py", line 489, in convert_session
+    raise FileNotFoundError(f"no merged ephys file at {', '.join(str(path) for path in missing_ephys)}")
+FileNotFoundError: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.08.2026/0236HS5_0237HS6_20260408_155939.rec/0237HS6/0236HS5_0237HS6_20260408_155939_0237HS6_merged.rec
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py", line 192, in _convert_pending
+    yield rec_dir, future.result(), None
+                   ~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.08.2026/0236HS5_0237HS6_20260408_155939.rec/0237HS6/0236HS5_0237HS6_20260408_155939_0237HS6_merged.rec
+FAILED: /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.08.2026/0236HS5_0237HS6_20260408_155939.rec: no merged ephys file at /vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.08.2026/0236HS5_0237HS6_20260408_155939.rec/0237HS6/0236HS5_0237HS6_20260408_155939_0237HS6_merged.rec
+Converting recordings:  78%|███████▊  | 53/68 [7:02:08<1:03:10, 252.69s/rec]                                                                            Converting recordings:  78%|███████▊  | 53/68 [7:05:24<1:03:10, 252.69s/rec]Converting recordings:  79%|███████▉  | 54/68 [7:05:24<56:12, 240.88s/rec]                                                                            Converting recordings:  79%|███████▉  | 54/68 [7:21:47<56:12, 240.88s/rec]Converting recordings:  81%|████████  | 55/68 [7:21:47<1:29:04, 411.14s/rec]                                                                            Converting recordings:  81%|████████  | 55/68 [7:26:44<1:29:04, 411.14s/rec]Converting recordings:  82%|████████▏ | 56/68 [7:26:44<1:16:34, 382.86s/rec]                                                                            Converting recordings:  82%|████████▏ | 56/68 [7:50:44<1:16:34, 382.86s/rec]Converting recordings:  84%|████████▍ | 57/68 [7:50:44<2:00:43, 658.48s/rec]                                                                            Converting recordings:  84%|████████▍ | 57/68 [7:51:50<2:00:43, 658.48s/rec]Converting recordings:  85%|████████▌ | 58/68 [7:51:50<1:22:56, 497.64s/rec]                                                                            Converting recordings:  85%|████████▌ | 58/68 [8:18:22<1:22:56, 497.64s/rec]Converting recordings:  87%|████████▋ | 59/68 [8:18:22<2:00:29, 803.24s/rec]                                                                            Converting recordings:  87%|████████▋ | 59/68 [8:23:23<2:00:29, 803.24s/rec]Converting recordings:  88%|████████▊ | 60/68 [8:23:23<1:28:00, 660.01s/rec]                                                                            Converting recordings:  88%|████████▊ | 60/68 [8:43:35<1:28:00, 660.01s/rec]Converting recordings:  90%|████████▉ | 61/68 [8:43:35<1:35:38, 819.76s/rec]                                                                            Converting recordings:  90%|████████▉ | 61/68 [8:49:37<1:35:38, 819.76s/rec]Converting recordings:  91%|█████████ | 62/68 [8:49:37<1:08:34, 685.81s/rec]                                                                            Converting recordings:  91%|█████████ | 62/68 [9:14:16<1:08:34, 685.81s/rec]Converting recordings:  93%|█████████▎| 63/68 [9:14:16<1:16:39, 919.83s/rec]                                                                            Converting recordings:  93%|█████████▎| 63/68 [9:20:47<1:16:39, 919.83s/rec]Converting recordings:  94%|█████████▍| 64/68 [9:20:47<50:51, 762.90s/rec]                                                                            Converting recordings:  94%|█████████▍| 64/68 [9:49:06<50:51, 762.90s/rec]Converting recordings:  96%|█████████▌| 65/68 [9:49:06<52:04, 1041.36s/rec]                                                                           Converting recordings:  96%|█████████▌| 65/68 [9:50:58<52:04, 1041.36s/rec]Converting recordings:  97%|█████████▋| 66/68 [9:50:58<25:28, 764.37s/rec]                                                                           Converting recordings:  97%|█████████▋| 66/68 [10:10:52<25:28, 764.37s/rec]Converting recordings:  99%|█████████▊| 67/68 [10:10:52<14:52, 892.66s/rec]                                                                           Converting recordings:  99%|█████████▊| 67/68 [10:21:06<14:52, 892.66s/rec]Converting recordings: 100%|██████████| 68/68 [10:21:06<00:00, 809.36s/rec]Converting recordings: 100%|██████████| 68/68 [10:21:09<00:00, 548.09s/rec]
