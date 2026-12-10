@@ -397,10 +397,10 @@
       "uploaded": true
     },
     "10302022033652": {
-      "converted_at": "2026-12-05T01:57:16+00:00",
-      "script_sha256": "6f8dfc591b574bbb0cbbe333f4a83c65ac07b98b6457d9867487235bdfd960fa",
+      "converted_at": "2026-12-10T16:31:14+00:00",
+      "script_sha256": "b985ad0ad703b46d7d1ba457589df92c9e4156876e6bb7f54a007c88caec0764",
       "source_path": "sourcedata/raw/luc3d/SLAP-2M/sessions/2022-10-30/10302022033652",
-      "uploaded": true
+      "uploaded": false
     },
     "10302022034217": {
       "converted_at": "2026-12-10T16:29:32+00:00",
@@ -445,8 +445,8 @@
       "uploaded": true
     }
   },
-  "last_run_at": "2026-12-10T16:29:32+00:00",
+  "last_run_at": "2026-12-10T16:31:14+00:00",
   "script_sha256": "b985ad0ad703b46d7d1ba457589df92c9e4156876e6bb7f54a007c88caec0764",
   "unconverted": {},
-  "upload_pending": false
+  "upload_pending": true
 }
