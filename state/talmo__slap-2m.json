@@ -442,11 +442,11 @@
       "converted_at": "2026-12-10T16:17:43+00:00",
       "script_sha256": "b985ad0ad703b46d7d1ba457589df92c9e4156876e6bb7f54a007c88caec0764",
       "source_path": "sourcedata/raw/luc3d/SLAP-2M/sessions/2022-10-30/10302022044354",
-      "uploaded": false
+      "uploaded": true
     }
   },
   "last_run_at": "2026-12-10T16:17:43+00:00",
   "script_sha256": "b985ad0ad703b46d7d1ba457589df92c9e4156876e6bb7f54a007c88caec0764",
   "unconverted": {},
-  "upload_pending": true
+  "upload_pending": false
 }
