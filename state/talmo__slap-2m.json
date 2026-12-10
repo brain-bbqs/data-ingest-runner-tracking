@@ -172,7 +172,7 @@
       "converted_at": "2026-12-10T18:01:08+00:00",
       "script_sha256": "b985ad0ad703b46d7d1ba457589df92c9e4156876e6bb7f54a007c88caec0764",
       "source_path": "sourcedata/raw/luc3d/SLAP-2M/sessions/2022-10-07/10072022183527",
-      "uploaded": false
+      "uploaded": true
     },
     "10072022184618": {
       "converted_at": "2026-12-10T17:59:19+00:00",
@@ -448,5 +448,5 @@
   "last_run_at": "2026-12-10T18:01:08+00:00",
   "script_sha256": "b985ad0ad703b46d7d1ba457589df92c9e4156876e6bb7f54a007c88caec0764",
   "unconverted": {},
-  "upload_pending": true
+  "upload_pending": false
 }
