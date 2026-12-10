@@ -1,0 +1,23 @@
+{
+  "ash_commit": "75a7a449f20b79dadaed89f2415bf3a1b86dbcc2",
+  "downloaded": [
+    "sourcedata/raw/luc3d/MouseDyad-10M/models/",
+    "sourcedata/raw/luc3d/MouseDyad-10M/sessions/20250905_171829/",
+    "sourcedata/raw/luc3d/MouseDyad-10M/README.md",
+    "sourcedata/raw/luc3d/MouseDyad-10M/manifest.csv",
+    "sourcedata/raw/luc3d/MouseDyad-10M/mouse_skeleton.toml",
+    "sourcedata/raw/luc3d/MouseDyad-10M/qc_sessions.csv",
+    "sourcedata/raw/luc3d/MouseDyad-10M/qc_views.csv"
+  ],
+  "force_overwrite": true,
+  "image": "docker://ghcr.io/brain-bbqs/talmo-u01da063581-ingest@sha256:fc967c336f18bf8829ec2e084a6383a71713ec860d8286ba4c2720f57c899354",
+  "incoming_dandiset_id": "000641",
+  "project": "talmo/mouse-dyad-10m",
+  "script_path": "labs/talmo/code/convert_luc3d_to_bids.py",
+  "script_sha256": "1743dfadbf6c189a81f4b356be5299728f8cdd55442981c9a97351eff793dcc9",
+  "sessions": [
+    "20250905_171829"
+  ],
+  "standardized_dandiset_id": "000643",
+  "step": "convert"
+}
