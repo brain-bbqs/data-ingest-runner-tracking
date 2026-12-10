@@ -1,0 +1,29 @@
+PATH                                                        SIZE     ERRORS  PROGRESS STATUS                MESSAGE                       
+dandiset.yaml                                               2.1 kB                    skipped               should be edited online       
+sub-0236/sub-0236_ses-20260416T100056_behavior+ecephys.nwb  2.6 GB     0         100% done                  exists (older) - reuploading  
+sub-0236/sub-0236_ses-20260416T100056_cam14_calibration.avi 5.6 GB     0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260416T100056_cam14_video.avi       51.3 GB    0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260416T100056_cam46_calibration.avi 5.6 GB     0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260416T100056_cam46_video.avi       51.3 GB    0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260416T100056_cam58_calibration.avi 5.6 GB     0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260416T100056_cam58_video.avi       51.3 GB    0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260416T100056_cam67_calibration.avi 5.6 GB     0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260416T100056_cam67_video.avi       51.3 GB    0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260416T100056_cam68_calibration.avi 5.6 GB     0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260416T100056_cam68_video.avi       51.3 GB    0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260417T150304_behavior+ecephys.nwb  2.1 GB     0         100% done                  exists (older) - reuploading  
+sub-0236/sub-0236_ses-20260417T150304_cam14_calibration.avi 7.3 GB     0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260417T150304_cam14_video.avi       42.3 GB    0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260417T150304_cam46_calibration.avi 7.3 GB     0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260417T150304_cam46_video.avi       42.3 GB    0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260417T150304_cam58_calibration.avi 7.3 GB     0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260417T150304_cam58_video.avi       42.3 GB    0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260417T150304_cam67_calibration.avi 7.3 GB     0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260417T150304_cam67_video.avi       42.3 GB    0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260417T150304_cam68_calibration.avi 7.3 GB     0              skipped               file exists                   
+sub-0236/sub-0236_ses-20260417T150304_cam68_video.avi       42.3 GB    0              skipped               file exists                   
+sub-0237/sub-0237_ses-20260416T100056_behavior+ecephys.nwb  2.5 GB     0              skipped               file exists                   
+sub-0237/sub-0237_ses-20260417T150304_behavior+ecephys.nwb  2.1 GB     0         100% done                  exists (older) - reuploading  
+Summary:                                                    541.5 GB        14.2 MB/s 22 skipped            1 should be edited online     
+                                                                                      3 done                3 exists (older) - reuploading
+                                                                                                            21 file exists                
