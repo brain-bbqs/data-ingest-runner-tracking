@@ -1,0 +1,3220 @@
+{
+  "command": [
+    "python3",
+    "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py",
+    "--input",
+    "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480",
+    "--output",
+    "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-standardized/000547",
+    "--config",
+    "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/config.yaml",
+    "--overwrite"
+  ],
+  "exit_code": 1,
+  "finished_at": "2026-10-04T11:39:25+00:00",
+  "removed": [],
+  "root": "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-standardized/000547",
+  "started_at": "2026-10-04T05:35:05+00:00",
+  "written": [
+    {
+      "path": "sub-0235/sub-0235_ses-20260313T102520_cam14_video.avi",
+      "sha256": "44035e376499f403d3df7962e13b420c4b23d04a1166e605796015a50c595118",
+      "size": 19488198838
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260313T102520_cam46_video.avi",
+      "sha256": "6ac6ad7de1d2bf7555e05c2536c8b266b0f31bc9d410edceaa50f2310677a708",
+      "size": 19488198838
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260313T102520_cam58_video.avi",
+      "sha256": "e7db7b2c2d1f71c84c6fd379ba6a288cf77bb8aef550202f54b3ddb817941c5a",
+      "size": 19488198838
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260313T102520_cam67_video.avi",
+      "sha256": "293c67118a227d3ac8e353db11f10563652e244010f9610434019a5dc3ba8981",
+      "size": 19488198838
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260313T102520_cam68_video.avi",
+      "sha256": "8a3e73eeed3341204235ba1792ab829ce4c9ae1b4ceefcfb2287d2282602e056",
+      "size": 19488198838
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260320T102109_cam14_calibration.avi",
+      "sha256": "8e7d9c700d09519d22fc8725d3c886a9f58fd934a51c5e03cd5fcc1aae809284",
+      "size": 6105140558
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260320T102109_cam14_video.avi",
+      "sha256": "67a1571abcc8670b2b47380311e343a495aa6e9b3c0aaa057b61e3468fa6f3bf",
+      "size": 20603307886
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260320T102109_cam46_calibration.avi",
+      "sha256": "c0173b075bdf6b785fa43469ee44d01018f47443221a97992b46c52967e4b565",
+      "size": 6107473422
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260320T102109_cam46_video.avi",
+      "sha256": "6f3c1beaa9fd08a74479d8cb99625aafcfc8822e6f14d3077ec3a5074efad249",
+      "size": 20604474318
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260320T102109_cam58_calibration.avi",
+      "sha256": "54965b9bffda627b38fe04d5030945431da82c8765977573ecca0b5d5589ed0c",
+      "size": 6107473422
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260320T102109_cam58_video.avi",
+      "sha256": "430ad00648b45abfcc077af3a28ac08db81e10cb11879c70920852dbf9caef75",
+      "size": 20602141454
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260320T102109_cam67_calibration.avi",
+      "sha256": "7c64ba2bba113d59653752a46382d83b239db374f1ca794f929f58fa11b4f276",
+      "size": 6105140558
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260320T102109_cam67_video.avi",
+      "sha256": "089b238d15b45046041646cca1f84eb30f82c9471b4bb4e3ad3f296773f172d6",
+      "size": 20603891102
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260320T102109_cam68_calibration.avi",
+      "sha256": "9bfd23f6ee782773f2a6823e528a8ff45755d95727b0d6b497da1877d078fdef",
+      "size": 6105140558
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260320T102109_cam68_video.avi",
+      "sha256": "d72f25d5119d161b2acd9471dd1d32509989548bad2d119b2e6b5d8d48f61d53",
+      "size": 20602141454
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260325T124806_cam14_calibration.avi",
+      "sha256": "8e05a7905e927ef033cf3518fdd94f00b11fbb97249f879bd7cddb97bfc92f9f",
+      "size": 3841095934
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260325T124806_cam14_video.avi",
+      "sha256": "7c59277887531778e818afe3dbb22d343eb53771dd19b2bb4302383eb6d388d9",
+      "size": 41313309110
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260325T124806_cam46_calibration.avi",
+      "sha256": "4a761c603e73c78fc532e6492cb367596bf857a8b3cce99ee026e4d943eee97e",
+      "size": 3841095934
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260325T124806_cam46_video.avi",
+      "sha256": "7f6e0eb3e3350851b309583791d752ce975d8446f29cc7796ccdf1ff35079a02",
+      "size": 41312725894
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260325T124806_cam58_calibration.avi",
+      "sha256": "c3b1e5cf86ef3645bfe80c312c67f0448bb3356dc226df32495a1d394f5b8532",
+      "size": 3841095934
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260325T124806_cam58_video.avi",
+      "sha256": "75b9a5c100c9527e7196cce510305ecf2006737a3a75fb33499d002e6b28cea0",
+      "size": 41312725894
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260325T124806_cam67_calibration.avi",
+      "sha256": "08a372a96ec2c3f87c6096ff3e0a39347be8132e2edd47ee52226363ad2a84e7",
+      "size": 3841095934
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260325T124806_cam67_video.avi",
+      "sha256": "165786a52ba178e1a6d6d6e13444fff63b6f181d27bdd50814b9a2d35ca788af",
+      "size": 41313309110
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260325T124806_cam68_calibration.avi",
+      "sha256": "179ecb4b40cb09c43e8a5a6eb6751d7903398e3d867eacf72340995388cd8a40",
+      "size": 3841095934
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260325T124806_cam68_video.avi",
+      "sha256": "6de12b2d8251c43b40affafdb228e4b9123b0a80732a944284d782bd20eaebe9",
+      "size": 41312725894
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260326T151316_cam14_calibration.avi",
+      "sha256": "02fbbbb54f8bef5645cedecefd3a10d0cd1fc5891b6b50b066cdf9082d69c134",
+      "size": 3500497790
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260326T151316_cam14_video.avi",
+      "sha256": "28c79e14fd9df47d5af8a9e958b7a19326f1116059a8efc4c786a0177f50b696",
+      "size": 27557575806
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260326T151316_cam46_calibration.avi",
+      "sha256": "4b1f46858c606ccfe1a4536f8c847e610aeb7f0f9b01b8f2e55fbf5fe352f510",
+      "size": 3500497790
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260326T151316_cam46_video.avi",
+      "sha256": "0ecf4e75524edf9f0e6453de4e9099dfc6dbdc6e547a49d4d8f340998bc644c1",
+      "size": 27557575806
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260326T151316_cam58_calibration.avi",
+      "sha256": "2254ed72c11d4001b15dbfd2205ad8ee91a5ee8c1c06f6aed5cb72e94f1c9f5c",
+      "size": 3500497790
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260326T151316_cam58_video.avi",
+      "sha256": "68aba0b9d53ddab41c1771b81a3690607236fc38a2499cdf2d6637a34e8efa80",
+      "size": 27557575806
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260326T151316_cam67_calibration.avi",
+      "sha256": "46f2ee402c181015c428c998312e2e8e9a7b72dd2b17e1a186ebe7f53200cf9f",
+      "size": 3500497790
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260326T151316_cam67_video.avi",
+      "sha256": "43c2c11afb8e00e74e10ced2c250094b6198e6fa4ce57f6f3f4eea290694a700",
+      "size": 27557575806
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260326T151316_cam68_calibration.avi",
+      "sha256": "771ef15b01705af39a94a854c2ec01b091d161dc8fe1de30d4d0d95231228e07",
+      "size": 3500497790
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260326T151316_cam68_video.avi",
+      "sha256": "dd7f524da23943eb997aedb4b67434ce4de8fce623e51fd3231eb81eb9d51567",
+      "size": 27557575806
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260327T153625_cam14_calibration.avi",
+      "sha256": "54a8dc081079bf48449cf479533ec3e23af94f7c2f29eff527084a31431afba5",
+      "size": 4445890982
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260327T153625_cam14_video.avi",
+      "sha256": "747dcd627be2a021f287dd55732785c086e2f42249e5c3405204f8aa4cdb1220",
+      "size": 29724223358
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260327T153625_cam46_calibration.avi",
+      "sha256": "ee6128b1c96dbbaa0bfd8a41f928fffc8ef05dad27e87c623cc9bd5471e1e2ee",
+      "size": 4445890982
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260327T153625_cam46_video.avi",
+      "sha256": "556f951ab287a3807c5155a548732dcbd69482f7496ec8b2ba0260414c14aa66",
+      "size": 29724223358
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260327T153625_cam58_calibration.avi",
+      "sha256": "f7767da9367516a5bc2d5475c73ae90a524395ea1fbd229f451179c93939a7f0",
+      "size": 4445890982
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260327T153625_cam58_video.avi",
+      "sha256": "c2e94e6f258a808c65216d7863a9a50817a82382f72f6a0bb3e395fb385b0cf2",
+      "size": 29724223358
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260327T153625_cam67_calibration.avi",
+      "sha256": "bae8de71771937dc272b7b5245d7483a96e7b6106131de1da399c81f06b6a4ab",
+      "size": 4445890982
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260327T153625_cam67_video.avi",
+      "sha256": "6ecab989e27e09406848209fd24e7dfe968c58c592cf08f5ec7fd3b028c5d6b1",
+      "size": 29724223358
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260327T153625_cam68_calibration.avi",
+      "sha256": "085fdb9c89b1e33d1aea7ec2c49604399eb0fb5d0715cdba0b2c2d6002e36749",
+      "size": 4445890982
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260327T153625_cam68_video.avi",
+      "sha256": "6d21a6da7c96a98f38a140c571e5265db5551a5770599f2f757fba55d01db4e3",
+      "size": 29724223358
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260330T150816_cam14_calibration.avi",
+      "sha256": "c0d8ce55e58c7875c4ac3a6a82995a4e46172d0ef7d5e0233bcc7d19cee1419f",
+      "size": 6099308398
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260330T150816_cam14_video.avi",
+      "sha256": "d68b74e2d742c5815585cfa01e6082d414d9f5a88f380b60b6d99d41f7a8dd2c",
+      "size": 34435442486
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260330T150816_cam46_calibration.avi",
+      "sha256": "a7cc927067e6b90e3ad45c16920107aa10951cd94382c08082f5446d7e8bc85f",
+      "size": 6099308398
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260330T150816_cam46_video.avi",
+      "sha256": "9d49b9aa62520af8c373d02613d1b1bde432c6c1a39107f1cb9eb0176167a9f1",
+      "size": 34435442486
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260330T150816_cam58_calibration.avi",
+      "sha256": "04dde44a9cd187d95e1691d9c68f5716d49c3520f026facb27eef9cc88cab908",
+      "size": 6099308398
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260330T150816_cam58_video.avi",
+      "sha256": "aa18029fe3ad3160173d01e3ebc86771eacd4c59c63d1c3612b6d787b5e2bbfd",
+      "size": 34435442486
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260330T150816_cam67_calibration.avi",
+      "sha256": "c1837698260a99db7b7ece98cdd1219d7cfa9d1c82cb9203f047430e803123ba",
+      "size": 6099891614
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260330T150816_cam67_video.avi",
+      "sha256": "58818fa6a4b214e7106eed79f2c7a2efb07bc1123036945c5c30203c64097998",
+      "size": 34435442486
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260330T150816_cam68_calibration.avi",
+      "sha256": "d9b764072ef84993f9d95597707fd21e68f2e1e28083f337362eab84e1ef2126",
+      "size": 6100474830
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260330T150816_cam68_video.avi",
+      "sha256": "0047e5253c88481bfc30298fab2ebe836526130fbd53e662cb2c79c6d42a25ca",
+      "size": 34435442486
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260401T145148_cam14_calibration.avi",
+      "sha256": "04bbd0bc6ee8cde62b35acc1127c8966a2ac808a07afeb6e72da88cd3aaed7ff",
+      "size": 4178194782
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260401T145148_cam14_video.avi",
+      "sha256": "89d9c293d441870453dc17d6d232607153b4c4ca12ea4aceebfa89c14d47e658",
+      "size": 33627105054
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260401T145148_cam46_calibration.avi",
+      "sha256": "eda5c9baa37948418a104e092502cd2688c8ec8e6835c0db3b7a8be927fd782c",
+      "size": 4178194782
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260401T145148_cam46_video.avi",
+      "sha256": "e2da364438e4bcf32df21e6261be5472510c3ace43eb08b8d3a544ba6d2b1a34",
+      "size": 33626521838
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260401T145148_cam58_calibration.avi",
+      "sha256": "0ad9723264e31a9fc33be3bc3948b5edf685ae09db207127e5e22df9a025590d",
+      "size": 4178194782
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260401T145148_cam58_video.avi",
+      "sha256": "b4f4cb180ab2d9b2295cdec737ba8962253bf2aeb5464df7d96f2370197e8094",
+      "size": 33626521838
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260401T145148_cam67_calibration.avi",
+      "sha256": "0c619b03b63fed2e6b468dfc06fbbb585c09e72346da1711d3dbbbb12341b311",
+      "size": 4178194782
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260401T145148_cam67_video.avi",
+      "sha256": "e8592403d4ad019b049366d47a840d00233864eac6a63cca0754a9d036441efe",
+      "size": 33627105054
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260401T145148_cam68_calibration.avi",
+      "sha256": "4b94e080d8e6b1463e72ee6f2dea86c1bc91dc05376345af7b9710da4ce69415",
+      "size": 4178194782
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260401T145148_cam68_video.avi",
+      "sha256": "fa0da5bc3962dddd430a4c9f6bae2d8e6dee48230561888dde8097fe32e0476b",
+      "size": 33626521838
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T130232_cam14_calibration.avi",
+      "sha256": "7a7d721ff6452bfc9d28aded3ad9f7baa3d18fc9cf7289ebedd956d38774ebcf",
+      "size": 5458354014
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T130232_cam14_video.avi",
+      "sha256": "5201baf54c8ef5b8ed8708b08dfe669bf0099d4fee541a7c4e066a52476c5ce6",
+      "size": 29195829662
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T130232_cam46_calibration.avi",
+      "sha256": "a4cb715b1c7872ead32af9277e9f3e75436da75983166695e77beba98401c20e",
+      "size": 5458354014
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T130232_cam46_video.avi",
+      "sha256": "0d1deb7f1b05f80157f7f10e5e586cb1b0b33fd6100a6c7884a70d349185f8df",
+      "size": 29196996094
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T130232_cam58_calibration.avi",
+      "sha256": "b88d4ff3ed719fe008156e51ec983a224bf8b8d24fb6430491c08965c104bcfb",
+      "size": 5457770798
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T130232_cam58_video.avi",
+      "sha256": "3ecef748ddce6320b2d20f4b0038b4a53b31f516301cd2aea75d5b7ed98a4095",
+      "size": 29196996094
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T130232_cam67_calibration.avi",
+      "sha256": "72ba1b92890e07f17d57179508a8a156b9f2f91573918d846f36f7ed0b1f490b",
+      "size": 5458354014
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T130232_cam67_video.avi",
+      "sha256": "87dfdb9824a9f9489da37824e2a9e4434a2a55c804d15636d85e10200c277dbb",
+      "size": 29195829662
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T130232_cam68_calibration.avi",
+      "sha256": "0ab1eed7b0aa6ef6c6b57542299427a135eb05d79556062ec0a0c8e3e7f8147f",
+      "size": 5458354014
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T130232_cam68_video.avi",
+      "sha256": "d30f6162abc76dde5f193c9cabdee4ca143f79cd58cdd935ed5ca258019f7b06",
+      "size": 29196996094
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T144945_cam14_calibration.avi",
+      "sha256": "b37d36ed6d707cea671238c53f9e7d467729fd785913e8805afba5abd722493a",
+      "size": 4213187742
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T144945_cam46_calibration.avi",
+      "sha256": "9b73b88b3e0a63657fca45fc715f61247e0837a2e0387bf9541b44ed3bbbedcd",
+      "size": 4213187742
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T144945_cam58_calibration.avi",
+      "sha256": "bbd2eb27cf9e0fab4bdb4a40de3b8b180e548a11617019dc4307b2addb230d61",
+      "size": 4213187742
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T144945_cam67_calibration.avi",
+      "sha256": "b088bb8365fd7dccb6bf93e9e4d8908b98a9fc2954468e82fa921f977a3b1459",
+      "size": 4213187742
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T144945_cam68_calibration.avi",
+      "sha256": "dfb16717e3bbe2d9cbe9f697081b3d1e58ae58a835c9b6406b42ccc62411d8d2",
+      "size": 4213187742
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260408T143920_cam14_calibration.avi",
+      "sha256": "f13379e43fb619a904e8a0c47358ea0fe999dfb99164c4fcff5b62eeae07ac4f",
+      "size": 4780073750
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260408T143920_cam14_video.avi",
+      "sha256": "999d41f41c61944ab8c1e7ab7827af89477e98a0b958677c7655c47c92f5d258",
+      "size": 37717782302
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260408T143920_cam46_calibration.avi",
+      "sha256": "2eedf2c8cc1abe2e3265f47149976066770808717c90db93b8dcff8281a8b82a",
+      "size": 4780073750
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260408T143920_cam46_video.avi",
+      "sha256": "ba5c14516a0c29582768ca1e80b331d9d36addf01867ae3172b40b3b64134633",
+      "size": 37717199086
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260408T143920_cam58_calibration.avi",
+      "sha256": "0a117a69ea382edac05c8cb3b0eb0d42d3ea57b31c2cdd2ab67bf2b07d64d9b7",
+      "size": 4780073750
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260408T143920_cam58_video.avi",
+      "sha256": "aa9ba3c0866fb3eef9388bb831acb602e0bd879a2b048090fe159409fa9cd733",
+      "size": 37717199086
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260408T143920_cam67_calibration.avi",
+      "sha256": "3fe80f364cd63bde8c9a2bde795395a20538d3f00b884ccd12f26148af55652d",
+      "size": 4780073750
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260408T143920_cam67_video.avi",
+      "sha256": "88576b3ea56cced4272ff217904a434ecb81186e315b1d9cfceca93fc4cf8aed",
+      "size": 37717782302
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260408T143920_cam68_calibration.avi",
+      "sha256": "5f2b0d6adb87abf8827a890e7fe9ca28ca8b6cae88c3616e9a0aefbfc2fd7cbd",
+      "size": 4780073750
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260408T143920_cam68_video.avi",
+      "sha256": "4089b86b29b3a26492866dd434746482ab51d61e8bffca9479420a598e430a69",
+      "size": 37717199086
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T151033_cam14_calibration.avi",
+      "sha256": "d2dc2279b54fa8e17d8d0303aab9347082bfba317e140b570969dc5aba630a3b",
+      "size": 4027725054
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T151033_cam14_video.avi",
+      "sha256": "b819e5566ee20f14ff807cbdc7e6096ff3c7e38c0dedd6cd4c48cf6baf5bc4d9",
+      "size": 34450606102
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T151033_cam46_calibration.avi",
+      "sha256": "5fb20219b0269415694f7b24c11ef3cdd5228b54d6f69fd716705d7b5d476adf",
+      "size": 4027725054
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T151033_cam46_video.avi",
+      "sha256": "eb86e1ce9193d3472efb3adbd6892785de29175a677ce7e5be155976bcc4aa09",
+      "size": 34450606102
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T151033_cam58_calibration.avi",
+      "sha256": "44503bd63b57f64a065ca0c4ecda1263b302cdb42736792f911380a5b7ef8654",
+      "size": 4027725054
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T151033_cam58_video.avi",
+      "sha256": "4aebb1b25c145d3395e9e2e33bb35f2ea2858917b7207f464b302b78c6be257e",
+      "size": 34450606102
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T151033_cam67_calibration.avi",
+      "sha256": "9706e26ea655a852f7536ad743fd11ca30c5911c9e3053f11640a0bd2906b9a7",
+      "size": 4027725054
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T151033_cam67_video.avi",
+      "sha256": "8632ea4c6b801f65d9834790a70af3d37a6ce7fbdf0ecbbc71a0e2db8510ebcf",
+      "size": 34450606102
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T151033_cam68_calibration.avi",
+      "sha256": "7e8ac3fdd7df19cd68434738209ae083aea0e49eb93acf562cfef6749804d607",
+      "size": 4027725054
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T151033_cam68_video.avi",
+      "sha256": "42c1ab9c716947cb75dc2398749f45271a2e36d39bb7f2edb298d752b30cafc2",
+      "size": 34450606102
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T172216_cam14_calibration.avi",
+      "sha256": "4ff0e398709e55b3b5ea534beb77e27781b82f661330ea98b3a2b3effc8b6ee0",
+      "size": 4598110358
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T172216_cam14_video.avi",
+      "sha256": "2ab4724242e8b9d205ca67dad84843f7ec3ad686f11649732f20916938f31aab",
+      "size": 25893077286
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T172216_cam46_calibration.avi",
+      "sha256": "261429b8bc4135c3be9d5100c83a6112e91b3f62d122818eb1b9441594749662",
+      "size": 4598110358
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T172216_cam46_video.avi",
+      "sha256": "217b673654993d844375ff13d1c90af550c25157b1a0efad60c6a2c4c5ac7cc5",
+      "size": 25893077286
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T172216_cam58_calibration.avi",
+      "sha256": "c3fd5cbaf058465e6b5b9a8a0ff751cc952bc13f7b30c0eced100327898551e4",
+      "size": 4598110358
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T172216_cam58_video.avi",
+      "sha256": "04ab647f8f1ecc1cd3ee64afa5b90769e6550261961812062e7ce2dc7203f952",
+      "size": 25893077286
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T172216_cam67_calibration.avi",
+      "sha256": "99adf2d55f18d20ceae0708cb703e339a20bfeed7f79592501569f17fe56de50",
+      "size": 4598110358
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T172216_cam67_video.avi",
+      "sha256": "1d8b2336130ea83ed5e37e12868330a7bfb0226f01d757796455eac3d71691c8",
+      "size": 25893077286
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T172216_cam68_calibration.avi",
+      "sha256": "160e67d5a1915728436359034a566fcaf8beaf7760f81a01ac40c7a4569ab113",
+      "size": 4598110358
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T172216_cam68_video.avi",
+      "sha256": "a1471813d28cc4cc3fc20a64539a56dcfb651666edd0929e094b114665d7e210",
+      "size": 25893077286
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T125035_cam14_calibration.avi",
+      "sha256": "3abc1e2974a73b55af82396b8eb93e5eda74175457c11383ae8384093d5bd80c",
+      "size": 4014311086
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T125035_cam14_video.avi",
+      "sha256": "b26084787885289954e058f6e0e3f3f8bf16a9667a7490f2ee36212de28875ec",
+      "size": 27405356430
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T125035_cam46_calibration.avi",
+      "sha256": "c7acb6fe26dd28834f3c170514db58fed3d6a70c1d80a6d223a7d2b312e6a2fa",
+      "size": 4014311086
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T125035_cam46_video.avi",
+      "sha256": "16efd5bebdedc6c09f062eb3db02a19c1516b70915a7704f0efcfeda10176361",
+      "size": 27404189998
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T125035_cam58_calibration.avi",
+      "sha256": "e56b1392e5dead295f838a9b09da54cdd027feb1f67ea3f833f44a1b3d931118",
+      "size": 4014311086
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T125035_cam58_video.avi",
+      "sha256": "3afbf9cb172fbe4fb400e1d2f8683eb0f24863cae729692ff85e8e01777be54d",
+      "size": 27404189998
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T125035_cam67_calibration.avi",
+      "sha256": "e2c79049a6db4dd32c48a4379fb3c3d7f743d8799912d7eda2b640ded35355ce",
+      "size": 4014311086
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T125035_cam67_video.avi",
+      "sha256": "dcf402ff2b495b05304c0ec32380001e2a6966cf00fc1d8efa4a4cc1bccf4b7b",
+      "size": 27404773214
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T125035_cam68_calibration.avi",
+      "sha256": "93d97c47f3434da77008e0f5e7b93c4af49a792ccb5544067d20f1ee556a5bbf",
+      "size": 4014311086
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T125035_cam68_video.avi",
+      "sha256": "4cf8968a1899dcd3742a460638297d3873158ee7f25665046d778efb3330bd45",
+      "size": 27404189998
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T141630_cam14_calibration.avi",
+      "sha256": "d9b9448417f5acdf9471a5b0e1fa436c6e5b611e9e285f383300ab631de23048",
+      "size": 6280105358
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T141630_cam14_video.avi",
+      "sha256": "10e7bfe185a4a8d0a9cd964c2931e414a5b6f925ef453820c5e8d74d96976eba",
+      "size": 30472489542
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T141630_cam46_calibration.avi",
+      "sha256": "28f1f92bd4ac13ea59bdf11828f7ea865c8d73f8093f53dd81917fef76413c11",
+      "size": 6280688574
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T141630_cam46_video.avi",
+      "sha256": "d889f54a641e47fa7e6f0b589067940fbcd395c9589df66380a383f8471fd22b",
+      "size": 30473072758
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T141630_cam58_calibration.avi",
+      "sha256": "9256b785bee4482056a6ab0327785d4bc0056c95175cae9f9ab1dd538c5fab90",
+      "size": 6280688574
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T141630_cam58_video.avi",
+      "sha256": "a8fd34c12f2db13beef1de152afefe496181c4d37bc343b82558513a7d55da84",
+      "size": 30473072758
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T141630_cam67_calibration.avi",
+      "sha256": "ea77062dabefa4c3e44d3831e4a8b39175d4b36188d8fc9e809437a435669efa",
+      "size": 6280105358
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T141630_cam67_video.avi",
+      "sha256": "2020fde7851607773acde93b4bd71d57b732d52cc132d630c1e393636b7d59e5",
+      "size": 30472489542
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T141630_cam68_calibration.avi",
+      "sha256": "35bcb9dc8f317bfb221e13d6ab52f0a2ebdbf6e884342a58792d335a838c0d56",
+      "size": 6280688574
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T141630_cam68_video.avi",
+      "sha256": "1c7922fd2cdbac0017339240f2318c6047e7745071e8c4d3fbb47aa1a2328755",
+      "size": 30473072758
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T145344_cam14_calibration.avi",
+      "sha256": "a1556b3e09f15030a907989e741d33127f3c3351d94378c6d44b7d403e3b9bfd",
+      "size": 5739464126
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T145344_cam14_video.avi",
+      "sha256": "9a799e0dd0589cb7ac8d849fc8c5cc9491a4f8032544581811b0bb5170c2a6bb",
+      "size": 50109956486
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T145344_cam46_calibration.avi",
+      "sha256": "a5b18c1863289c13c10e28a958cdcc37d7257d0ca262f40e9a6fa45bdafe85cf",
+      "size": 5739464126
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T145344_cam46_video.avi",
+      "sha256": "1741b85b74bac3a6fc552d2f10d32a1bbafc29b96db301e2ae2039a99517c3ee",
+      "size": 50112872566
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T145344_cam58_calibration.avi",
+      "sha256": "584f53d5fd40a3746fcc959d0125619c006dd1e169cc360c7403c02bc5d8cdab",
+      "size": 5739464126
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T145344_cam58_video.avi",
+      "sha256": "6e66e49b9f1eeae94d340529d7166e07c4ab87253fc064faf7659c2f8e9bc4be",
+      "size": 50112872566
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T145344_cam67_calibration.avi",
+      "sha256": "3f5216057e3d67dbe6c112e8870908b78e8bd6c445175ca56bc95daee4cfbbed",
+      "size": 5739464126
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T145344_cam67_video.avi",
+      "sha256": "0f0f9cb989c1acdaa187f742b91ff8ac62b53276ba670ccfc8dd7cc4f9fd25b6",
+      "size": 50109956486
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T145344_cam68_calibration.avi",
+      "sha256": "6f8d445fcca6a8cacbefd35713f28ba814acc767759a718639b25dc56d0fd01f",
+      "size": 5739464126
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T145344_cam68_video.avi",
+      "sha256": "a9ee7b5cd14b7e0ed095106d21e109a83be31a78ec679f851e84047b2318cf84",
+      "size": 50112872566
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T164051_cam14_calibration.avi",
+      "sha256": "41867ad0ebd37051e6dc74ac568446af32786fac0aa7800362b97236ed098468",
+      "size": 5340544326
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T164051_cam14_video.avi",
+      "sha256": "026b38a13a911e55c6d786895e0738e2939d0f5c1382a97a0b22af8b43345c95",
+      "size": 34967335478
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T164051_cam46_calibration.avi",
+      "sha256": "b00c0b6c6d8cb838a5eebb7da1a88f0b43472fd481e10a1f05f2fed5884e30ea",
+      "size": 5341127542
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T164051_cam46_video.avi",
+      "sha256": "7ef95ee782f630f8a11ea440782b8b46c0fa608ebd788345e6b51b99369c97fc",
+      "size": 34966752262
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T164051_cam58_calibration.avi",
+      "sha256": "1ac7042755ca6f20b615fcf0136f7edaed7c112b5c416901ce07a334ce346d33",
+      "size": 5341127542
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T164051_cam58_video.avi",
+      "sha256": "83d1c1560667a52c1b45f3ee793c81b744c8840e222521d6832b2c27cf0c2e1d",
+      "size": 34966752262
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T164051_cam67_calibration.avi",
+      "sha256": "e5654937f8c68c9ec79ffad38058d76711637c33069aaec7f76dcb9a6e189ef8",
+      "size": 5340544326
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T164051_cam67_video.avi",
+      "sha256": "9ca3b44d5ab10a6e6bfd34c211242101df77574020c518f82ade6c51a5d83d62",
+      "size": 34967335478
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T164051_cam68_calibration.avi",
+      "sha256": "2074022acc37812ba761f1c1d595907153419a0e000c500650f06749da360a92",
+      "size": 5341127542
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T164051_cam68_video.avi",
+      "sha256": "a9b60b4b1c011f695631b752a9e9611d30517d001bd7c42ad26c722e4f5edf6f",
+      "size": 34966752262
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260415T164755_cam14_calibration.avi",
+      "sha256": "78f7e0a27426ccbdd9ed5be364d31437ac0e3e3e65ec06652d2ded43a18648ef",
+      "size": 5848525518
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260415T164755_cam14_video.avi",
+      "sha256": "5e76e51d158ffb62f1d5581361006abbc73b2bfc933ab0204c9a2885b2eb206e",
+      "size": 37702618686
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260415T164755_cam46_calibration.avi",
+      "sha256": "3ab935ff6b35d5da6b73704c1892581c98de32704a1157c21b5f740e62945bae",
+      "size": 5848525518
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260415T164755_cam46_video.avi",
+      "sha256": "320e2c3f44c75da2a8e7f4199e10f1600196019ea03af49aa8244cc7bd5a4f0c",
+      "size": 37702618686
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260415T164755_cam58_calibration.avi",
+      "sha256": "8053aecc438e5973f89058e4a01287ecc25e749115251916be8313fbe8378596",
+      "size": 5848525518
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260415T164755_cam58_video.avi",
+      "sha256": "e81b48cbc4e125b65e11cfe7c1f02aa29c3afb336eb484e2648c28b95cc6d628",
+      "size": 37702618686
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260415T164755_cam67_calibration.avi",
+      "sha256": "f6a6056c4de1d19e5ed4118a787034405b43cde561cd71371793406ae01470e9",
+      "size": 5848525518
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260415T164755_cam67_video.avi",
+      "sha256": "ceed56d7388bfd27fb79b02af9fd4c17768c253737e937a5196c820f721282fa",
+      "size": 37702618686
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260415T164755_cam68_calibration.avi",
+      "sha256": "f74a430e7fd93696bdca623729c08a95648baf0beed7a2ebdbe2fb72f44e7042",
+      "size": 5848525518
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260415T164755_cam68_video.avi",
+      "sha256": "5b7127da2975befaa3b8a5fa3d5f75c132092c027a4f2ba8db3f195b12ca72ac",
+      "size": 37702618686
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T112924_cam14_calibration.avi",
+      "sha256": "e40c357d85c6b207f6558c59d844178492bf28ec8d240ad622184ff84a5a18e1",
+      "size": 6611955318
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T112924_cam14_video.avi",
+      "sha256": "b600373502469a4652162e4ea4afa5e1b518d54514ac22c64633f272ffc071b5",
+      "size": 56978491710
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T112924_cam46_calibration.avi",
+      "sha256": "2970c2e040f5f3983a0789a30428bf77ef964dd81be99f22bccb2386f2b4d5fc",
+      "size": 6611955318
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T112924_cam46_video.avi",
+      "sha256": "a7a6e50d077f48b79e55aaa39bf7efadd2a0ee1873b307db32c685dc2bff2834",
+      "size": 56978491710
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T112924_cam58_calibration.avi",
+      "sha256": "b9d5b7a4e9fc27d065123c8b0e3850b2209389288e14d8a703cb8cd1d731be62",
+      "size": 6611955318
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T112924_cam58_video.avi",
+      "sha256": "f25ee91646763e8c216f3a64e42c9a9c96d6ec8a255e39d1e1f7f5b1777e5150",
+      "size": 56978491710
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T112924_cam67_calibration.avi",
+      "sha256": "a5d97e9d70283818065dccd51d063b468f61af0d85b89433492ad2b116ca044e",
+      "size": 6611955318
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T112924_cam67_video.avi",
+      "sha256": "58874b723b11bef595aa487204dfe1cf211948251f67b7d1221d410493294148",
+      "size": 56978491710
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T112924_cam68_calibration.avi",
+      "sha256": "41c3ea3c2bcae93c62f7f76783f1880c8f315d42aa6da2c78a43d5bda4ff534f",
+      "size": 6611955318
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T112924_cam68_video.avi",
+      "sha256": "38c6bcb77f5b3dc671256fbaefc9539c47d2901b60465103b1f98349f42bd9fe",
+      "size": 56978491710
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T135624_cam14_calibration.avi",
+      "sha256": "925db0f188743f5a63d00a53a51793d60fb18f8dbf6f1c12d9ec7458f362bdee",
+      "size": 6364088462
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T135624_cam14_video.avi",
+      "sha256": "c4bab1377f5505d2c2b0faa21557d244fbd79a6e5c806ed68601e6bd53da44c2",
+      "size": 62965787446
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T135624_cam46_calibration.avi",
+      "sha256": "b92211cceec9af28e96bc7126b35fa73f39438c9df092d6f89ca8295b9368b72",
+      "size": 6364088462
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T135624_cam46_video.avi",
+      "sha256": "f57aa8fcb0ff9959d5278d1fcdb9108be07ef13a6382fc1f6a2d41bf477680dd",
+      "size": 62964037798
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T135624_cam58_calibration.avi",
+      "sha256": "8dbe538d64413336e6b1721f5b71b17dd7f1ae6c3a721370d3829b06492986ea",
+      "size": 6364088462
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T135624_cam58_video.avi",
+      "sha256": "73c104e30d0d99a7fbe7586fdf1f977eb18c485f714fc6152c0aa9419838781f",
+      "size": 62964037798
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T135624_cam67_calibration.avi",
+      "sha256": "60bf92af024f72f7abd1f96ca36c86b4f0639f24049cd890ea4b742534c107af",
+      "size": 6364088462
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T135624_cam67_video.avi",
+      "sha256": "dce6cedfecd7edd2c8bdd701dbb8cde840a5d9d17f8756304e57b4b8a66c350c",
+      "size": 62965787446
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T135624_cam68_calibration.avi",
+      "sha256": "7250e566c43ccd52d41e4ee6171f2e0a148180b3d8cc881b58eda2e93b6a4223",
+      "size": 6364088462
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T135624_cam68_video.avi",
+      "sha256": "27cc61b5ba5eba8be0b29ba47cd9a721080be1b87760fdc66bbdd76eb6b704f7",
+      "size": 62964037798
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T122833_cam14_calibration.avi",
+      "sha256": "4829dde2d924b03caed175e5e7268b57c968bf93ffa25f481370c45a25acbe6e",
+      "size": 6296435406
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T122833_cam14_video.avi",
+      "sha256": "402fbb0649e3fbb5e50c318d90585ceca3778b50987fdf9bbad13e63bc895af5",
+      "size": 42870495886
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T122833_cam46_calibration.avi",
+      "sha256": "3229e759f6115210c49f3eb8b9aaf1b926e53adcb5d7c876272f4a75fd70ac6f",
+      "size": 6296435406
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T122833_cam46_video.avi",
+      "sha256": "94101dc6c2a271422721219bff146a2f7468ea19a3d769853504211278a23834",
+      "size": 42869329454
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T122833_cam58_calibration.avi",
+      "sha256": "e5bf926f27565dc047825fa61749707e4ae2c7720a5e3cbaccd9e0ff5bf868a3",
+      "size": 6296435406
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T122833_cam58_video.avi",
+      "sha256": "790176288e060208d8ccbfd828d298549703cc16500a7e9f737282ae0dc14773",
+      "size": 42869329454
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T122833_cam67_calibration.avi",
+      "sha256": "0e26962a179925607b74b2835f1ae117804793cb1dee68e0c133cc631cc557bd",
+      "size": 6296435406
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T122833_cam67_video.avi",
+      "sha256": "62ec69e18fe3c58b9b60e642ee2aa795117f56bed90a07302a528386bc810688",
+      "size": 42870495886
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T122833_cam68_calibration.avi",
+      "sha256": "712c521180bdeec41eb509143ff4b0de799037b07f78fcedac5fe9e1251b5e53",
+      "size": 6296435406
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T122833_cam68_video.avi",
+      "sha256": "fb7889cfa6b89190fb90d63536e9af2a97848fe284d0be80ad866b6952742023",
+      "size": 42869329454
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T134302_cam14_calibration.avi",
+      "sha256": "8388fe8efcfd6e9f71e2c499759254399771ffa60bf24ddfa0a0662f7dec6434",
+      "size": 6862738198
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T134302_cam14_video.avi",
+      "sha256": "cbfebcf3cad923af9e30a9af757932cfd71c58a77beebaad9161ac0d6164aadd",
+      "size": 34248813310
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T134302_cam46_calibration.avi",
+      "sha256": "f312c258510fe268c52125b57513aaa3000acc4e25cb0a86d0d5e34890d79e00",
+      "size": 6862738198
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T134302_cam46_video.avi",
+      "sha256": "28ff47dec98806d876cf7f1deece8f0aec4447ec472613de9c06e14c57234493",
+      "size": 34247646878
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T134302_cam58_calibration.avi",
+      "sha256": "16a16b8ada694de826146f054d08d62e196104c8c16fc6519f0280a29f91ad5c",
+      "size": 6862738198
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T134302_cam58_video.avi",
+      "sha256": "d27d2dfe82ba8d3ddf033664d20389b55795a14e1e33b0b88ff64c8d296b3a75",
+      "size": 34247646878
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T134302_cam67_calibration.avi",
+      "sha256": "14818060236cd30126fdc6d09dc4a01546e900b858a1680f80a2154853946da9",
+      "size": 6862738198
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T134302_cam67_video.avi",
+      "sha256": "2eff3044747a237352ad9f1f3d4a8de56113c011ef6a0dba5472ef87676b222b",
+      "size": 34248813310
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T134302_cam68_calibration.avi",
+      "sha256": "272141f7d235c607d74354093c48d342e9338c5df68eab10c6b8f69eea4d84a3",
+      "size": 6862738198
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T134302_cam68_video.avi",
+      "sha256": "85995cef8c78dd02034b97861f0a30c10e3de39afc4b5629e6a00370c653a8c4",
+      "size": 34247646878
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T132017_cam14_calibration.avi",
+      "sha256": "8e4f309347db6fc7bd951bde52b206712977e2f37a3efd4cdf5e4ffc45cf127f",
+      "size": 5894599582
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T132017_cam14_video.avi",
+      "sha256": "15746b5b7d5fcac75108ad800c6df84f0410b1109eda01d1feb68c19b079b818",
+      "size": 49587394950
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T132017_cam46_calibration.avi",
+      "sha256": "59daa48f343a6e72058363b4e683e112fc1141022248ff693b863444766efb52",
+      "size": 5894016366
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T132017_cam46_video.avi",
+      "sha256": "c17e4fdabda247afa3826618772f749a44125659edfb2aaeeb75a57483511211",
+      "size": 49587394950
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T132017_cam58_calibration.avi",
+      "sha256": "412eacaeff51e6adee9f43e296ce7174e1614f3923026d096e92cce09646bc6e",
+      "size": 5894016366
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T132017_cam58_video.avi",
+      "sha256": "e385f0d14859a6bb80eb53402f20a2ee982e72da274f39d128f04c15efbc9d9f",
+      "size": 49587394950
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T132017_cam67_calibration.avi",
+      "sha256": "9274908bce35e27252cf01439dfda66cb7e43d24b6049d03299f1cd0cec6a696",
+      "size": 5894599582
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T132017_cam67_video.avi",
+      "sha256": "7467817327a7c31be21e086dd0ccbb568f0a8a411c5fe9d0090bc7bb27b3c4d1",
+      "size": 49587394950
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T132017_cam68_calibration.avi",
+      "sha256": "f38ca1a8a35567f746cbbd7e2709860ef8723e964ee94b1127c6f567aa9ce38b",
+      "size": 5894016366
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T132017_cam68_video.avi",
+      "sha256": "1f595fbd1a98806f7dcdb7ab78f0447e781af81f841521d9efefddd674298619",
+      "size": 49587394950
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T144606_cam14_calibration.avi",
+      "sha256": "95ea794ace226ab17fc359d2bd76b727fce45c780d6a84d4d13b91322d248b06",
+      "size": 6595042054
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T144606_cam14_video.avi",
+      "sha256": "7bdab60467de79aae8d6ea515e70231a7bea6e8961715f49e628dd10679ad9f9",
+      "size": 47651117718
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T144606_cam46_calibration.avi",
+      "sha256": "4b206739597cdc8faf80ec60c915b8e0d58dede11e04fd363a13566ea6393df9",
+      "size": 6595042054
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T144606_cam46_video.avi",
+      "sha256": "80a9956c3da4e220b6e72514368f01bcb1d6d0aebad9cb07f3d4efe6121d440b",
+      "size": 47651117718
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T144606_cam58_calibration.avi",
+      "sha256": "6e0076690bf882dbaa4662820c7c28cd7a3453f876b3d744bfb895f68d09fc6d",
+      "size": 6595042054
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T144606_cam58_video.avi",
+      "sha256": "6b7739f2c525aa6d053076ddc943cca306ee7df0f53ad535cfef038cbffe10d4",
+      "size": 47651117718
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T144606_cam67_calibration.avi",
+      "sha256": "108aea8ebd96187f02136669376f299fe1be082734d8bffe7e63c93c1f470740",
+      "size": 6595042054
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T144606_cam67_video.avi",
+      "sha256": "ccea781794ae027d86bf46d54ce13037fc5b4af848599de20696f99a169ceea1",
+      "size": 47651117718
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T144606_cam68_calibration.avi",
+      "sha256": "1bd07bd844e30d872adb2a875add72521b7bbd6303693123a5340adddf5b0fdf",
+      "size": 6595042054
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T144606_cam68_video.avi",
+      "sha256": "93bda7bdc1e2b9f2688d49015459d5cc55ad24f690f999ffacccc96899615e78",
+      "size": 47651117718
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T132118_cam14_calibration.avi",
+      "sha256": "35e4cd22617f42a35f18ed3d73b632585f3618d355adc3b88431b74a7801c7af",
+      "size": 6464401670
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T132118_cam14_video.avi",
+      "sha256": "c2b72f4792325eb53685f136d9d567e4d695b5c72d79e81bf1712520bed30464",
+      "size": 26233092214
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T132118_cam46_calibration.avi",
+      "sha256": "fb1392f9b575e550519ef8a6486b91107564dc13b10476ca0212e95b63710232",
+      "size": 6464401670
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T132118_cam46_video.avi",
+      "sha256": "6e4623fe3aa7f9c58967833208c3b1cabc016731da97e5194220b30df4efdac8",
+      "size": 26231925782
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T132118_cam58_calibration.avi",
+      "sha256": "406fcee5fac102c37587cc4e61231b4cb535cf04497d58088ff236163ac8c296",
+      "size": 6464401670
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T132118_cam58_video.avi",
+      "sha256": "2af48ee7bff250f59ad2815bcc2f180e244cbc084bc8ee025d411a74e3bc7bf1",
+      "size": 26231925782
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T132118_cam67_calibration.avi",
+      "sha256": "fa39b5a505a9610728038df28d3e8ecd8831cdacf56a56803eb17bf78803e107",
+      "size": 6464401670
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T132118_cam67_video.avi",
+      "sha256": "6ac54dbe296b835f9b66992fa515d5b16b52769d671d13d507a892cf540424c2",
+      "size": 26233092214
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T132118_cam68_calibration.avi",
+      "sha256": "771a2e08d5250ec464ed24924b63f27b9f79e386c8c9266bb5c80f20e5c16b07",
+      "size": 6464401670
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T132118_cam68_video.avi",
+      "sha256": "3e985bf2269be05ed50cd9136a0390c3f73734f7d88275b80fdfb437a53bb738",
+      "size": 26231925782
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T144227_cam14_calibration.avi",
+      "sha256": "5ee20e15ed7932fd2e69a6074031a23f79ad472cf32f785ded11dcc63467de61",
+      "size": 7264574022
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T144227_cam14_video.avi",
+      "sha256": "7335bb7c91aa5fc684b39c41a662f93dda7453735a528a5ff754df97ffe5402d",
+      "size": 46670731566
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T144227_cam46_calibration.avi",
+      "sha256": "94eb00a00a1f83154e319481ea2cd4834ebff69da14f9d4bf517e5dd34dfbf2c",
+      "size": 7264574022
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T144227_cam46_video.avi",
+      "sha256": "379601e16ad72afb48bc9439de79c16e6944b430ced74d0490f2dd3837d0624e",
+      "size": 46671314782
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T144227_cam58_calibration.avi",
+      "sha256": "a530f96247bc4a901e44484a35c2089c8ed31f0415f08a7115674b488a653d82",
+      "size": 7264574022
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T144227_cam58_video.avi",
+      "sha256": "0911d335fb98a95eb2e7806fd47b3d7bcfaf1526451a001ad8be9aacfdc327f3",
+      "size": 46673064430
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T144227_cam67_calibration.avi",
+      "sha256": "ec2b8a6469c763ab77919c22e4f8fe00286e1f4a5af830425552b0793d74a833",
+      "size": 7264574022
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T144227_cam67_video.avi",
+      "sha256": "ba44de47ecb4d50bdd0581e1906885af731ad8f3ba895ae1eaada8723515f409",
+      "size": 46671314782
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T144227_cam68_calibration.avi",
+      "sha256": "5286f2a9e3ac8c8e9bcd47713a122af5befddbe6659e0f0bdf920b85374b5d59",
+      "size": 7264574022
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T144227_cam68_video.avi",
+      "sha256": "16e733fc9bd8cdee9d33c308461425229b6488c271c60d8a2226a849871e88a6",
+      "size": 46673064430
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260428T120159_cam14_calibration.avi",
+      "sha256": "23568fd9120c0602994e0deef6dcd4c34629cf244ab4f9d419e74127b5bcacf6",
+      "size": 6283021438
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260428T120159_cam14_video.avi",
+      "sha256": "dfa6585c432715d377f3bda34e256c7021c8d0fb6260289afbea63d847745451",
+      "size": 33538456222
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260428T120159_cam46_calibration.avi",
+      "sha256": "59abf773a95b3eddfb9a901fe6efbdff31af520d63e11fd601bb4a2bed010c77",
+      "size": 6282438222
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260428T120159_cam46_video.avi",
+      "sha256": "9740d3b4834e68f232d29606eab7830cdab76dcae21ab626ae54549ebbdbdc84",
+      "size": 33538456222
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260428T120159_cam58_calibration.avi",
+      "sha256": "af5e0075980cc75a7807afd185dedea31abd2e33662ca26ab7e167818dba296c",
+      "size": 6282438222
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260428T120159_cam58_video.avi",
+      "sha256": "228a42d487c7a1562abb34704df3b39978255a57850e96c825330efd82554398",
+      "size": 33538456222
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260428T120159_cam67_calibration.avi",
+      "sha256": "7a758b61a2df9bea8b27e1d625ecee2bd2f6daf2d9f3c76f3ce6640f03afa642",
+      "size": 6283021438
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260428T120159_cam67_video.avi",
+      "sha256": "3fb3740f71534e2891af9ae082e98802b1b85831d700ed22b2f1d18993638fed",
+      "size": 33538456222
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260428T120159_cam68_calibration.avi",
+      "sha256": "8c3c7aa256dce89221a2968f477f6f383d67f064bfddb91fa195af7e81145ba8",
+      "size": 6282438222
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260428T120159_cam68_video.avi",
+      "sha256": "3e233fae212e967fa43726d4a0d2e32f3b2ea9e58ee50d94a331c4c7919f52e7",
+      "size": 33538456222
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T112554_cam14_calibration.avi",
+      "sha256": "46635f71816d74f95ff57c7cffdd8803a019ba206108b09f3289683322d8b100",
+      "size": 6020574238
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T112554_cam14_video.avi",
+      "sha256": "99c186ad64d68ce580e958e81a77046ad943bc1771fedd5d6a0cda947ccd5a07",
+      "size": 47546722054
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T112554_cam46_calibration.avi",
+      "sha256": "3a10739d0dc47e814413aac4faef462d254ce708b6e9e512b2fa68f73c80f2d1",
+      "size": 6021157454
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T112554_cam46_video.avi",
+      "sha256": "5dd56f5361d2c604211e0d2bb4b365330aa93e6d36e84a288f4c142a6486634c",
+      "size": 47546138838
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T112554_cam58_calibration.avi",
+      "sha256": "61392dbd610f1a1d9e6899d9a63fe5d56f36183ead88d58885d6e1bacda771c5",
+      "size": 6021157454
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T112554_cam58_video.avi",
+      "sha256": "1b4009e176ff6daf339c419c59c685b103438206997b23136b45a4d2431694f4",
+      "size": 47546138838
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T112554_cam67_calibration.avi",
+      "sha256": "3afba792601d470623dd5d8cd076f52cc4b05d8f8e9be6aef5d03c0491f835db",
+      "size": 6020574238
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T112554_cam67_video.avi",
+      "sha256": "559d60b01a8715d9682a5a8296faea4acb63c6757011e945cb1e7282a3feebcc",
+      "size": 47546722054
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T112554_cam68_calibration.avi",
+      "sha256": "1eca647b42baf8b35db308dc6a78f561b4198fcdb6a024059586a8fdb9ee24b6",
+      "size": 6021157454
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T112554_cam68_video.avi",
+      "sha256": "e1bc67e9eb6cdb6a6b8c93ee7580e652ce655dda1d36ad494e547e1c41b8f438",
+      "size": 47546138838
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T133224_cam14_calibration.avi",
+      "sha256": "d95fe546e11c4e68348d4760f12bf9a54979a26d4b21b2babd1c67dda1210735",
+      "size": 6052651118
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T133224_cam14_video.avi",
+      "sha256": "b9d0d51fd86d13a565a4df67ded354e61c066ef9b1963e6c545962dd95594f04",
+      "size": 52104555318
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T133224_cam46_calibration.avi",
+      "sha256": "9df2fad91d6f8ff8ac229361336c3a2bf36de7b155b2af1e00a293228875d583",
+      "size": 6052651118
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T133224_cam46_video.avi",
+      "sha256": "f1dacb5ae7730d2da5dadfe713c375b0c3b11db1fa00956bfe644a2beaaa6969",
+      "size": 52103972102
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T133224_cam58_calibration.avi",
+      "sha256": "08cf8449dfda3689f2f16c102c67555d4dfe2e86c405fe7bcab255b33427b457",
+      "size": 6052651118
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T133224_cam58_video.avi",
+      "sha256": "6a12fb7a39d0147b8b7ec635caa269c203b2793c784b630d5e65b25c610fc5f5",
+      "size": 52103972102
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T133224_cam67_calibration.avi",
+      "sha256": "2e72fcf08339c27bc16f713860680210af5b07549d0d33206860b310f646b8d1",
+      "size": 6052651118
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T133224_cam67_video.avi",
+      "sha256": "1dd1a8ae7e3720c17899874f5a55817580a3fbc9167d37fb20257daa56b2f0fc",
+      "size": 52104555318
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T133224_cam68_calibration.avi",
+      "sha256": "0ba32901ddd52e788605b9f3cfdca4c14f6bac8b74a81178dd2b8638d4a01839",
+      "size": 6052651118
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T133224_cam68_video.avi",
+      "sha256": "ee75492ffc5b3bbba8665acaa486965702da16df88f92f104529889da32966ea",
+      "size": 52103972102
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T104623_cam14_calibration.avi",
+      "sha256": "24eec1982dc11bb96d9391da5326f24827a568a275e6b41052935619ca5753cc",
+      "size": 5822864014
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T104623_cam14_video.avi",
+      "sha256": "afb7b7155b163fd989708e5618f43b1894839c89ad35c763acaca31adcde39e0",
+      "size": 52306931270
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T104623_cam46_calibration.avi",
+      "sha256": "0099343251cdd31bb0bedac55d9049652887fa5ae7a925f48ab928384a6f7664",
+      "size": 5823447230
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T104623_cam46_video.avi",
+      "sha256": "2754f2fa1e97e874bb026dc14723f593ff2b29d7a0c302cfc0cd0d1a503646de",
+      "size": 52306931270
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T104623_cam58_calibration.avi",
+      "sha256": "495118a5653b48fa74ac5e8681702c3dcd6a667a3032fc548046e7c1acc990eb",
+      "size": 5823447230
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T104623_cam58_video.avi",
+      "sha256": "b0465e8d2a31e0dca104336c039bbf01a01f5653ef07ecfa6ae321475d5c9d55",
+      "size": 52306931270
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T104623_cam67_calibration.avi",
+      "sha256": "8bccdd534451f7ccca1f3c7f52174ca1c57b3a064fbab04e3374be2885033ceb",
+      "size": 5822864014
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T104623_cam67_video.avi",
+      "sha256": "032ea7e257bb24f5f9b71f3bf5b8d5e350838e91a77a97513de99c36fa00783e",
+      "size": 52306348054
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T104623_cam68_calibration.avi",
+      "sha256": "c9e77a2568c68f5f2d2560375fdcff665f6e0131040afce85390710867a026f5",
+      "size": 5823447230
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T104623_cam68_video.avi",
+      "sha256": "8d3146fd9a2a5843592c1859a36d105e6b5774f1123875976535184eef53f6b5",
+      "size": 52306931270
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T144826_cam14_calibration.avi",
+      "sha256": "fee37720b0dba4ee3d30970da21857357bcccf7f93250c7b6f85fdb20a9284a9",
+      "size": 6150631406
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T144826_cam14_video.avi",
+      "sha256": "2b4086769b6b5b2cad329c8a91a7ffb28399e485920e42acee0aa15dd36030df",
+      "size": 53357886558
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T144826_cam46_calibration.avi",
+      "sha256": "d1f807de80ff3893956e21dec43c0b03bccabb950bf2de1b756b4d3602be553d",
+      "size": 6150631406
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T144826_cam46_video.avi",
+      "sha256": "2a7ecdc199293f9b040ffbe6b5168050cf9ba9df4a08367fb7425c64d463930c",
+      "size": 53357303342
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T144826_cam58_calibration.avi",
+      "sha256": "64f780f2aaf67f1c5344bf67c6b1173145c3f08f03892f547153772a9e3d5c15",
+      "size": 6150631406
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T144826_cam58_video.avi",
+      "sha256": "3865c0b1d0b11c45d90582f298e0b350ed528acad9255e1537c323e8f6566f6f",
+      "size": 53357303342
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T144826_cam67_calibration.avi",
+      "sha256": "ffe7f7b477909ea55721d64cbde5a417556d36dbdc802b8f8c66890aa16b7bf6",
+      "size": 6150631406
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T144826_cam67_video.avi",
+      "sha256": "4cf7ef448964185de9125b608507cc230fca46cb22142db49c5898003f57f6f2",
+      "size": 53357886558
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T144826_cam68_calibration.avi",
+      "sha256": "506185b1d9297a687aa91630ca12dd772a41efeba21a4bbbbc4aaea370986a04",
+      "size": 6150631406
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T144826_cam68_video.avi",
+      "sha256": "f8488b589fe3fe4b211f0b93a804f9766ed06e50e9d931af3d415c8a5bf25956",
+      "size": 53357303342
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T103824_cam14_calibration.avi",
+      "sha256": "692440693e1a1508b8de9eb56ecde1bce1b96fdd7ee2805b1e967966e56ca7b5",
+      "size": 6354173790
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T103824_cam14_video.avi",
+      "sha256": "50453eba097b24ebe12562323c467e6f272e64baa7c6d8b5ee6807022f1a9644",
+      "size": 49200722686
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T103824_cam46_calibration.avi",
+      "sha256": "98aad289d67d15f34b742c94cfe588a1037e0dae0dc06930c5ea4f361354366a",
+      "size": 6354173790
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T103824_cam46_video.avi",
+      "sha256": "b8c6d372656027fc13a3eb41fe8406f5d5bb93a0de309b4d3a1eafc04ee7af6c",
+      "size": 49202472334
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T103824_cam58_calibration.avi",
+      "sha256": "7debc6b9531cc5dc59c476a35856082b75807a1ede9ccb2f5ad2e6d1debd9885",
+      "size": 6354173790
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T103824_cam58_video.avi",
+      "sha256": "e00ce1c9014ffcc6c7c8f5da0c4c507addfdc1be931ecf824e7da08267bcf6d5",
+      "size": 49202472334
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T103824_cam67_calibration.avi",
+      "sha256": "3dfd02d658ca748eaae9fb458b04ee4fed7b4d4488fe609314479f429f88bc3a",
+      "size": 6354173790
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T103824_cam67_video.avi",
+      "sha256": "be2fb431f49136186f83539b7aec7d8ff4b8c7f8cef3f3ace9b2c2ebc2d03726",
+      "size": 49200139470
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T103824_cam68_calibration.avi",
+      "sha256": "902db1bfcda5772119ce6292a1002ccab739eb57aeac3b49fd8291c73b7a285d",
+      "size": 6354173790
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T103824_cam68_video.avi",
+      "sha256": "c8c5734a4dcbcc99ffe9b53ca084bcdcae9b1649c6c51278b37f2baca7149767",
+      "size": 49202472334
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T142511_cam14_calibration.avi",
+      "sha256": "d2ffd79883bff0cb2fb321569e8b1842c1ac25dabaeba502fde0c478e5a19cbb",
+      "size": 5910929630
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T142511_cam14_video.avi",
+      "sha256": "a6076723248fd7ece099561518b8f896597bbcf5c592077ecc9ac4e8b8619cd0",
+      "size": 47963138278
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T142511_cam46_calibration.avi",
+      "sha256": "b92141760851b132417cae6adca4587f486d39df841a1daec4f0e0ba0a673edf",
+      "size": 5910929630
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T142511_cam46_video.avi",
+      "sha256": "91acb818139208c4b8064340622b0e386bcb66c22bef994c46be9e8ba487b39d",
+      "size": 47962555062
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T142511_cam58_calibration.avi",
+      "sha256": "b2edabd54f0edc83734720b6141fc91fba7883c551f2ef45df7c9601b9d49ac1",
+      "size": 5910929630
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T142511_cam58_video.avi",
+      "sha256": "f487c5ac1c137802aa290aa707ab7e07b9e0d778aca7da0803fa24c9bffa78a1",
+      "size": 47962555062
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T142511_cam67_calibration.avi",
+      "sha256": "dbb7c2b82fd1862873448e2a9a91b96511af8c062c06eb9f5f73307d6ed06ee3",
+      "size": 5910929630
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T142511_cam67_video.avi",
+      "sha256": "7ec55491104cdb7b7d239c0b90a918eae6eba7c1140ec5bdeedbdb97ab6534d8",
+      "size": 47963138278
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T142511_cam68_calibration.avi",
+      "sha256": "1e4668d831c6438963c826714ba6e215389e40b42e60aa04b5621772d6f508d2",
+      "size": 5910929630
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T142511_cam68_video.avi",
+      "sha256": "dcba6fd35ae326a91306e0a3c6ef60eecfbd93d4a38eab13261f397843c5ff27",
+      "size": 47962555062
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260507T132947_cam14_calibration.avi",
+      "sha256": "2a9e4ce083db542f38eabd29db650619139108a802e15ad6d754b571aa70a041",
+      "size": 5905097470
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260507T132947_cam14_video.avi",
+      "sha256": "b193a66b15837ffb253885f5903c58dfb2a37153e5e88e7a721f05ec631130c4",
+      "size": 46498682846
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260507T132947_cam46_calibration.avi",
+      "sha256": "a4f0805d607b4548712a3630c6cd4526634bada5abc8a6de6da246e7f8855ac3",
+      "size": 5905097470
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260507T132947_cam46_video.avi",
+      "sha256": "16fa3fda9778a15a798b59a7f61283d60696e3e169782f7f93d6777e221fe895",
+      "size": 46498682846
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260507T132947_cam58_calibration.avi",
+      "sha256": "84b1dff145382d3c65d04d71c48dc748c19ea9d110a94f1791004b6eb7aacfde",
+      "size": 5905097470
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260507T132947_cam58_video.avi",
+      "sha256": "8b4b0e64e84f3776a49e13fc25337fb715b8616c4cb906951144feb5b8ff97e1",
+      "size": 46498682846
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260507T132947_cam67_calibration.avi",
+      "sha256": "96b66b50ab131cbc16dbdf2b1b1ab79a814fd6a3756bb1d484e4d8f6e5b8c726",
+      "size": 5905097470
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260507T132947_cam67_video.avi",
+      "sha256": "7e2bcb19a6d6cb624b3c727498815a87156723a4df23ae8400cc28cbcb1142c6",
+      "size": 46498682846
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260507T132947_cam68_calibration.avi",
+      "sha256": "38f7a97c2bfc9192d85757d0c790120ab8f48675a06027430708d6f332bf63b8",
+      "size": 5905097470
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260507T132947_cam68_video.avi",
+      "sha256": "29cb5c00352c2977a906d7dc76f0f846a7b63788b1c15d5045d152f62c3b3330",
+      "size": 46498682846
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T114107_cam14_calibration.avi",
+      "sha256": "6f0438bfb90d26a25c3793db07370f99356b1d1a9ec850baa7c5e026db2c8fec",
+      "size": 6159379646
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T114107_cam14_video.avi",
+      "sha256": "cf976743e1ee9bffed7e4b1c102c352005cff2d5320e8afd2873ad3ad6c9f777",
+      "size": 47051571614
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T114107_cam46_calibration.avi",
+      "sha256": "0b9172d3f3bb8ee29fc150502fb288f524f00262324b94d39197ab9fa4866913",
+      "size": 6159379646
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T114107_cam46_video.avi",
+      "sha256": "624c94997f96ab1a8dc00136cfb16743701114992c2202f8ac98f6771efe82b9",
+      "size": 47048655534
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T114107_cam58_calibration.avi",
+      "sha256": "5d60b7fce7b144ca5d59629b6c7de03275673144198ba59965c3afc2c97e7c7e",
+      "size": 6159379646
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T114107_cam58_video.avi",
+      "sha256": "c9b157bdad6fe5e3f9c50cbe4c7bca9459e67a492c37af5a131ed87bb3c96efa",
+      "size": 47048655534
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T114107_cam67_calibration.avi",
+      "sha256": "163f15ee81dc9cb7d7ff5f45dd2fa4c3483a7ea3bbf9e1d25c8a2e2373049054",
+      "size": 6159379646
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T114107_cam67_video.avi",
+      "sha256": "eeb390cef88093562b60fa096df9f846b4ea5b867883f72b887df21c94fdd1ba",
+      "size": 47051571614
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T114107_cam68_calibration.avi",
+      "sha256": "83d20028ed7739e2b3624b022e9b411ab7d7cb838a9a5f491dcd1a2082dc172d",
+      "size": 6159379646
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T114107_cam68_video.avi",
+      "sha256": "23f419bfa93045c73dc5c02a87e6f6e0431b3d9c57ae3bf9229dd2191fc70f02",
+      "size": 47048655534
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T160604_cam14_calibration.avi",
+      "sha256": "43b20bb6c40e2e184a27adbfaabf5e802a5630e884f66686d35fbabe02e1971f",
+      "size": 5443190398
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T160604_cam14_video.avi",
+      "sha256": "543c7564b476d36e8f2eb65cf059b5ad687ad1e80659e8874b99109256bf711f",
+      "size": 47134971502
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T160604_cam46_calibration.avi",
+      "sha256": "f1edd146ba5d504db0027608d44b6a63648bf4d82a29e34cd061cea2a72a7d45",
+      "size": 5443190398
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T160604_cam46_video.avi",
+      "sha256": "2a6efea3b7e1f333353fea34608352173cbf939b513fdbe341b81a483320c4df",
+      "size": 47134971502
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T160604_cam58_calibration.avi",
+      "sha256": "7f8918af18a2b4c16a62847d2e26ca626020feb15f8ddcd5e75c9041b2c974b6",
+      "size": 5443190398
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T160604_cam58_video.avi",
+      "sha256": "45e37fd42ee2ba5a595868c94d9b94cc79d8a452cc4505b104a557ba2bd8f6f8",
+      "size": 47134971502
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T160604_cam67_calibration.avi",
+      "sha256": "eb38e1d35c2ce035264a2970d676ecb8c06005b514cddda38e6a8b3686bfab6c",
+      "size": 5443190398
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T160604_cam67_video.avi",
+      "sha256": "d7c4e83085af63295b13f78a129fe0b30e8b7c451b8115c147eb346fcf4fe935",
+      "size": 47134971502
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T160604_cam68_calibration.avi",
+      "sha256": "9a69a3ec7f650a6de98d94a90848055bb456e1d7314537a34dff3491d668e8a0",
+      "size": 5443190398
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T160604_cam68_video.avi",
+      "sha256": "3409f9c2e3e16068836417aa885c7dd6347488f0ec43748270b7cc4e75328633",
+      "size": 47134971502
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260512T153155_cam14_calibration.avi",
+      "sha256": "cca71621991789f8df5693c986e2a5d3b4f73485bb7907793b5e1161b7b73011",
+      "size": 6903563318
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260512T153155_cam14_video.avi",
+      "sha256": "a57f9137b3cc7c1011a809b43734a06d598e9651c047ff8aaf0d6fd1d54273e5",
+      "size": 33648684046
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260512T153155_cam46_calibration.avi",
+      "sha256": "d2d1b05a8bb52ad652102ddedebd138be7d2945c576ad475c3c78ebe5b06b14f",
+      "size": 6903563318
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260512T153155_cam46_video.avi",
+      "sha256": "5708d6b6a916dafa9fb9dda5a0ac1286bf837fb27f4a8696b2c096a728044298",
+      "size": 33646351182
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260512T153155_cam58_calibration.avi",
+      "sha256": "cf49f527b8963b0facc6503179c3d7df3a7d09a6d07ed2a623c3854a0830dff8",
+      "size": 6903563318
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260512T153155_cam58_video.avi",
+      "sha256": "c4349cc1c70121a1c97808182d2893f7f24b2ed8808e14932187670530f92766",
+      "size": 33646934398
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260512T153155_cam67_calibration.avi",
+      "sha256": "1b5e448923f59d57a2576db8df9fdc67bc591b8963464c2a6dce4f7e26ba3d33",
+      "size": 6903563318
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260512T153155_cam67_video.avi",
+      "sha256": "bf01cae6b79b76ded984d9b7ba453dee65e2b3b6a134bcedc61aa83cd37b377b",
+      "size": 33649267262
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260512T153155_cam68_calibration.avi",
+      "sha256": "2e3d25f1713d144bfdcccb40f09589031d125ff1639ca011502ad6bebca78262",
+      "size": 6903563318
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260512T153155_cam68_video.avi",
+      "sha256": "61ebfc29fff0e243e3d9f2221d1e3aef4e448e1bfc6db172cbc20f501c9a19a2",
+      "size": 33646934398
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260515T145341_cam14_calibration.avi",
+      "sha256": "f5f7deb4094fef24a232ed05412937a30d475b2ff0db917889f64c06dcb63e5a",
+      "size": 5754044526
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260515T145341_cam14_video.avi",
+      "sha256": "9603d75078cacf1ad01156b41e40a995c7b027c40cafbcbd37592b855f4b05e7",
+      "size": 47918813862
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260515T145341_cam46_calibration.avi",
+      "sha256": "bff997828ecf50cdaa5f614a58956a4da40ea02d21ab7d11b4d7ab3f1df09196",
+      "size": 5752878094
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260515T145341_cam46_video.avi",
+      "sha256": "c705f874f3e29a4ff362a6a118e5d1c040101f926c33e7bd1332ad3bcae86ad4",
+      "size": 47917647430
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260515T145341_cam58_calibration.avi",
+      "sha256": "b33952a98a2d4a1c9df25c64c52078669a0090f555ce02c8c0b8713b0971e929",
+      "size": 5752878094
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260515T145341_cam58_video.avi",
+      "sha256": "988820b9dd9637b86b5b787768eb704e81ebeddaeb5d887ce60e8fb364dec797",
+      "size": 47917647430
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260515T145341_cam67_calibration.avi",
+      "sha256": "11881026a0a5af190086655e45fcdb71d2643a3956a2c6f56cd880d207b44f98",
+      "size": 5754044526
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260515T145341_cam67_video.avi",
+      "sha256": "03b4faadfd5425fa5006285ad89ae0d9e9cb52b72002e96611a39baca2568de8",
+      "size": 47920563510
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260515T145341_cam68_calibration.avi",
+      "sha256": "f49bad171f8feb33455f81a04ba1ff431a1afc19a08c56c914bf4f656d8038a1",
+      "size": 5752878094
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260515T145341_cam68_video.avi",
+      "sha256": "b0be7e26c45ce198cf222a597fa7c41fe4928fb5fb29b605361da518dd604c6d",
+      "size": 47917064214
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260518T130304_cam14_calibration.avi",
+      "sha256": "3eac5fc109f51202d2093612b2c019660ac6d42a02b687e44cc11f4eb8bdf59e",
+      "size": 5365622614
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260518T130304_cam14_video.avi",
+      "sha256": "d5686429e537150ea86aa22c89cc54f19bab98d0cbf831c57e36ae6123c8ee92",
+      "size": 45643097710
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260518T130304_cam46_calibration.avi",
+      "sha256": "4816169977aea9c9ab89c3ae0fe350ec012d826d9ca4879d403c98fa4dcb1018",
+      "size": 5365622614
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260518T130304_cam46_video.avi",
+      "sha256": "5b211f9a49556d18d026873353dcd415248aba12db6a02a8cdd96587656c5302",
+      "size": 46236818862
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260518T130304_cam58_calibration.avi",
+      "sha256": "51bd585d64a32a5732b6281db329751c1fdf010dffb3a814b9b1a8e2bf620dca",
+      "size": 5365622614
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260518T130304_cam58_video.avi",
+      "sha256": "38689b4a51a9793f601fcfb758e5014c1b3c503d0cc78efc974fbf9dd8965619",
+      "size": 46233902782
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260518T130304_cam67_calibration.avi",
+      "sha256": "f57a86724985ad39b6d526616f15581fa2cd33a2dddfb2b8534b9f74ef11de39",
+      "size": 5365622614
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260518T130304_cam67_video.avi",
+      "sha256": "2a9ccb208c892322f7fe3494f39c41643239d665f20353ac66275a62196df4e5",
+      "size": 45643097710
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260518T130304_cam68_calibration.avi",
+      "sha256": "49838314feadd876c103ddc9b77cd64d8dfbe87e28daadb73a154579c8229faf",
+      "size": 5365622614
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260518T130304_cam68_video.avi",
+      "sha256": "595409d25a519ef61be8056adf06051839462545fc5602fa99abb0dea553ab6c",
+      "size": 46230403486
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260519T103735_cam14_calibration.avi",
+      "sha256": "3b4ef05e60c89ceba16959816bd44e3cd1949671213132ec2d5103e6bd011635",
+      "size": 5421611406
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260519T103735_cam14_video.avi",
+      "sha256": "34e2a2b554e8b773e38783f7ed025d452131369a3c2e36cddaee68e142e32349",
+      "size": 66235879726
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260519T103735_cam46_calibration.avi",
+      "sha256": "cea92f3a46ed09511f9e932431793a784a9f05890cd97f662b15bef12ea1d405",
+      "size": 5421028190
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260519T103735_cam46_video.avi",
+      "sha256": "3ed71d91cec83980c9881ba8b94deea13d3b35dfa13047f94a08a561accd96fa",
+      "size": 66233546862
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260519T103735_cam58_calibration.avi",
+      "sha256": "efa45d5450d24aac0b117bc83b4e9f3ad9262ebf2c7248c5fe0fc71625815bfb",
+      "size": 5421028190
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260519T103735_cam58_video.avi",
+      "sha256": "e874aa0b5082910e7c2748a016892a13aa8a77eeb3bac292abce9445a19bf62f",
+      "size": 66234130078
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260519T103735_cam67_calibration.avi",
+      "sha256": "2ff4a8a8f4e79fd596981370862d404825d7e5d7bff23a3d70a4a0cbdc88cf04",
+      "size": 5421611406
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260519T103735_cam67_video.avi",
+      "sha256": "6ac63bc51545a74c040902196a696eb568acbc8e9cbc830971418695789aafb9",
+      "size": 66235879726
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260519T103735_cam68_calibration.avi",
+      "sha256": "4c02e3724a67ec6b760b91ecf6bc0643ccefeba41f18e7ecca014fe72f22277d",
+      "size": 5421028190
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260519T103735_cam68_video.avi",
+      "sha256": "3cc72cc8eb1711cdcf51abb87cc027971a56d1dafd173c2e59fe543c6fc54c14",
+      "size": 66234130078
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260521T102105_cam14_calibration.avi",
+      "sha256": "616a511bd98239a152e94ab2589dbd468cdd500f504019d56d97aa80f356d963",
+      "size": 5837444414
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260521T102105_cam14_video.avi",
+      "sha256": "68a415b3007f5a2f69cf9e0730ed4bd4720def061d323c21763d1cd7235c00f8",
+      "size": 62051304702
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260521T102105_cam46_calibration.avi",
+      "sha256": "ff1a92a6b0fc4ad9551f692f391fc61447f412982f6fcc8579be53e70b149e76",
+      "size": 5837444414
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260521T102105_cam46_video.avi",
+      "sha256": "e9698a4a93b3f79f341417fb0a3b507bf340db228e9a05af5846a77b53aa7718",
+      "size": 62053054350
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260521T102105_cam58_calibration.avi",
+      "sha256": "ddcf07d427056bac5e1ee460adb629db31c6febdc197ea2a03aff0d31b744c9d",
+      "size": 5836861198
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260521T102105_cam58_video.avi",
+      "sha256": "859cab3a4736174ce84176c23d8e95b987d9da55d3645fd543408d352c862452",
+      "size": 62053054350
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260521T102105_cam67_calibration.avi",
+      "sha256": "ccd91ae2ebc5f58f6de325252aab2119a28779a550007886f8dedea8d0f038a1",
+      "size": 5837444414
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260521T102105_cam67_video.avi",
+      "sha256": "6b9761cbf7dc9b76b0374e428e7a06559452e91811196b98ae968e926d5ba607",
+      "size": 62052471134
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260521T102105_cam68_calibration.avi",
+      "sha256": "3d28d41b46c3538371c177a8d5fd7c8ee81a8a14796ceb239284ea989b48a8ec",
+      "size": 5837444414
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260521T102105_cam68_video.avi",
+      "sha256": "e2b8de7d58ac9675300714907adccbc17bb69d9031637d1707af659a21158d64",
+      "size": 62053054350
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260522T115355_cam14_calibration.avi",
+      "sha256": "f86d38de989a3111b379d92213be1534dd5729b6da7ab0ccc6171ce9abe9816c",
+      "size": 6433491166
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260522T115355_cam14_video.avi",
+      "sha256": "bc840783cf90eff48cd0712b386a2a0a6955dbe1e8a211d2ccfc0609b328429f",
+      "size": 47028826190
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260522T115355_cam46_calibration.avi",
+      "sha256": "0138f11c9fa51d943ead688dd0bda81ab2a998fe3c9ee9bf84a701c52d7ee019",
+      "size": 6434074382
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260522T115355_cam46_video.avi",
+      "sha256": "3912a37a274ea5846390333f561b4135c80270d8b508d4dfea459962c2c9d2c0",
+      "size": 47028242974
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260522T115355_cam58_calibration.avi",
+      "sha256": "a2e9439108e1bd0bcd73ba74a916868d54f514dc63ccb91638c667cdc21bef84",
+      "size": 6434074382
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260522T115355_cam58_video.avi",
+      "sha256": "e0dd17c44afd5ca9d3985cc8063e34df4d5166dd30ac86b5825d50530f6ae0f9",
+      "size": 47027659758
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260522T115355_cam67_calibration.avi",
+      "sha256": "9e6f064d33fba232deb499374c0bf1a23fab794326c445952bc0f271a065c0cc",
+      "size": 6433491166
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260522T115355_cam67_video.avi",
+      "sha256": "77df6a643de69ebfd0aa0516eaec235228c6458740ebfa9547d1ebf7b69f1a9b",
+      "size": 9507039654
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260522T115355_cam68_calibration.avi",
+      "sha256": "4c2ccd34045d6309c22cb2714dc0d0c85e5e93ebe7fe7ec55bbb418cca944619",
+      "size": 6434074382
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260522T115355_cam68_video.avi",
+      "sha256": "595646cfd7645915a57eb347c4f1d9ba7eecd4cd92cd0609d1acadf56f053683",
+      "size": 47028242974
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260313T125809_cam14_video.avi",
+      "sha256": "ca6e27a5f23fefcc200adbd35ac3946749899e6a154acadcba73efdf200605ae",
+      "size": 12392792590
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260313T125809_cam46_video.avi",
+      "sha256": "15a53dd691a3a22e6d0e324044833ce0c8e87d72cec8176e25a7b2b709becee2",
+      "size": 12392792590
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260313T125809_cam58_video.avi",
+      "sha256": "10ebb9eabc82c7da46a8279ba2a6e183ae548265a219a037c6b0e4e2236fe22f",
+      "size": 12392792590
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260313T125809_cam67_video.avi",
+      "sha256": "22256b713cbee9cd8d5b70726ece81cf9d9a176d77091aae585dc2cd604b1ff5",
+      "size": 12392792590
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260313T125809_cam68_video.avi",
+      "sha256": "486b2e38f54f035dee453d3d7edbccee385149958bc47f04aaae30c0667abc7f",
+      "size": 12392792590
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260316T154046_cam14_video.avi",
+      "sha256": "fbbaf8e396ea128f6ade91960bf7749f4ed840fcf69bacd688c0d6b2de0ee75d",
+      "size": 19804885126
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260316T154046_cam46_video.avi",
+      "sha256": "2d8916e81c339d0b1d96f425951f65491bd7446cfea428e9daedad43d5db136a",
+      "size": 19805468342
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260316T154046_cam58_video.avi",
+      "sha256": "70346970a0fadada034828a1c9a49cc273649b061a02510326f24a917e9092ee",
+      "size": 19805468342
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260316T154046_cam67_video.avi",
+      "sha256": "3fe4b4e366b568a557e7521ff41c94ca0e9f87bdc4f86e40deb45be71bdf9723",
+      "size": 19804885126
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260316T154046_cam68_video.avi",
+      "sha256": "2505252d2eddb6ed6070dc713437393f012089b236615f080416bb1fdf473482",
+      "size": 19805468342
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260317T142954_cam14_calibration.avi",
+      "sha256": "029bccad1bde76df6bf9bb50227dcf94ff5dfd594d012ff7a33c6b3caf92130a",
+      "size": 3695291934
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260317T142954_cam14_video.avi",
+      "sha256": "d4cb781f247c160e84777a780a7bc88ec5c082f5846fcc35e149528d49d8e31b",
+      "size": 12666320894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260317T142954_cam46_calibration.avi",
+      "sha256": "64b0d58140e19848a3e165e061c053f7ca7efe13ecac0b5a9118297e8749dada",
+      "size": 3694125502
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260317T142954_cam46_video.avi",
+      "sha256": "71c6b9f08903b77ad5e263776419a48f7f950be04795e422dd73ae832bb1465c",
+      "size": 12666320894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260317T142954_cam58_calibration.avi",
+      "sha256": "7f746222ea21ebeea14316fa0e62f0c59e06922b9753db1002900b526864d772",
+      "size": 3694125502
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260317T142954_cam58_video.avi",
+      "sha256": "6039b5f6077c3222add9dabe4e631cf16ca68a2cf60b05be6003f93e2668b262",
+      "size": 12666320894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260317T142954_cam67_calibration.avi",
+      "sha256": "c08155496941381df5399c552ac9b4f099ac5e4d0b28c401b4e783c75bc79f6d",
+      "size": 3695291934
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260317T142954_cam67_video.avi",
+      "sha256": "c0069244bc136ae0d2f18e1cd90b5673ffd7c553d2ada6314c908cd9077acb38",
+      "size": 12666320894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260317T142954_cam68_calibration.avi",
+      "sha256": "7dd1cf643ed63f84125cfb8c9dc9ac38c6476195d40d9d501c7120581c075eb9",
+      "size": 3694708718
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260317T142954_cam68_video.avi",
+      "sha256": "1ce8558798e9777c26a4a7bda527931af174565d333df167f79d91f918e89fa8",
+      "size": 12666320894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260319T143327_cam14_calibration.avi",
+      "sha256": "e1758f27d2dfaaa66f3a7a6e33b412ff92cd5a079f4ff1f9cb44ba540a6838f7",
+      "size": 4376488278
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260319T143327_cam14_video.avi",
+      "sha256": "6a751513d583d1896c08d1be94e2a19dc5b6fc3d75faa86dea719c92068d61c4",
+      "size": 27518500334
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260319T143327_cam46_calibration.avi",
+      "sha256": "07298ccdca3b1bab3fe220bb8623ed0d1aca7aba4840a62eef6a862dbd6a1e2c",
+      "size": 4377071494
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260319T143327_cam46_video.avi",
+      "sha256": "20f4273d50ccb7a8a7d7389148cab5132217273314ec3122bab9010d8e369131",
+      "size": 27518500334
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260319T143327_cam58_calibration.avi",
+      "sha256": "5a4a43f187e8fa46684393d215a5d06e06bea5ca49c10eda0b8e668e558476eb",
+      "size": 4377071494
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260319T143327_cam58_video.avi",
+      "sha256": "90a770de42a1e1213b6fc6d4bc6afe64b9cabe9d35b476ce6afbdd7478a5d260",
+      "size": 27518500334
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260319T143327_cam67_calibration.avi",
+      "sha256": "c4e8bfa4b15fe0e9d2685a10f9091fc8476b7445fa8d7a16a24efd2d181472a1",
+      "size": 4376488278
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260319T143327_cam67_video.avi",
+      "sha256": "df4a4247f4f33efb3e30a66472526b8bb88e71f7615301a222c24a44ab8e11f4",
+      "size": 27518500334
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260319T143327_cam68_calibration.avi",
+      "sha256": "a75567be42786d0a538d427526d8de0d19594c7f04478ad56885eb5ffb429983",
+      "size": 4376488278
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260319T143327_cam68_video.avi",
+      "sha256": "0dfb5ced41a95cc3e77e89158cbced53646caf4e1f6719b3cb562ccd65122c40",
+      "size": 27518500334
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260320T111100_cam14_calibration.avi",
+      "sha256": "3df4e62ca6e401e8858245607c88f275e8f0ec3949d2da8f4cbca541782d9d94",
+      "size": 3627638878
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260320T111100_cam14_video.avi",
+      "sha256": "4025323b76048962a72d61cad3beb2d3ea3956f0ce1ab7c0fa7cde03fdf81c8f",
+      "size": 27778614670
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260320T111100_cam46_calibration.avi",
+      "sha256": "ce6382ee304c01c56c88ac0a364c4ed468d8160ab8d6cbdd26def95d2edc4458",
+      "size": 3630554958
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260320T111100_cam46_video.avi",
+      "sha256": "245d9cf7eaed16076665febdea2fd9c432338f278041c4d2279d85edf8960ab8",
+      "size": 27777448238
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260320T111100_cam58_calibration.avi",
+      "sha256": "92f19140dbd3a6e73d37fc815dfbd7e16d8799be866e9b4752338e31136115e2",
+      "size": 3630554958
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260320T111100_cam58_video.avi",
+      "sha256": "1f86251e4895306415c97eedfa314cd6335ea57b78cdb549cb1ed36d0e7a8e62",
+      "size": 27778031454
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260320T111100_cam67_calibration.avi",
+      "sha256": "585283f896a648a51594cbcf24ff813b0ffa1f98289cc3cef0a8e63e1f17e50c",
+      "size": 3627638878
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260320T111100_cam67_video.avi",
+      "sha256": "1a3ecc4b58fa4287530e0e93166794070bbbc5e634a1825404d58333fb40cad5",
+      "size": 27779197886
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260320T111100_cam68_calibration.avi",
+      "sha256": "2249e019093e95d5df01ef81a3645e08ae8a8a2a711b4476f0a0607ecf7a3bdf",
+      "size": 3628222094
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260320T111100_cam68_video.avi",
+      "sha256": "57cf70d4e892c6080021fd38521bc74813edb617df69657a3f1ab628aadfa8ec",
+      "size": 27783280398
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260324T123138_cam14_calibration.avi",
+      "sha256": "b952b694c944bbdcc9b9de53b1db84f3a85ad06d25d53223e17d94c8e3e20762",
+      "size": 2217422534
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260324T123138_cam14_video.avi",
+      "sha256": "b6b56800a8ac78be9022c6106ac21cf337a89c14350fc5217c8940f5494e3615",
+      "size": 20691956718
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260324T123138_cam46_calibration.avi",
+      "sha256": "d5be1f256c983321d08f9acd64b5b9f9f65c63b310736a5d6fde13191b3a9370",
+      "size": 2216839318
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260324T123138_cam46_video.avi",
+      "sha256": "28fe7f7d4d6735a9e208c8c454ab26ba5d1b42df9cf61bdd4a2bebb6939fa2cb",
+      "size": 20692539934
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260324T123138_cam58_calibration.avi",
+      "sha256": "070e7d8ce110923ca57e7ae857d1e6343db67fde9678840b1daadf830ae37bc1",
+      "size": 2216839318
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260324T123138_cam58_video.avi",
+      "sha256": "61c7411f737e588be0efce2de29595cfecc446e3835ba0fb989a7de8a4856a3b",
+      "size": 20691956718
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260324T123138_cam67_calibration.avi",
+      "sha256": "f2e01ee765cefd108d636161e43a93c9eb0abdf95fd1f710bc76922137bc4959",
+      "size": 2217422534
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260324T123138_cam67_video.avi",
+      "sha256": "25a49b5b4e02b662a7f7294a327c96f5b075bc395f840fd98a200f53d15f71f4",
+      "size": 20691373502
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260324T123138_cam68_calibration.avi",
+      "sha256": "ecb842ff4ee62e986cf689b1ffb660dd5a0610cb2c6eaaf6c94e3f50d776682e",
+      "size": 2216839318
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260324T123138_cam68_video.avi",
+      "sha256": "d12cb55b31234753f157f1716915900d96ee98e52cdf88bb6392a03315bb2de5",
+      "size": 20692539934
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260326T141014_cam14_calibration.avi",
+      "sha256": "7f029df70d38ad9186b2018a746731144bb6bc501a304b6bdb402017cf580b53",
+      "size": 4160698302
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260326T141014_cam14_video.avi",
+      "sha256": "c4193d62e8e23c668b24351754d0ee21431780aa5cc0924116ec473f7ed10d8b",
+      "size": 22699969518
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260326T141014_cam46_calibration.avi",
+      "sha256": "d178a9376cf455c5b352dd543c635898dc281361457160e47f32f0f8bcfbc2a1",
+      "size": 4160698302
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260326T141014_cam46_video.avi",
+      "sha256": "6ccfc7c9d668c6612c9a6b554aeb61a9de70d4ee7f35285c20a67eb3bae199c4",
+      "size": 22699969518
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260326T141014_cam58_calibration.avi",
+      "sha256": "7e3cb60a75579eb198c177ffbf72b491b614a2f75c0e8692e1bfbd52c0e78efa",
+      "size": 4160698302
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260326T141014_cam58_video.avi",
+      "sha256": "7d0b3cc122f1a9d226b2a7950776f2cb0358f06195a97deceec7860e98864f01",
+      "size": 22699969518
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260326T141014_cam67_calibration.avi",
+      "sha256": "233963b469f4029cf09bbc980b781e193aec41f6cc691e2b2ec151c4a898a86b",
+      "size": 4160698302
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260326T141014_cam67_video.avi",
+      "sha256": "ab8f2501c4bc6b3a065dd91730974fac4202ab940b7610ceed15dadd63b17d16",
+      "size": 22699969518
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260326T141014_cam68_calibration.avi",
+      "sha256": "ecf4cd33001775666913cc44cd9ea3c1d9600dad2bed70f0c7c590253456fc83",
+      "size": 4160698302
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260326T141014_cam68_video.avi",
+      "sha256": "dcb48005e68ecd62027254d4f1f2b10771b672c57a8ee6b712b664c184f96414",
+      "size": 22699969518
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260327T142403_cam14_calibration.avi",
+      "sha256": "54a8dc081079bf48449cf479533ec3e23af94f7c2f29eff527084a31431afba5",
+      "size": 4445890982
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260327T142403_cam14_video.avi",
+      "sha256": "747dcd627be2a021f287dd55732785c086e2f42249e5c3405204f8aa4cdb1220",
+      "size": 29724223358
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260327T142403_cam46_calibration.avi",
+      "sha256": "ee6128b1c96dbbaa0bfd8a41f928fffc8ef05dad27e87c623cc9bd5471e1e2ee",
+      "size": 4445890982
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260327T142403_cam46_video.avi",
+      "sha256": "556f951ab287a3807c5155a548732dcbd69482f7496ec8b2ba0260414c14aa66",
+      "size": 29724223358
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260327T142403_cam58_calibration.avi",
+      "sha256": "f7767da9367516a5bc2d5475c73ae90a524395ea1fbd229f451179c93939a7f0",
+      "size": 4445890982
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260327T142403_cam58_video.avi",
+      "sha256": "c2e94e6f258a808c65216d7863a9a50817a82382f72f6a0bb3e395fb385b0cf2",
+      "size": 29724223358
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260327T142403_cam67_calibration.avi",
+      "sha256": "bae8de71771937dc272b7b5245d7483a96e7b6106131de1da399c81f06b6a4ab",
+      "size": 4445890982
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260327T142403_cam67_video.avi",
+      "sha256": "6ecab989e27e09406848209fd24e7dfe968c58c592cf08f5ec7fd3b028c5d6b1",
+      "size": 29724223358
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260327T142403_cam68_calibration.avi",
+      "sha256": "085fdb9c89b1e33d1aea7ec2c49604399eb0fb5d0715cdba0b2c2d6002e36749",
+      "size": 4445890982
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260327T142403_cam68_video.avi",
+      "sha256": "6d21a6da7c96a98f38a140c571e5265db5551a5770599f2f757fba55d01db4e3",
+      "size": 29724223358
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260401T130419_cam14_calibration.avi",
+      "sha256": "fdc2ba1b6bbbea9a84c401691effa3458cb11fbf39610e8422c97fe91560fb46",
+      "size": 5036688790
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260401T130419_cam14_video.avi",
+      "sha256": "a4b2cf758c4b0a1fbfc4f6b1b5e90facacc119d064d723b36dc5ab5b79462726",
+      "size": 31638338382
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260401T130419_cam46_calibration.avi",
+      "sha256": "e0af6da10bd51025421b649fa4c4411793ecbe81d6010c84270608a5c90b3578",
+      "size": 5037272006
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260401T130419_cam46_video.avi",
+      "sha256": "97b091009f21feff1c43a4442a6be30d133ebf8f7f3cea2ef28ad6dcc3894ac2",
+      "size": 31638921598
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260401T130419_cam58_calibration.avi",
+      "sha256": "d93d3c383aa252874c871d94730488244c57dfa0d793fde3fe59a656e82d6bb8",
+      "size": 5037272006
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260401T130419_cam58_video.avi",
+      "sha256": "4411fb5c95d00e2c2101023d4cb2dba6116851f952ad5a9381217313c6b67a4d",
+      "size": 31638921598
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260401T130419_cam67_calibration.avi",
+      "sha256": "6be93bd95d601d9454fa00ff31e30cdee25227e2f51e9d3d441b8194a2d350e6",
+      "size": 5036688790
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260401T130419_cam67_video.avi",
+      "sha256": "ed6c55b56ecac5133a432ce3d9cebed32468dcc531d1c854f50eb7570c912c58",
+      "size": 31638921598
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260401T130419_cam68_calibration.avi",
+      "sha256": "5dff3aa8350604580e28e0c8e0e100cc80feb90d7e46ff1811cb6be5e8db1a70",
+      "size": 5037272006
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260401T130419_cam68_video.avi",
+      "sha256": "0dc5e787a1d89bc23e78e3ae63140b01ccc2008542b9b5e8d1b866ab775851d8",
+      "size": 31638921598
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260402T164537_cam14_calibration.avi",
+      "sha256": "6655e9ffd7392b136f765d3f60494218c86147f4ddf0e9399b1012b4cf642c4e",
+      "size": 4660514470
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260402T164537_cam14_video.avi",
+      "sha256": "7b961de9d2999dd44b3789181cd9751f9eb10dd101f4f257a99532faaa223cd6",
+      "size": 33231684550
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260402T164537_cam46_calibration.avi",
+      "sha256": "b2674fa0877eb4621d0f612abed45c4616727ddb36936617a6dbf2ecc34c2478",
+      "size": 4661097686
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260402T164537_cam46_video.avi",
+      "sha256": "0dddd7a37c3d86ec14a49fdf69051f69ef0553a175efa0531ab8e15bc2bced71",
+      "size": 33230518118
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260402T164537_cam58_calibration.avi",
+      "sha256": "74b9e6e8cd066019ebc51208169c352abecc0d6620b0d51273b1ac57298cb3c0",
+      "size": 4661097686
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260402T164537_cam58_video.avi",
+      "sha256": "62afcdfabb7b7bf0a99bd75f94846296752c9438661ce606c44d3278125d0b62",
+      "size": 33230518118
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260402T164537_cam67_calibration.avi",
+      "sha256": "1e992293e78812a5b5bd0e76a2e3a3afff3d874234c44e0446f674c521b8b6d7",
+      "size": 4660514470
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260402T164537_cam67_video.avi",
+      "sha256": "2d65b7fa1cf2d728330c38c0d882909a5e637fa84ce5348318436fa943d469ef",
+      "size": 33231684550
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260402T164537_cam68_calibration.avi",
+      "sha256": "1ee242e8fd1775cc5a6e361ca2ced0a9a158da6ad2523d79429fff8752fb7d3b",
+      "size": 4661097686
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260402T164537_cam68_video.avi",
+      "sha256": "1c93df6e65c3882ff7a7a8bdd61ecff1d95abc3455e9624030d12e845b66b89b",
+      "size": 33230518118
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260408T155939_cam14_calibration.avi",
+      "sha256": "3af7bee75027651dd6d7fcb880ae1c6e39f20a97e6f141070cc2c2ab6d3918df",
+      "size": 4658764822
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260408T155939_cam14_video.avi",
+      "sha256": "e15aab102a481a7481a371ef3731789e906e304f7a8b2e1cc6629c17a169c08b",
+      "size": 35650864686
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260408T155939_cam46_calibration.avi",
+      "sha256": "8d6043fd7f646d0e1089a736116e9c8c5b4857f0ec02ba292ad8604c37334efb",
+      "size": 4658764822
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260408T155939_cam46_video.avi",
+      "sha256": "6ed283fe8adfdad2f31ab80c85851880960a5dbbf83d3d82dca1b5510c61e602",
+      "size": 35652614334
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260408T155939_cam58_calibration.avi",
+      "sha256": "6a4487b873cd7c34faf01199294738b10a303c9bab61d2d99dcecdf1d5a59471",
+      "size": 4658764822
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260408T155939_cam58_video.avi",
+      "sha256": "8e654c77419aea5303ad7facb8cc89d1616da341cbf8765dd3f8da60752f6356",
+      "size": 35652614334
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260408T155939_cam67_calibration.avi",
+      "sha256": "375bce27d78ffa8371d779b4bba0f720cd9500c3c76c9ef2b01addb41450de59",
+      "size": 4658764822
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260408T155939_cam67_video.avi",
+      "sha256": "0a3c549ee87aeea2e7029c513ebc619cc61487743422215709a8839cc2f8185e",
+      "size": 35650864686
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260408T155939_cam68_calibration.avi",
+      "sha256": "7c482aac389d64efecc83677a60b9a5ec995572b68dd7eff38e362a7fff13afd",
+      "size": 4658764822
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260408T155939_cam68_video.avi",
+      "sha256": "9d596179331500c0ea3283d7fd53304ad407bd887e859bc2e1b63bd7e32c4735",
+      "size": 35652614334
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260409T162054_cam14_calibration.avi",
+      "sha256": "24c4e8c59b396ce4541234f28b74f2f3d0fdebee7121426b784cbef9a33e0956",
+      "size": 4240598894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260409T162054_cam14_video.avi",
+      "sha256": "7eeb9b1a180713522bb4903a75d3480f0497becd7e791612f67c1c30b0c85b0c",
+      "size": 32358026982
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260409T162054_cam46_calibration.avi",
+      "sha256": "474a4f19e7d734fe0970fe3b0868e65d42bf68cc466c5b1a3536f2aca5fd7c58",
+      "size": 4240598894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260409T162054_cam46_video.avi",
+      "sha256": "82773eaaf2e7a6e5ed17821814b9e954bcbbd98f44a13c117b2eb359667361ee",
+      "size": 32358026982
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260409T162054_cam58_calibration.avi",
+      "sha256": "f3fcbf243c9883c86fd84b261bee89b22beceadb162e7a1e377aa2b917a5f86a",
+      "size": 4240598894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260409T162054_cam58_video.avi",
+      "sha256": "8e92c477e73eb289f59c2b3ad67390323cd1eb701519827afe4b876594466731",
+      "size": 32358026982
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260409T162054_cam67_calibration.avi",
+      "sha256": "4afbc47cb16666be19a6b8d2c9c384c90177c5e03d571b1d9630afe94d9bf533",
+      "size": 4240598894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260409T162054_cam67_video.avi",
+      "sha256": "fd77939a046be8817d3e866184009f7f07b04aeb5edac0da4e61f3ca1109de6c",
+      "size": 32358026982
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260409T162054_cam68_calibration.avi",
+      "sha256": "19bad707cae97abe95f825c671bc9ca566a71db11fd96fe7bb2a8ec59cc8141c",
+      "size": 4240598894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260409T162054_cam68_video.avi",
+      "sha256": "ea4ca1288bb93fd6c0e30b0de02f923b51deccbbadf6f5b4d091589e9fe2be0a",
+      "size": 32358026982
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260410T151755_cam14_calibration.avi",
+      "sha256": "7f8d76d74331c4363c50476050c1f8e32fb5d7b0da99f18059e5f63c362c2ad1",
+      "size": 4413230886
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260410T151755_cam14_video.avi",
+      "sha256": "4800966b04d1a407697b4fb23560ae7dbc717e02fb26ca045d096be7e49e7f21",
+      "size": 38318494782
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260410T151755_cam46_calibration.avi",
+      "sha256": "a984f8e509dc448b2366e7aa9014f0c08dcfb497f26c19b4dd34084da7e96782",
+      "size": 4413230886
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260410T151755_cam46_video.avi",
+      "sha256": "28ef6793a0c8bb2a3ffd54d80ca02954e4683b7a88dee5437effed7c09ff22df",
+      "size": 38318494782
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260410T151755_cam58_calibration.avi",
+      "sha256": "0871a22441a47f1eab677b3447a37e649749c15bd1c212bce1849c77e97cf3dc",
+      "size": 4413230886
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260410T151755_cam58_video.avi",
+      "sha256": "5a2df7def8332fb829504e2d2580478c303c31c41675a79c7237828e06e7c698",
+      "size": 38318494782
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260410T151755_cam67_calibration.avi",
+      "sha256": "d300fbc5847e6851b5e01c44896753561625a37b946566df96504664d5f4f663",
+      "size": 4413230886
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260410T151755_cam67_video.avi",
+      "sha256": "199c29e00b9f921d0f77d0ff7a66abc1e2ba2f613d8c78dfeb3cd1205f866c2d",
+      "size": 38318494782
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260410T151755_cam68_calibration.avi",
+      "sha256": "ccd0465412f2280cd7f805e7d6961437316f15bf8374686f0323fa2a4cadec7c",
+      "size": 4413230886
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260410T151755_cam68_video.avi",
+      "sha256": "878ebb8765c88efb4005f468d3f24105988539bc7bf18cbab5567809ff0654b0",
+      "size": 38318494782
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260413T160009_cam14_calibration.avi",
+      "sha256": "ee3b1c06ce1e624bf382778d5bb9cf7b737dc60675719bf8f68fac0776aed4fa",
+      "size": 5047769894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260413T160009_cam14_video.avi",
+      "sha256": "d16dc834279970e1e970116fadfbb8f36815d8c06f63e922b3a574a6b9404633",
+      "size": 47676779222
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260413T160009_cam46_calibration.avi",
+      "sha256": "c2b2d68b2d7b75a7d3b7de78ebd332d232306623de777ce70a331c1dc1b47f58",
+      "size": 5047769894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260413T160009_cam46_video.avi",
+      "sha256": "ef4d64353de3f8823e6bdc05d71cce9adba39ea6c58ba7d5d166aa66e573afc5",
+      "size": 47676779222
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260413T160009_cam58_calibration.avi",
+      "sha256": "b6aa0d9fe445b7aaa3eb57318a3ed3f03a510ef0da88f8f73c8d058edc3cf969",
+      "size": 5047769894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260413T160009_cam58_video.avi",
+      "sha256": "17c518bc65799a868a41545e70d25428118b41d8a85950357c9fbc6aac0bd0a4",
+      "size": 47676779222
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260413T160009_cam67_calibration.avi",
+      "sha256": "a70958c76f72a06f3923570574da9f6579a1aec54b9ac2ca52a3cea2cdc7254f",
+      "size": 5047769894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260413T160009_cam67_video.avi",
+      "sha256": "7297136f5a2989534a8306e2749079104c124df9fdf25dced1207f0c1fa96ed1",
+      "size": 47676779222
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260413T160009_cam68_calibration.avi",
+      "sha256": "1591499bbef1474fb1f7bf558c2b55af5d3273844529b96e3c4e0d08cfa25535",
+      "size": 5047769894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260413T160009_cam68_video.avi",
+      "sha256": "7270ce6d2987193c8e9400a6a86549d6b3685b7e78721bd426967a5fed10e31f",
+      "size": 47676779222
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260415T120527_cam14_calibration.avi",
+      "sha256": "79e23af9e6d6ca23b3d7c8dd5ce0852f1ac111a8f07468d3aeee18e420499f04",
+      "size": 5332962518
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260415T120527_cam14_video.avi",
+      "sha256": "e43fcf98339dd23b17578120b323afbe7f019e12574385dd714aafea52084488",
+      "size": 38122534206
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260415T120527_cam46_calibration.avi",
+      "sha256": "cb0de16d771bf9476d6f34bbfc135db4a237feb5724636f48016660813776b10",
+      "size": 5332962518
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260415T120527_cam46_video.avi",
+      "sha256": "589a508f499103f1ddbb76aa1b72e40b5e83ad8a72b639339525a8c5fe49ff90",
+      "size": 38122534206
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260415T120527_cam58_calibration.avi",
+      "sha256": "ec8329ea96e06dc2153712fd5356d1e16101ccd1d09a30e7e465c161900246f0",
+      "size": 5332962518
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260415T120527_cam58_video.avi",
+      "sha256": "da19ceb8ce43a9c595b4f5670e18efaa5ea5bc941f02d70997a78551dc58a23b",
+      "size": 38122534206
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260415T120527_cam67_calibration.avi",
+      "sha256": "054d78213e3f5db5ecbf8e1c7ed4ed7f4229a8b0e4e0141e6dc07429895b3d7e",
+      "size": 5332962518
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260415T120527_cam67_video.avi",
+      "sha256": "b0396e96a7258e63d2993be454b0f00bdc26effd69cd91b087511271c8e47402",
+      "size": 38122534206
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260415T120527_cam68_calibration.avi",
+      "sha256": "db0e6e04b89ef7acd002e76017e57a59c9d53d724189969cfb4b29eaaaf57b29",
+      "size": 5332962518
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260415T120527_cam68_video.avi",
+      "sha256": "d06654f92d4f6ba74507824ab096e87835502d6d2e077f0ffa83c7f4e7db6a7f",
+      "size": 38122534206
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260416T100056_cam14_calibration.avi",
+      "sha256": "dc58cf2a403607e64cac80e9f99445c522538bade644ec999b28ebf0087ab0cc",
+      "size": 5566832190
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260416T100056_cam14_video.avi",
+      "sha256": "d03bfb34031ea31355458b678caf7ac8ba1799caec82e6ba5637ae57e8ccc02c",
+      "size": 51253643118
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260416T100056_cam46_calibration.avi",
+      "sha256": "566d0cfd5c5bc4d84e8cd7a23febccd54570f5a55e8465bebfd0f114983b8ab7",
+      "size": 5566248974
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260416T100056_cam46_video.avi",
+      "sha256": "5e005227113790511e7d9b73cd300bf3a8d325cbad292acf737f1c3aa2e5b8dc",
+      "size": 51250143822
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260416T100056_cam58_calibration.avi",
+      "sha256": "6de3134e30d086f9d8de30aeed73f16f7719ce65d6f9b75a5c66e6ab14c0528d",
+      "size": 5566248974
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260416T100056_cam58_video.avi",
+      "sha256": "8659d5b4f0403c756a93dad19a6fe3c9238a21382988b77d708d8da14383c026",
+      "size": 51250143822
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260416T100056_cam67_calibration.avi",
+      "sha256": "33475c017535f8bb1da796358bc30c9767b86995df381b36f881ee348c3dd9dd",
+      "size": 5566832190
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260416T100056_cam67_video.avi",
+      "sha256": "e6352691e2523f9cb6dfa30209402e5146c75d1cabd2f4203801df2f6a835adb",
+      "size": 51253643118
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260416T100056_cam68_calibration.avi",
+      "sha256": "1b895775f881db6b4a179edf6d41ec9fc468ecb4f763f3d22ede5a01a458332e",
+      "size": 5566248974
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260416T100056_cam68_video.avi",
+      "sha256": "b31daf1b347e9cbb764823f7c835d3bcd349e1468f7d6ed30219951670051ba2",
+      "size": 51250143822
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260417T150304_cam14_calibration.avi",
+      "sha256": "5665ee60602481395fd8c127b8152344693deffe9359eb13b0cb882d200c63c7",
+      "size": 7332810294
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260417T150304_cam14_video.avi",
+      "sha256": "603067b81cc9789c2b579d83c90b7d29d2f3ddb6a578f907f10711d0db446a93",
+      "size": 42289029534
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260417T150304_cam46_calibration.avi",
+      "sha256": "4e89a05fcba5fe4639f2047493be700255f165a3802a386811b64a562e727f56",
+      "size": 7332810294
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260417T150304_cam46_video.avi",
+      "sha256": "e2ca4fbc35f11b39c8577b28fd47d2b5ec163eb454293e7bd11f42371292f687",
+      "size": 42288446318
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260417T150304_cam58_calibration.avi",
+      "sha256": "70eddaa0e211ceed35d1e998e57e195acc09de931911f4ceac2a28840b7e7083",
+      "size": 7332810294
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260417T150304_cam58_video.avi",
+      "sha256": "9d44d69e3af72acce356942811da700fa7adebd09574d9de7a0b84087aad863d",
+      "size": 42288446318
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260417T150304_cam67_calibration.avi",
+      "sha256": "bab37d3264992e2ce369effb38de28cd164d0d9a4d086b07eec1868196cdd4aa",
+      "size": 7332810294
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260417T150304_cam67_video.avi",
+      "sha256": "cf1bbb8b94f9efdb1e7b2749e2aa150472064161c8ff4bc96456ef21e7138390",
+      "size": 42289029534
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260417T150304_cam68_calibration.avi",
+      "sha256": "9abc7802cd608a10c594ca2e9586e4f57dde2de87738e49ef49eb928fabce5fb",
+      "size": 7332810294
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260417T150304_cam68_video.avi",
+      "sha256": "84f63925df44ecd6bfdc580cc99e53607087994483b502b5f74d0e0d23ea569c",
+      "size": 42288446318
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260424T160756_cam14_calibration.avi",
+      "sha256": "91e9354ddf4d07171fd389f3f01c6cc88522e82d3272b99f3768d191d7324061",
+      "size": 6120304174
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260424T160756_cam14_video.avi",
+      "sha256": "b1165f9f629cf473d9e7b3bb7972f70815be643bba8754d6fbff8746739a1b38",
+      "size": 39197984566
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260424T160756_cam46_calibration.avi",
+      "sha256": "cc1558b3817229188f489ef7a9b303b9df13569d885d6fca8ebf5453aaaa1ee5",
+      "size": 6119720958
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260424T160756_cam46_video.avi",
+      "sha256": "5f8930232d34c09ff420e1374c95f8b792f94a255eef3cbd642ad530bdfb9830",
+      "size": 39198567782
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260424T160756_cam58_calibration.avi",
+      "sha256": "fa84e6b9d2c85b8e36d607fdd2532641ea01a79a377439aa9f3167c63b0e35ba",
+      "size": 6119720958
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260424T160756_cam58_video.avi",
+      "sha256": "6b88caa7d9ade43fec09498f2a47de21c12f7076e06fd4988f70d6995eda2eb2",
+      "size": 39198567782
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260424T160756_cam67_calibration.avi",
+      "sha256": "11743277a6f311780d12a44031c474dd245b473f08e732a176abc835eb245dce",
+      "size": 6120304174
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260424T160756_cam67_video.avi",
+      "sha256": "10c7da5c9c07ca9c318cd996b9370d407b6dec856876d1e20c835167ef05fdf1",
+      "size": 39197984566
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260424T160756_cam68_calibration.avi",
+      "sha256": "fc3a9b13470443eca72bb8dd6003798ea87538f6eb2af4a3d2cb659a3ae0b884",
+      "size": 6119720958
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260424T160756_cam68_video.avi",
+      "sha256": "c3d90a227a06d70cbba1466d056495cc1ecb039a6167eaf2ea139acb66fcf33e",
+      "size": 39198567782
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam14_calibration.avi",
+      "sha256": "faf4b2548618302ec02ea5c4367f5ee0efa97d330b1eb2d39bb96c10c58b069f",
+      "size": 5234399014
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam14_video.avi",
+      "sha256": "267c553c64d1a5cf04ab981f6eeb659c1a02a2c87c2ba3273d8002587f6726d6",
+      "size": 47978885110
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam46_calibration.avi",
+      "sha256": "0a074dd20ae0b357804563b2187c34681fb39c264ec49b655efb494e285dacfc",
+      "size": 5233815798
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam46_video.avi",
+      "sha256": "7f77e03b55543320d0a1c2dca909747b151c3759072b64d9d6d1cd0a427b7bfe",
+      "size": 47977135462
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam58_calibration.avi",
+      "sha256": "d0961dbd9daf5faca3c8ab0ba776cddd432cdfe8f69c052a4f61f9583957c54a",
+      "size": 5233815798
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam58_video.avi",
+      "sha256": "0a632551cd5482b12879e308135f88d1c77d74ee953aef246350e01f065f4a6b",
+      "size": 47977135462
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam67_calibration.avi",
+      "sha256": "d93457642368b8ecfe005d4096e34da695786b23f89c6da32d6822a41378ab51",
+      "size": 5234399014
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam67_video.avi",
+      "sha256": "dae1958a769c83a8e7d02697fd79689af498521875150db1f6936240dc7d01a8",
+      "size": 47978301894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam68_calibration.avi",
+      "sha256": "20c953950912c9c130964a3527ba73d91c1d8e9d67ff5f02615bb5d93c30b837",
+      "size": 5233815798
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam68_video.avi",
+      "sha256": "aebc27a9fd54a84b2ad0f99c86b394e102bf4f6c9106f194e2354ebe71208235",
+      "size": 47976552246
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260429T152344_cam14_calibration.avi",
+      "sha256": "9fddbca1a10386901671ede11da095668d62b7dbdb9868f317333761c6bda97f",
+      "size": 5473517630
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260429T152344_cam14_video.avi",
+      "sha256": "4d25af1e92902a7bfaf753a9ecb1f96dce41d125209ae4eb005e65180009f4c1",
+      "size": 49152315758
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260429T152344_cam46_calibration.avi",
+      "sha256": "68efcc7c96472ff1e6f4fa053417a224e78f531c694d967617e66e2878ee0b9a",
+      "size": 5472934414
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260429T152344_cam46_video.avi",
+      "sha256": "54e066faba79e3bcd128c6ebb6eaf8bda10c06da74af12ec0373a80411cbc10a",
+      "size": 49152898974
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260429T152344_cam58_calibration.avi",
+      "sha256": "5e15f9787c50f4a2ba088cb4c64ad22a8eddb357b5fbf77b377bb4f244d0cfed",
+      "size": 5472351198
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260429T152344_cam58_video.avi",
+      "sha256": "174ed0c5bc446b2fb0484a609065b3a3eb2545c121c397b7d81dd349988a31e5",
+      "size": 49152898974
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260429T152344_cam67_calibration.avi",
+      "sha256": "92cef139577dbf659fdff16661748e5bc8cf4f6abe23d769fb754fc10a691919",
+      "size": 5473517630
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260429T152344_cam67_video.avi",
+      "sha256": "77c439287ec90c83504def5efcf93d7cbcc56a7386ba8c7c15027c693d277112",
+      "size": 49152315758
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260429T152344_cam68_calibration.avi",
+      "sha256": "c1f64488b5e9175a7528c34b372b26a0596c9a7f914ed6548a9d5421d3a84160",
+      "size": 5472934414
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260429T152344_cam68_video.avi",
+      "sha256": "c42feb20ca96d48f4136d2a398ac4d9b90b1c8b0b9e70e1ec678099a57cc0667",
+      "size": 49152898974
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260430T121633_cam14_calibration.avi",
+      "sha256": "0dd6c7598fdda82c7473617063a94afcbe86bf8c6d6af6e2f7b10b12d52990ee",
+      "size": 6866820710
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260430T121633_cam14_video.avi",
+      "sha256": "de24209e4e88dabcfbac69881879908fe7df4dfe9cc521fe5f41e65848b3cad8",
+      "size": 58075521062
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260430T121633_cam46_calibration.avi",
+      "sha256": "a7ea23ea9c216cf524c68dc7ba969e93d029017743b2878d1559e47306412d4e",
+      "size": 6866820710
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260430T121633_cam46_video.avi",
+      "sha256": "a202c12b7a68852c039ad8155549e1ae64a19dc502592b19451735c2c9eb3124",
+      "size": 58074937846
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260430T121633_cam58_calibration.avi",
+      "sha256": "fc56d65b04ea07294efa5b8aee6bfce892d6fbf6effc7c32db3a5d482f48c42f",
+      "size": 6866820710
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260430T121633_cam58_video.avi",
+      "sha256": "7a9a36bbb19ec9e7d1569a704e88847caa1586240b9acd92b3c86e9a49571297",
+      "size": 58074937846
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260430T121633_cam67_calibration.avi",
+      "sha256": "0ccfc0e45bde6f58e7d11311a5805292546550b9d7526aa944e7282d49a2a275",
+      "size": 6866820710
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260430T121633_cam67_video.avi",
+      "sha256": "3f06582a4ea2a9dfb7a07a0a75ec6b9670ec4b23120f344c3c96e94510694ace",
+      "size": 58075521062
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260430T121633_cam68_calibration.avi",
+      "sha256": "0f5199b4bb12056679390cd6c39f6454ea21c9bd8e3c4340b31c8b4d854722bd",
+      "size": 6866820710
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260430T121633_cam68_video.avi",
+      "sha256": "83b195bea8cda77bb79122e8702fe93fba96ed03329a08519a427fbb7e4609f5",
+      "size": 58074937846
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260501T123736_cam14_calibration.avi",
+      "sha256": "88ab8e67bd8981f1ebd87357e4a371a92f620b77cf3211e2ccc703b9fa152da8",
+      "size": 7973181518
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260501T123736_cam14_video.avi",
+      "sha256": "cb6ad07d637f14efffb11bb6ad5f2429bf94fc1d12bed3b3a9a3e7fc462943ce",
+      "size": 61857676990
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260501T123736_cam46_calibration.avi",
+      "sha256": "a84216f54e163472b31e743d7c1f886a5f5e52c8456d000f2e960efbfab662d4",
+      "size": 7973181518
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260501T123736_cam46_video.avi",
+      "sha256": "1326c00372c2f16d24d9c18ab6a6673144b8571c14dfdce41d052a23ff7190ef",
+      "size": 61858843422
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260501T123736_cam58_calibration.avi",
+      "sha256": "89a126a645ceb4e17cfca6851d829c3877fd0e16055ad8cb86c9c8e2b55322b3",
+      "size": 7973181518
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260501T123736_cam58_video.avi",
+      "sha256": "a548f836b5a7a950afe0dbb724123431a4a6a9850a29a9bb3ba52f79c0d7fe0f",
+      "size": 61859426638
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260501T123736_cam67_calibration.avi",
+      "sha256": "0beb8fa44b715fe2420f61e6ebd5a067ab3860b6156f42dc3d24b35a481ee0b5",
+      "size": 7973181518
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260501T123736_cam67_video.avi",
+      "sha256": "02ee9a9e142fcad671b2f3ce084e357bf8a1cfa091fb6247dd73af45339e7d30",
+      "size": 61857676990
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260501T123736_cam68_calibration.avi",
+      "sha256": "cbcd0bb44eb02f5d02ae4b8034055da8bc1c2894342b6ee4b0a5e8ce7ef31493",
+      "size": 7973181518
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260501T123736_cam68_video.avi",
+      "sha256": "a803e1cac55005df19b58d8cac495ce38af2f4573ca108c75e8abc22ce2c34ca",
+      "size": 61858843422
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260507T115853_cam14_calibration.avi",
+      "sha256": "03e7efdcdc624458cda41dded4ce64e30a464c2da39cb7a8d5d078041ea23622",
+      "size": 7169509814
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260507T115853_cam14_video.avi",
+      "sha256": "16d9eb1a081d74b91c13639f7dd7a458882f348c1a684a2ec956d6408700ba58",
+      "size": 44772946590
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260507T115853_cam46_calibration.avi",
+      "sha256": "486463631c2459022ff3b5a1247bee68c4eac94019c806f9509bf16c34e6c890",
+      "size": 7169509814
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260507T115853_cam46_video.avi",
+      "sha256": "ee3ab126582443cf333193ae504899586e1339e2a1741e249371926cadc472c8",
+      "size": 44772946590
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260507T115853_cam58_calibration.avi",
+      "sha256": "f9316e71cefa41ee5876ecff688e52053c1cfb071f52520121eee7f191926d1e",
+      "size": 7169509814
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260507T115853_cam58_video.avi",
+      "sha256": "62fbc02175089adee59be17c62ddcab672e049dadc6b2325eb2e2ee575cd5e0f",
+      "size": 44772946590
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260507T115853_cam67_calibration.avi",
+      "sha256": "a50c85a7865912841725df62872eab3a3ffc96dbe1f3275870e75c9d27980aaf",
+      "size": 7169509814
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260507T115853_cam67_video.avi",
+      "sha256": "e04fe4f3dd835701063ec1af11767ce1274691480c3287209519ec55f115a960",
+      "size": 44772946590
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260507T115853_cam68_calibration.avi",
+      "sha256": "b36f0144554b269c9dee2d55cc7fe4231c105e9b6e035a7d384929cd89a6cfc9",
+      "size": 7169509814
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260507T115853_cam68_video.avi",
+      "sha256": "74898b30bafe20447c6fa05023323510c3be5c4970c87fc16984f33ea8b9efe4",
+      "size": 44772946590
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260508T143352_cam14_calibration.avi",
+      "sha256": "332f751f09bc4f9580c4e444cfbcbcbf450c77d4cea73a2ed5a73890a1c986c0",
+      "size": 5516675614
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260508T143352_cam14_video.avi",
+      "sha256": "57f305400b3f616d1682c073148d8aa278d88802104891e2b884bfb4c6a3525f",
+      "size": 53336890782
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260508T143352_cam46_calibration.avi",
+      "sha256": "e1db3c56e8abbe3dd19476adb3ad5d9fb783a3b9aaab59431c142741d5696e46",
+      "size": 5516092398
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260508T143352_cam46_video.avi",
+      "sha256": "7d43c4b9933f59d28dbe0e0bc5980dcf11c53733cfff3554b408097f98553deb",
+      "size": 53336890782
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260508T143352_cam58_calibration.avi",
+      "sha256": "4f33c034c9f49c7fc25a8fbffe35e9a7374fb3dc5853eb59d17af86c5211046a",
+      "size": 5516092398
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260508T143352_cam58_video.avi",
+      "sha256": "de66af2b3cd9d0f406accba67e6a5302ca51eeebf03ad94e72476de038170880",
+      "size": 53336307566
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260508T143352_cam67_calibration.avi",
+      "sha256": "baf99451681363e6003b98d5de1b4c9d017cdadb2e9f273ee595e6e9185c3682",
+      "size": 5516675614
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260508T143352_cam67_video.avi",
+      "sha256": "76be23205c102ff49dc2110c394fc1d87cea1f4d70c1b76c9814425c91180abc",
+      "size": 53336890782
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260508T143352_cam68_calibration.avi",
+      "sha256": "8f9455ebadc6d90669fdc392191d49db4cfcc08f0e27d4e6803a1f79856d7298",
+      "size": 5516092398
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260508T143352_cam68_video.avi",
+      "sha256": "88ef968f66e66103ac77a00826916261cb70fdd8a8b99214d4411a81927c380c",
+      "size": 53336890782
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260512T163836_cam14_calibration.avi",
+      "sha256": "80c7665a637d427ffb5d805d5e1ae894dd78cdbd2426399167fba4c7092b77c3",
+      "size": 6939139494
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260512T163836_cam14_video.avi",
+      "sha256": "2c770133070f3bb4172edf34119865b675c621da858665db3db7534fcfc1e614",
+      "size": 27688799406
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260512T163836_cam46_calibration.avi",
+      "sha256": "4b56ef278ea8452bb94c74afcc48a89378d99be42fb850df311a78c18f3bbed0",
+      "size": 6939139494
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260512T163836_cam46_video.avi",
+      "sha256": "eb006f092dad75043597ba52015227240c4ec75ea5a60410758e16fecc31b169",
+      "size": 27688799406
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260512T163836_cam58_calibration.avi",
+      "sha256": "1be5bda6c09071516f314308a599d2cf02341fe8883dc11541b6dd2948d86257",
+      "size": 6939722710
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260512T163836_cam58_video.avi",
+      "sha256": "611780d810c17809b6a525e8680e5a9565441c1c3cfb4869b523f9ee481b6e68",
+      "size": 27688799406
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260512T163836_cam67_calibration.avi",
+      "sha256": "6b12fbc5d90cfd1623dddc81d75bfb766097c39130ebc3ef65a2cb2948121650",
+      "size": 6939139494
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260512T163836_cam67_video.avi",
+      "sha256": "745e2151355f19790288449d3abca0439372ff9f0f328ed20ff08adf9875aa21",
+      "size": 27688799406
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260512T163836_cam68_calibration.avi",
+      "sha256": "4a51cd8252857ef8c2f1effe80dd3d296937b068d959c1a62c1bf849728e4cce",
+      "size": 6938556278
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260512T163836_cam68_video.avi",
+      "sha256": "b5dfb93e8b45fdbc7eb642be2ab48862957faa986a6de30cb2dc55ee2ff8067e",
+      "size": 27688799406
+    }
+  ]
+}

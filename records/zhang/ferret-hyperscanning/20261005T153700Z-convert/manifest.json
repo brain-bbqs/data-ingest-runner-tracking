@@ -1,0 +1,625 @@
+{
+  "command": [
+    "python3",
+    "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/batch_convert.py",
+    "--input",
+    "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-incoming/000480",
+    "--output",
+    "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-standardized/000547",
+    "--config",
+    "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/task-force/labs/zhang/ferret-hyperscanning/code/config.yaml",
+    "--overwrite"
+  ],
+  "exit_code": 1,
+  "finished_at": "2026-10-06T01:58:16+00:00",
+  "removed": [],
+  "root": "/vol/storage/ember/actions-runner/_work/data-ingest-runner/data-ingest-runner/ember-standardized/000547",
+  "started_at": "2026-10-05T15:37:02+00:00",
+  "written": [
+    {
+      "path": "sub-0235/sub-0235_ses-20260313T102520_behavior+ecephys.nwb",
+      "sha256": "3e0ba619cc9a1659a85ee6a7f415dad8cd8ee2f88b604d4254dace24c8c14758",
+      "size": 1156435215
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260326T151316_behavior+ecephys.nwb",
+      "sha256": "ef83ce00ce567a1324f6ef23f50ee02ba289f5688c454a183ab203fcd510753c",
+      "size": 1480128544
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260327T153625_behavior+ecephys.nwb",
+      "sha256": "769608e474ad7d440b6f0b3ab42022db51716bde935af72a564ff0b43728bfbb",
+      "size": 1559264157
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260401T145148_behavior+ecephys.nwb",
+      "sha256": "f4a2f1b64ec1f546208c911ee210c3641ace11b60761d4e4444ce3d96c89119b",
+      "size": 1198327708
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T130232_behavior+ecephys.nwb",
+      "sha256": "5f60d05cdd68bdd06bf97192cd893dc2664637f60214cf4c8752ee16c7640dbe",
+      "size": 1234768798
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260402T144945_behavior+ecephys.nwb",
+      "sha256": "ad4b0ff8a23683b24fe47bc0f9e1da92fb81c0791abfe56f29d07b2c4c8ad1a0",
+      "size": 2773997150
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260408T143920_behavior+ecephys.nwb",
+      "sha256": "885fd5c0775d7e471fd4ae5f2f2c9bf0856926e9bbe1441bd7b38ee68414dd63",
+      "size": 1973720097
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T151033_behavior+ecephys.nwb",
+      "sha256": "ba8a04a91b354eeae25def789076edac8d456cc62145e5b7d9f3c13c302a3730",
+      "size": 498395249
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260409T172216_behavior+ecephys.nwb",
+      "sha256": "b84b2449f17fbf7b237172da8e2e0085c6750d87b5d31d5afecd2e787a8d490d",
+      "size": 1345393035
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T125035_behavior+ecephys.nwb",
+      "sha256": "2f21c0392e018effeb6b794c60f04fdae79976b3ec00a6a50a1e0624529a2beb",
+      "size": 1413582877
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260410T141630_behavior+ecephys.nwb",
+      "sha256": "aebeb524bcf7330d96510b52992695dbeda77001fd815b8e76f0de6af3642514",
+      "size": 1860640882
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T145344_behavior+ecephys.nwb",
+      "sha256": "6b6a37c20fc7174e4cc81138c2c91184a9263bff186eb0d40c8a1f7ae33d5bc2",
+      "size": 2647150349
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260414T164051_behavior+ecephys.nwb",
+      "sha256": "328e64eeaff03d96fe9f117e4b500ce0987e405df3c75a9242e8f3264512597b",
+      "size": 243764266
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260415T164755_behavior+ecephys.nwb",
+      "sha256": "d962ed578cb31ac430ae1638258183157e356e81f14c35a08637851c9b6b0319",
+      "size": 1224257
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T112924_behavior+ecephys.nwb",
+      "sha256": "ce5bd06c8336e0ca06f455ee37583040e063c3ea0169c8fcf6cf08c23ce8002c",
+      "size": 1236729482
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260416T135624_behavior+ecephys.nwb",
+      "sha256": "52a653c64d6359d808b047a20225dabef3e2a32f4347dffa84199589ce06de9a",
+      "size": 2408359817
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T122833_behavior+ecephys.nwb",
+      "sha256": "8facc47d4d120e66e5773ca394ebfc61e0f445b74d578dbc63242b7dadf18ce8",
+      "size": 2172734610
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260417T134302_behavior+ecephys.nwb",
+      "sha256": "ba7918d6c366535fa67b73f04ddb4f12738eb1c0d6b5362be1984d71a00491ec",
+      "size": 1799012089
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T132017_behavior+ecephys.nwb",
+      "sha256": "0c1694dca6d3d2353c87cbf5af77a1b52f55bfa7b0a130f2f3b64e1423978091",
+      "size": 2613479936
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260424T144606_behavior+ecephys.nwb",
+      "sha256": "73fbf98455b3229432568ef9711c5bd345c44fc6879292888493d999d96b28de",
+      "size": 2384345891
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260425T144227_behavior+ecephys.nwb",
+      "sha256": "450ba9f4bf2256664596ec156cfb6aef4c41cf0d4ed2e63ffd47c387b0082757",
+      "size": 2336926734
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260428T120159_behavior+ecephys.nwb",
+      "sha256": "aee62837cc8d567afaf46fa24e4a1e57700fba67235da015ab97875e4ad9110c",
+      "size": 1665155390
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T112554_behavior+ecephys.nwb",
+      "sha256": "499a2118e1122f982d67d110dd2abbe2a77d089502c5e8243f1ed425115af6e1",
+      "size": 2455518672
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260429T133224_behavior+ecephys.nwb",
+      "sha256": "74df59c4d4d5549ffd9500c1ab3237c464f0152067cac3509d0e4a82182e22dc",
+      "size": 2657861958
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T104623_behavior+ecephys.nwb",
+      "sha256": "77a7854c3317d51128374b8250f7917038240b3bf9b60ebe8d282c1781bdfa40",
+      "size": 2663175688
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260430T144826_behavior+ecephys.nwb",
+      "sha256": "e1ee52449ae61bc60b18fb7357fbd4a6dcf6b988965eec3979ce2614270ec633",
+      "size": 2711206682
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T103824_behavior+ecephys.nwb",
+      "sha256": "31b6338c782a619636c5ab1722174250bdf4c642cd74c7e04458d7390ca7e1b4",
+      "size": 2583494082
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260501T142511_behavior+ecephys.nwb",
+      "sha256": "565d32d6aac9820147c0678635f0fa5f50645920f05f123b6e0cc8b05f4666a3",
+      "size": 2424813298
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260507T132947_behavior+ecephys.nwb",
+      "sha256": "65fd6a76964307a081b2182caba8d89d80c1ac0d86bda151071dbf08369d09de",
+      "size": 2326398458
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T114107_behavior+ecephys.nwb",
+      "sha256": "735a5d96ee38c1d8121f823ead86bf284dbd5917cdefc0f4b59f29f2f2dcd593",
+      "size": 2426012135
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260508T160604_behavior+ecephys.nwb",
+      "sha256": "f2a7b2f10d05e9f66b096d19870cb73ea6c620df60777cb0f8ae231367154c3f",
+      "size": 2389054718
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260512T153155_behavior+ecephys.nwb",
+      "sha256": "bb93f9c325301f96c70e114b885724ff379f72958aa8cb193c77337277cbe7df",
+      "size": 1760402441
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260515T145341_behavior+ecephys.nwb",
+      "sha256": "c6c7a0e4db5fdd534a7804a2820d8a3390b13525e69478820d0233553a323be2",
+      "size": 2487397509
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260518T130304_behavior+ecephys.nwb",
+      "sha256": "d79dbd9867666af572612add6b0230975abe1b789d5956a52b923434d012aebd",
+      "size": 2299475982
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260519T103735_behavior+ecephys.nwb",
+      "sha256": "6c18cea662f2c5ee59e8f6009bc154918eca8550141841ae99966c7210dc2067",
+      "size": 66928940
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260519T103735_cam14_video.avi",
+      "sha256": "34e2a2b554e8b773e38783f7ed025d452131369a3c2e36cddaee68e142e32349",
+      "size": 12491337728
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260521T102105_behavior+ecephys.nwb",
+      "sha256": "ca4ea762476a96cfdd6ebc5f617f47dd7adc783c9486c470fe6480b971a3c697",
+      "size": 3170378545
+    },
+    {
+      "path": "sub-0235/sub-0235_ses-20260522T115355_behavior+ecephys.nwb",
+      "sha256": "b82a00eefb962068d9c6982b9a17ad89e109b875543a66a0922b2a67daecd6a7",
+      "size": 2376986655
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260313T125809_behavior+ecephys.nwb",
+      "sha256": "81dd45b6f732c944b9a0e083314ccd0e92f9e706a7d876496be91df850c6dd41",
+      "size": 280457101
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260316T154046_behavior+ecephys.nwb",
+      "sha256": "5d2f49ddd3ffbda54659995bc7f6a796e1e5cc8d844d6084639d0e8227f89689",
+      "size": 1097066516
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260317T142954_behavior+ecephys.nwb",
+      "sha256": "6e309cd13a70450ab701c67b9da087d9de5c21fced39d8033136a89f893ab61f",
+      "size": 449643312
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260319T143327_behavior+ecephys.nwb",
+      "sha256": "c6700e454878abeae22abc64d6e2f0059c99c0fc98ae7c57b5141108b003972e",
+      "size": 1595604439
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260320T111100_behavior+ecephys.nwb",
+      "sha256": "253bd2766b72657ebd61de62bc55cfaff5af4f502523adb340b7d3cbff1b8024",
+      "size": 1338514213
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260324T123138_behavior+ecephys.nwb",
+      "sha256": "e3095d826256bdebf131f446d228675f6e5f526018f3df6476eea047feaf4d91",
+      "size": 1074034271
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260326T141014_behavior+ecephys.nwb",
+      "sha256": "9e4f2af3c12e7a10820d098c7da77fc0703e24f6a28973b1e6169806f7de1dde",
+      "size": 1190246512
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260327T142403_behavior+ecephys.nwb",
+      "sha256": "a2ec70f7fc03100411b11eec8b8ff783dfe3a9ad45ac68bca15a445622e3f4fc",
+      "size": 1512254435
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260402T144945_behavior+ecephys.nwb",
+      "sha256": "e3c9447bd037c84debed83c9906aae838385f3ab8bc28ec07af77f7c3afb5172",
+      "size": 2369520609
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260402T164537_behavior+ecephys.nwb",
+      "sha256": "408a40f7592ebf1d59cdf8c4bdd6d932b8cd3b1d3d26da413923bd71e42f9d67",
+      "size": 1688181754
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260409T151033_behavior+ecephys.nwb",
+      "sha256": "669079da7a3b71f91c47efafb8677d978953cd887b373a7c3933a8482147e18f",
+      "size": 1708643198
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260409T162054_behavior+ecephys.nwb",
+      "sha256": "40e8b4bb8447ed8c8b0a347bb08a1a07986f330e903cbcd4708342ecd4f3e009",
+      "size": 1626921287
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260410T141630_behavior+ecephys.nwb",
+      "sha256": "3e8f2fdbe7c8628c79caeccf262c9ead341be8d1aa5362de70d03ddb3294d28b",
+      "size": 1517768003
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260410T151755_behavior+ecephys.nwb",
+      "sha256": "8ad1a317205df33b68a8908adf47fb2a4e41fc3c99cd73f1747e56530dc6fec5",
+      "size": 1809610194
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260413T160009_behavior+ecephys.nwb",
+      "sha256": "8103da8a5eb45e7a594d7d73acba8c307e496cbd80afbdff97ab8cb45e0060a7",
+      "size": 2414638986
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260414T145344_behavior+ecephys.nwb",
+      "sha256": "8c7c32ea100d64b249c7dd4887d14c810fd40831e45861fe04efb8b6372f1beb",
+      "size": 2456228789
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260415T120527_behavior+ecephys.nwb",
+      "sha256": "1329fe27f4d60290656004608580c825a4c5b399569c66307d347ce5a3566652",
+      "size": 1864574064
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260416T100056_behavior+ecephys.nwb",
+      "sha256": "22a66e56e526127035b602f8c668f12486b56f0c1eb7c994826c09e47d116040",
+      "size": 2578415193
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260416T135624_behavior+ecephys.nwb",
+      "sha256": "c71ababcc52c68d37bd06f5755eed044a7955283e1a4039607ed75c51ac373ce",
+      "size": 3113636338
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260417T122833_behavior+ecephys.nwb",
+      "sha256": "342a7ff35c8c23e9b19f39198a2062b55700c8c7e87b485b45faf01d057cfc09",
+      "size": 2136160057
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260417T150304_behavior+ecephys.nwb",
+      "sha256": "451e2d7e3e049aa812fd1d93890e80949280cdc405fb7fc16716df9091769f8b",
+      "size": 2124440295
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260424T144606_behavior+ecephys.nwb",
+      "sha256": "1c2c1536bba3c963508634663ae1b726c53ce2767459e856fb9199b09c734a88",
+      "size": 2370085046
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260424T160756_behavior+ecephys.nwb",
+      "sha256": "e28733926d18d210a704ca8b2fec92c1ea053a9d03510c4e7e2351610b1c47f0",
+      "size": 1947514235
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_behavior+ecephys.nwb",
+      "sha256": "abb60bac4038843d57013cd4ccb8001d5fb32e2ab2a4483c81ab856e00405c10",
+      "size": 2350783879
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T144227_behavior+ecephys.nwb",
+      "sha256": "6314d07aec253baecedda0f6ccc919f54bf388f3b8255d319911a4964db139ff",
+      "size": 2287487051
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260428T120159_behavior+ecephys.nwb",
+      "sha256": "62aac6d833d30e150fed94d57b67924d27487bda3b19cd1e8fd0755ea06b7929",
+      "size": 1646109530
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260429T112554_behavior+ecephys.nwb",
+      "sha256": "42dfec3999f79d0c90febff34868d196065971bf20b42b3cf1a1dae9524733a7",
+      "size": 2357186319
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260429T152344_behavior+ecephys.nwb",
+      "sha256": "2dd672257cc35cc5299b027261dce7b53c96c1b0dcdd18454c740ebd5c612b28",
+      "size": 2331086936
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260430T121633_behavior+ecephys.nwb",
+      "sha256": "aa9af23232048af935d198f8af5ee585b19c3a8f55638e84d8d5628cb43d5f29",
+      "size": 1600783828
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260430T144826_behavior+ecephys.nwb",
+      "sha256": "bbb88b4be71babd89bf3315490e79068d19509140aecabf5e16c4d2a61978bf1",
+      "size": 2618464940
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260501T103824_behavior+ecephys.nwb",
+      "sha256": "8a64c2ac4d2d09c00036edc56d757817dfe835477b13314e6e93bcd74c08b1db",
+      "size": 2421502957
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260501T123736_behavior+ecephys.nwb",
+      "sha256": "f47eb87996053cba087fd7b527ad52270cf5968985ef932e191cccbdf08b1f01",
+      "size": 2936500958
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260507T115853_behavior+ecephys.nwb",
+      "sha256": "75434b619e851a55ca4000e2da50e7e5248c1e2e81036708dfcae70fe1a2b8eb",
+      "size": 2157340284
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260507T132947_behavior+ecephys.nwb",
+      "sha256": "f5d33363cbb411cde92a2d2be6e406dfe2c292496a5d6da5095aee2f56acd5a5",
+      "size": 2229286355
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260508T114107_behavior+ecephys.nwb",
+      "sha256": "dfcee61b5aa76e85c2e957854f80077e03ab955ffec28fc6ecd578a7e9c7ce39",
+      "size": 2272729486
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260508T143352_behavior+ecephys.nwb",
+      "sha256": "f24b347cac60968502874b1f6910c9712b4bf4ef4359b39dc4887825c983d16d",
+      "size": 2603401144
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260512T163836_behavior+ecephys.nwb",
+      "sha256": "60de10ec7a1e87f4954fa31e710b71a4bcd0ae1153ae0b1b51968feb8b8a51bd",
+      "size": 1340699592
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260313T102520_behavior+ecephys.nwb",
+      "sha256": "42d64f400df2dc83f6e0f95a0e6d27704023a8c5df2553da7989054c8b42c5b1",
+      "size": 1300954491
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260313T125809_behavior+ecephys.nwb",
+      "sha256": "eca512327b2a8c77ae75faa7dc1c505c019c9d84c99726bfdaa06e297227d29e",
+      "size": 353406528
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260316T154046_behavior+ecephys.nwb",
+      "sha256": "f61882da936e07489253e01fd681a662da7a2500a623b5e0b1051bc6ac5f23c4",
+      "size": 1241428405
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260317T142954_behavior+ecephys.nwb",
+      "sha256": "66dec5bffd1c9a08ea426e86cf4b22b86d88e1c0973ea8752bf2361879471cea",
+      "size": 498319464
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260319T143327_behavior+ecephys.nwb",
+      "sha256": "ef9184318ee0aaec8af3a42bae6f40f9097015552cc0b2f67a7bc09e57f46170",
+      "size": 1415922044
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260320T111100_behavior+ecephys.nwb",
+      "sha256": "04a24c6751158f60aab6a7bd3d2f9fc4373d7974b643bde6dd72f94278915e12",
+      "size": 1774730589
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260324T123138_behavior+ecephys.nwb",
+      "sha256": "10631c7516b8cda5ef23b81d2e2bc5ea30adea23c8cd389ceb90fd9ac6d8e399",
+      "size": 1346238102
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260326T141014_behavior+ecephys.nwb",
+      "sha256": "dab0d6282c49ce83d8fd0110b4edb88b7fd423d2467ff1c7b0d6872a900db2c7",
+      "size": 1432073459
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260326T151316_behavior+ecephys.nwb",
+      "sha256": "90ef817d80c1b2f73bfb5e295f23ea9a7d04ae2f9e52e44bfec8134b2966decc",
+      "size": 1746737507
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260327T142403_behavior+ecephys.nwb",
+      "sha256": "befa5432a8d523cd577b54b822037ba3bef5039fda389dfb5c6f7b114c9d7a83",
+      "size": 1836053105
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260327T153625_behavior+ecephys.nwb",
+      "sha256": "3a6997e936f9d3e27a48e9e6ca88311240e95bdcd7c815c6b11e81adaa4944fc",
+      "size": 1708324368
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260401T145148_behavior+ecephys.nwb",
+      "sha256": "f81c5ec481283cd91b78641c5653a194c32cf655cb9670154b88093b4e641c60",
+      "size": 944414654
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260402T130232_behavior+ecephys.nwb",
+      "sha256": "8b2ae0f9e59f167c827bb683b95ea0c545a116d7bfea579bd15e89abf895f2fc",
+      "size": 1433985085
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260402T164537_behavior+ecephys.nwb",
+      "sha256": "4160db0c5d0e0d37406143a54a1adecd721336aaaf2bf7f1829751ed14fc6dcf",
+      "size": 2094840954
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260408T143920_behavior+ecephys.nwb",
+      "sha256": "64e2113a927b181c5abf0e67feb74b3f53abbccd2a104fc5464a7aab4ad95a32",
+      "size": 2442024839
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260409T162054_behavior+ecephys.nwb",
+      "sha256": "bdbccf1d1920144853159d15ff98acb81ec69ab32dec816d15bc1ac3c0ad5299",
+      "size": 1945418977
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260409T172216_behavior+ecephys.nwb",
+      "sha256": "afece5b30b25f3f370a0594caf45716d6f751d86598c326912a5430328b47bbf",
+      "size": 1463273173
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260410T125035_behavior+ecephys.nwb",
+      "sha256": "86993f2d880cafb0c485e420c5196ad7d8f2751e029ba4653a45529c878b25d1",
+      "size": 1592945985
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260410T151755_behavior+ecephys.nwb",
+      "sha256": "76c54916441c2b1dfbf4412763edc5f2191be491659d628818a66a805c55b91c",
+      "size": 2200475808
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260413T160009_behavior+ecephys.nwb",
+      "sha256": "0f79d70b7659f15c0f56e9cf81c18ea1af82289704a32bc7fe55c1953c9c475f",
+      "size": 3118637343
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260414T164051_behavior+ecephys.nwb",
+      "sha256": "2db543b74f5fbc207d3f5350e7060137d942945504af4f6d26315bc750177190",
+      "size": 572869920
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260415T120527_behavior+ecephys.nwb",
+      "sha256": "460671f6d1c7c7fd85c1e252c5a5728a81f45f95556c0b779434181162a231ed",
+      "size": 1858263839
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260415T164755_behavior+ecephys.nwb",
+      "sha256": "402cceec4cd33e8b9dd0e2b59befebce4e388557b4a53420f6b1f95708d3c4b9",
+      "size": 1752929036
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260416T100056_behavior+ecephys.nwb",
+      "sha256": "383640660068d19862dbeaf660eeb12cfe02d97fe48acb598a8a5b693fb94ae5",
+      "size": 2536520466
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260416T112924_behavior+ecephys.nwb",
+      "sha256": "7be17d292e0cf851418f6bdf76d1c720957709c677ca9a2e752560b76a774440",
+      "size": 2790638293
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260417T134302_behavior+ecephys.nwb",
+      "sha256": "dd71da607e3f477596911ef7f38188793a14958450edd2e9cf703771539e0e5e",
+      "size": 174360750
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260417T150304_behavior+ecephys.nwb",
+      "sha256": "e39be52f243bfed1ab31d9ffbe0f43d744bdb6561ff40fc4e6fd8263f1bc617a",
+      "size": 2095808964
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260424T132017_behavior+ecephys.nwb",
+      "sha256": "7e356c83f24fd5c27bdb00e32ca8950b75edb5af6b96aa15d5495431c85ac419",
+      "size": 2472859853
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260424T160756_behavior+ecephys.nwb",
+      "sha256": "82b506c5de651d2437c762dfba8eab6ca678ccd861929259200e90d396f32fde",
+      "size": 1922649594
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260425T115534_behavior+ecephys.nwb",
+      "sha256": "7c4c1d5007914256060ab55b65873b1532de5a5b71a1649bd7d9c463218fb538",
+      "size": 2359927190
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260429T133224_behavior+ecephys.nwb",
+      "sha256": "839d2f76fe5ad7049c38e975db9754063856c2f3523e1841e050750d2973582e",
+      "size": 2566036154
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260429T152344_behavior+ecephys.nwb",
+      "sha256": "e758d2916408877ff36ac42796f42cbf96d78951aee675ed59ccc4a6394dce64",
+      "size": 2424140887
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260430T104623_behavior+ecephys.nwb",
+      "sha256": "e14f6983b93a99ccf63787ed4a5f22d82c4414cc3b9da316fc5c4f81754cc826",
+      "size": 2573405739
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260430T121633_behavior+ecephys.nwb",
+      "sha256": "bf93656f54c72f70bd85fec3bf34e3bad2063220501aa9ec7dc873d8db95a1ca",
+      "size": 2865581262
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260501T123736_behavior+ecephys.nwb",
+      "sha256": "b9bf5197b716b55c3b1dedef76190fa6d3711ce0ff3e1b64f42045eade22b2cd",
+      "size": 3014094304
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260501T142511_behavior+ecephys.nwb",
+      "sha256": "1eaf8444c1c92ed90db0760755ec6b4234993ec3ed9d195931481179b1649538",
+      "size": 2350371005
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260507T115853_behavior+ecephys.nwb",
+      "sha256": "2bb62a4e248c03a5e265995434113b00b9e700ab06342dc8cc1a74985167589b",
+      "size": 2220689033
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260508T143352_behavior+ecephys.nwb",
+      "sha256": "c784404be59c5e4b2efab7f08eb43c0860b8da78c3a6f5fc2741cf6ca969e4b8",
+      "size": 2681389885
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260508T160604_behavior+ecephys.nwb",
+      "sha256": "8d430ea9a65f478fff07f0d8dbee03a0fa3937b263c9f83f992ba2794a4d627a",
+      "size": 2298094441
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260512T153155_behavior+ecephys.nwb",
+      "sha256": "20b378c4b45f11cbaf031c3fe8f70d8a9521fba81a99632df5dde083af04f580",
+      "size": 1695997960
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260512T163836_behavior+ecephys.nwb",
+      "sha256": "33a1cccb39016f9155348e73e1c95371296247c3cc5e954de87c136f7fbc4358",
+      "size": 1373178453
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260515T145341_behavior+ecephys.nwb",
+      "sha256": "a98280f31edeaa151cd364e188d9577c9200ad6625aee304de12264225f7dbe6",
+      "size": 2390949840
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260518T130304_behavior+ecephys.nwb",
+      "sha256": "28dee5e5db8f5f136d730bbe36c56bd6e8dc1740d6f9fedb70f6009c87c98829",
+      "size": 2266500874
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260519T103735_behavior+ecephys.nwb",
+      "sha256": "2de3f55595a21c535dabcfef4ea4f1692c8f3e95c8fa85c54ef989e5a13a87ef",
+      "size": 3366081516
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260521T102105_behavior+ecephys.nwb",
+      "sha256": "339fa7f5e28fe933b80286467cf3fedfba69969051ede92b3faf780b8c7a7f70",
+      "size": 3155993274
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260522T115355_behavior+ecephys.nwb",
+      "sha256": "f7c41bc651defddf4c1f766572c72835e6fd9bf73581b0536da517faeb8ac70a",
+      "size": 2317552495
+    }
+  ]
+}
