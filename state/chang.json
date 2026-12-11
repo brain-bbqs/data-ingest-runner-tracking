@@ -19,14 +19,14 @@
       "uploaded": true
     },
     "20261105_Mele_Mew": {
-      "converted_at": "2026-12-06T23:14:50+00:00",
-      "script_sha256": "0a655d45ddc1528c1eb4862628f2f70341d6cb279732452bff8d983613867a30",
+      "converted_at": "2026-12-11T08:29:56+00:00",
+      "script_sha256": "0787d8570bf03bf57efbadcfbdae4ddb802afaf0195689b8b2640d16a41854b0",
       "source_path": "sourcedata/raw/20261105_Mele_Mew",
-      "uploaded": true
+      "uploaded": false
     }
   },
-  "last_run_at": "2026-12-06T23:19:18+00:00",
-  "script_sha256": "0a655d45ddc1528c1eb4862628f2f70341d6cb279732452bff8d983613867a30",
+  "last_run_at": "2026-12-11T08:29:56+00:00",
+  "script_sha256": "0787d8570bf03bf57efbadcfbdae4ddb802afaf0195689b8b2640d16a41854b0",
   "unconverted": {},
-  "upload_pending": false
+  "upload_pending": true
 }
