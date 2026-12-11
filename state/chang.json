@@ -4,7 +4,7 @@
       "converted_at": "2026-12-11T08:34:20+00:00",
       "script_sha256": "0787d8570bf03bf57efbadcfbdae4ddb802afaf0195689b8b2640d16a41854b0",
       "source_path": "sourcedata/raw/20260623_Mew_Mele",
-      "uploaded": false
+      "uploaded": true
     },
     "20260924_Mele_Mew": {
       "converted_at": "2026-12-11T08:31:16+00:00",
@@ -28,5 +28,5 @@
   "last_run_at": "2026-12-11T08:34:20+00:00",
   "script_sha256": "0787d8570bf03bf57efbadcfbdae4ddb802afaf0195689b8b2640d16a41854b0",
   "unconverted": {},
-  "upload_pending": true
+  "upload_pending": false
 }
