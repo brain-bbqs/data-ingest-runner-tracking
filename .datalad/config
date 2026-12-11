@@ -37,6 +37,6 @@
 	image = envs/talmo-u01da063581-ingest.sif
 	cmdexec = duct --fail-time 0 apptainer exec --cleanenv {img} {cmd}
 [datalad "containers.chang-u01da063534-ingest"]
-	updateurl = docker://ghcr.io/brain-bbqs/chang-u01da063534-ingest@sha256:83aaf5a880bc3a9e56bca2a871f3dd0d6f097e234e7c4ab9af2d43c671a84022
+	updateurl = docker://ghcr.io/brain-bbqs/chang-u01da063534-ingest@sha256:9e69e2545963466c65ca79d034f4d8250a7423d71578e270f271be23680a0006
 	image = envs/chang-u01da063534-ingest.sif
 	cmdexec = duct --fail-time 0 apptainer exec --cleanenv {img} {cmd}
