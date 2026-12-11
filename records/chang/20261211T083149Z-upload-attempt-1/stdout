@@ -1,0 +1,18 @@
+PATH                                                                                                 SIZE      ERRORS   PROGRESS STATUS                MESSAGE                       
+dandiset.yaml                                                                                        1.6 kB                      skipped               should be edited online       
+.bidsignore                                                                                          14 Bytes    0               skipped               file exists                   
+README                                                                                               470 Bytes   0               skipped               file exists                   
+dataset_description.json                                                                             451 Bytes   0               skipped               file exists                   
+sourcedata/raw/participants.json                                                                     263 Bytes   0               skipped               file exists                   
+sourcedata/raw/participants.tsv                                                                      189 Bytes   0               skipped               file exists                   
+sourcedata/rawbids/README                                                                            236 Bytes   0               skipped               file exists                   
+sourcedata/rawbids/dataset_description.json                                                          631 Bytes   0               skipped               file exists                   
+sourcedata/rawbids/participants.json                                                                 346 Bytes   0               skipped               file exists                   
+sourcedata/rawbids/participants.tsv                                                                  79 Bytes    0               skipped               file exists                   
+sourcedata/rawbids/sub-cohort1/ses-20260930/beh/sub-cohort1_ses-20260930_task-selfreward_events.json 4.2 kB      0               skipped               file exists                   
+sourcedata/rawbids/sub-cohort1/ses-20260930/beh/sub-cohort1_ses-20260930_task-selfreward_events.tsv  51.9 kB     0               skipped               file exists                   
+sourcedata/rawbids/sub-cohort1/sub-cohort1_sessions.json                                             305 Bytes   0               skipped               file exists                   
+sourcedata/rawbids/sub-cohort1/sub-cohort1_sessions.tsv                                              196 Bytes   0          100% done                  exists (older) - reuploading  
+Summary:                                                                                             60.9 kB          41 Bytes/s 13 skipped            1 should be edited online     
+                                                                                                                                 1 done                12 file exists                
+                                                                                                                                                       1 exists (older) - reuploading
