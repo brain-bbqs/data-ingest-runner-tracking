@@ -1,0 +1,31 @@
+Converting 1 recording(s) across 1 worker(s)
+Ignoring unrecognized file in Videos/: cam14-cal-03312026085045-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.csv
+Ignoring unrecognized file in Videos/: cam14-cal-03312026085045-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.h5
+Ignoring unrecognized file in Videos/: cam14-cal-03312026085045-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000_meta.pickle
+Ignoring unrecognized file in Videos/: cam46-cal-03312026085014-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.csv
+Ignoring unrecognized file in Videos/: cam46-cal-03312026085014-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.h5
+Ignoring unrecognized file in Videos/: cam46-cal-03312026085014-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000_meta.pickle
+Ignoring unrecognized file in Videos/: cam58-cal-03312026085029-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.csv
+Ignoring unrecognized file in Videos/: cam58-cal-03312026085029-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.h5
+Ignoring unrecognized file in Videos/: cam58-cal-03312026085029-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000_meta.pickle
+Ignoring unrecognized file in Videos/: cam67-cal-03312026085103-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.csv
+Ignoring unrecognized file in Videos/: cam67-cal-03312026085103-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.h5
+Ignoring unrecognized file in Videos/: cam67-cal-03312026085103-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000_meta.pickle
+Ignoring unrecognized file in Videos/: cam68-cal-03312026084956-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.csv
+Ignoring unrecognized file in Videos/: cam68-cal-03312026084956-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000.h5
+Ignoring unrecognized file in Videos/: cam68-cal-03312026084956-0000DLC_resnet50_R34_single_animal_trackingMar3shuffle1_100000_meta.pickle
+0235HS4_0236HS3_20260331_090629.rec: 72415 frame pulses from 0235HS4_0236HS3_20260331_090629.rec
+cam14 calibration: pulses none, frames 8264, trimmed 0, method provisional
+cam14 video: pulses 72415, frames 72415, trimmed 0, method pulses
+cam46 calibration: pulses none, frames 8263, trimmed 0, method provisional
+cam46 video: pulses 72415, frames 72415, trimmed 0, method pulses
+cam58 calibration: pulses none, frames 8263, trimmed 0, method provisional
+cam58 video: pulses 72415, frames 72415, trimmed 0, method pulses
+cam67 calibration: pulses none, frames 8264, trimmed 0, method provisional
+cam67 video: pulses 72415, frames 72415, trimmed 0, method pulses
+cam68 calibration: pulses none, frames 8263, trimmed 0, method provisional
+cam68 video: pulses 72415, frames 72415, trimmed 0, method pulses
+0235HS4_0236HS3_20260331_090629_0235HS4_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 319.482800 s. The timestamps skip 1319 sample(s) in 1290 gap(s) and repeat 949 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+0235HS4_0236HS3_20260331_090629_0236HS3_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 319.438000 s. The timestamps skip 929 sample(s) in 908 gap(s) and repeat 414 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+Converted 0235HS4_0236HS3_20260331_090629.rec -> /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260331T090629_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0236/sub-0236_ses-20260331T090629_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260331T090629calibration_image.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
