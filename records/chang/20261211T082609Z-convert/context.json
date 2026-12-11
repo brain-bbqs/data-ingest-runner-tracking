@@ -1,0 +1,18 @@
+{
+  "ash_commit": "62f15b333a744e9bd7098d3bc4b0a0c2fc84a39d",
+  "downloaded": [
+    "sourcedata/raw/20261105_Mele_Mew/",
+    "sourcedata/raw/SubjectRecord.csv"
+  ],
+  "force_overwrite": true,
+  "image": "docker://ghcr.io/brain-bbqs/chang-u01da063534-ingest@sha256:9e69e2545963466c65ca79d034f4d8250a7423d71578e270f271be23680a0006",
+  "incoming_dandiset_id": "000517",
+  "project": "chang",
+  "script_path": "labs/chang/code/convert_raw_to_bids.py",
+  "script_sha256": "0787d8570bf03bf57efbadcfbdae4ddb802afaf0195689b8b2640d16a41854b0",
+  "sessions": [
+    "20261105_Mele_Mew"
+  ],
+  "standardized_dandiset_id": "000556",
+  "step": "convert"
+}
