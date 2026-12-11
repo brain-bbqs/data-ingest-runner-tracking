@@ -1,0 +1,18 @@
+PATH                                                        SIZE     ERRORS PROGRESS STATUS                MESSAGE                                                                                      
+dandiset.yaml                                               2.1 kB                   skipped               should be edited online                                                                      
+sub-0235/sub-0235_ses-20260327T132810_behavior+ecephys.nwb  741.2 MB   0             ERROR                 Failed to extract metadata: 500 Server Error: Internal Server Error for url: https://ontob...
+sub-0235/sub-0235_ses-20260327T132810_cam14_calibration.avi 3.4 GB     0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260327T132810_cam14_video.avi       12.2 GB    0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260327T132810_cam46_calibration.avi 3.4 GB     0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260327T132810_cam46_video.avi       12.2 GB    0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260327T132810_cam58_calibration.avi 3.4 GB     0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260327T132810_cam58_video.avi       12.2 GB    0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260327T132810_cam67_calibration.avi 3.4 GB     0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260327T132810_cam67_video.avi       12.2 GB    0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260327T132810_cam68_calibration.avi 3.4 GB     0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260327T132810_cam68_video.avi       12.2 GB    0             skipped               file exists                                                                                  
+sub-0235/sub-0235_ses-20260327T132810calibration_image.nwb  213.2 kB   0             ERROR                 Failed to extract metadata: 500 Server Error: Internal Server Error for url: https://ontob...
+sub-0236/sub-0236_ses-20260327T132810_behavior+ecephys.nwb  592.1 MB   0             ERROR                 Failed to extract metadata: 500 Server Error: Internal Server Error for url: https://ontob...
+Summary:                                                    79.7 GB                  11 skipped            1 should be edited online                                                                    
+                                                                                     3 ERROR               3 Failed to extract metadata: some Server Error: Internal Server Error for url: https://on...
+                                                                                                           10 file exists                                                                               
