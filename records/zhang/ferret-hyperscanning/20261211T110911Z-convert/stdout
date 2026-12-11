@@ -1,0 +1,21 @@
+Converting 1 recording(s) across 1 worker(s)
+0235HS4_0236HS3_20260313_114931.rec: 36815 frame pulses from 0235HS4_0236HS3_20260313_114931.rec
+cam14 calibration: pulses none, frames 6698, trimmed 0, method provisional
+WARNING: cam14 has 5 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam14 video: pulses 36815, frames 36810, trimmed 5, method pulses_trim_end
+cam46 calibration: pulses none, frames 6698, trimmed 0, method provisional
+WARNING: cam46 has 4 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam46 video: pulses 36815, frames 36811, trimmed 4, method pulses_trim_end
+cam58 calibration: pulses none, frames 6698, trimmed 0, method provisional
+WARNING: cam58 has 4 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam58 video: pulses 36815, frames 36811, trimmed 4, method pulses_trim_end
+cam67 calibration: pulses none, frames 6698, trimmed 0, method provisional
+WARNING: cam67 has 5 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam67 video: pulses 36815, frames 36810, trimmed 5, method pulses_trim_end
+cam68 calibration: pulses none, frames 6698, trimmed 0, method provisional
+WARNING: cam68 has 5 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam68 video: pulses 36815, frames 36810, trimmed 5, method pulses_trim_end
+0235HS4_0236HS3_20260313_114931_0235HS4_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 968.749400 s. The timestamps skip 692 sample(s) in 682 gap(s) and repeat 518 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+0235HS4_0236HS3_20260313_114931_0236HS3_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 968.671700 s. The timestamps skip 469 sample(s) in 455 gap(s) and repeat 223 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+Converted 0235HS4_0236HS3_20260313_114931.rec -> /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260313T114931_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0236/sub-0236_ses-20260313T114931_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260313T114931calibration_image.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
