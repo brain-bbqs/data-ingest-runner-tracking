@@ -1,0 +1,172 @@
+{
+  "command": [
+    "python3",
+    "/vol/storage/ember/actions-runner-2/_work/ash-runner/ash-runner/bbqs-ash/labs/chang/code/convert_raw_to_bids.py",
+    "--input",
+    "/vol/storage/ember/ash-work/ember-incoming/000517/sourcedata/raw",
+    "--output",
+    "/vol/storage/ember/ash-work/ember-standardized/000556",
+    "--config",
+    "/vol/storage/ember/actions-runner-2/_work/ash-runner/ash-runner/bbqs-ash/labs/chang/code/config.yaml",
+    "--results",
+    "/vol/storage/ember/ash-work/ember-tracking-jobs/chang/records/chang/20261211T082609Z-convert/results.json",
+    "--overwrite"
+  ],
+  "exit_code": 0,
+  "finished_at": "2026-12-11T08:27:17+00:00",
+  "removed": [],
+  "root": "/vol/storage/ember/ash-work/ember-standardized/000556",
+  "started_at": "2026-12-11T08:26:11+00:00",
+  "written": [
+    {
+      "path": "README",
+      "sha256": "5ff18c5ad257efd02c3e76098b4f22b1f1f8ad2f1c1cc3a80cc847f44d9c9963",
+      "size": 470
+    },
+    {
+      "path": "dataset_description.json",
+      "sha256": "b0430f46787ad555bb905856e7164cad5d9235455c7fce51a1ffc0d8be034c34",
+      "size": 451
+    },
+    {
+      "path": "derivatives/pipeline-samcom/README",
+      "sha256": "4ee5acf30bf9e2aaeafdb6cd8db4431ded1ea756abfbe39ace9c1e70b25580f6",
+      "size": 748
+    },
+    {
+      "path": "derivatives/pipeline-samcom/dataset_description.json",
+      "sha256": "892c8644c0f5668175be996be61c33506c67d1ed3a7a35f621e97110512370c1",
+      "size": 808
+    },
+    {
+      "path": "derivatives/pipeline-samcom/sub-cohort1/ses-20261105/sub-cohort1_ses-20261105_behavior+image.json",
+      "sha256": "70bcb5081b1ce8aa346b469460986c012e81730bdb0bbc09d5c38eeaff366a8c",
+      "size": 5792
+    },
+    {
+      "path": "derivatives/pipeline-samcom/sub-cohort1/ses-20261105/sub-cohort1_ses-20261105_behavior+image.nwb",
+      "sha256": "d63e67fd0eb71f5f45c4e6b0a226adb453321213f0c59428d9216c8fcce71566",
+      "size": 2310473348
+    },
+    {
+      "path": "sourcedata/raw/participants.json",
+      "sha256": "7b9b1d07ddfcb2651e66ea12a31d56482a66ea44f4dceaf752defe5facefb2cc",
+      "size": 263
+    },
+    {
+      "path": "sourcedata/raw/participants.tsv",
+      "sha256": "e6e43f586cc5f8d0163f775a5103191501f54e001d26f3eaa00d5bccd7eef43c",
+      "size": 189
+    },
+    {
+      "path": "sourcedata/rawbids/README",
+      "sha256": "8fb964acf0a3be3e668f7a73d2be7eda0122773a9c4b689f63eabaa46523fbd7",
+      "size": 236
+    },
+    {
+      "path": "sourcedata/rawbids/dataset_description.json",
+      "sha256": "646883597c0f2dd00d7398dae7d9d2c640b781d6831bf9057404cdda49d1fb14",
+      "size": 631
+    },
+    {
+      "path": "sourcedata/rawbids/participants.json",
+      "sha256": "ffa57fc0286ec791fd4b633424a999dfee633e00b4868a320a91a904c5ef04ae",
+      "size": 346
+    },
+    {
+      "path": "sourcedata/rawbids/participants.tsv",
+      "sha256": "fb85b20154cc2a2e154a0f77e2f9776a80f382c681bd0945422794a98caca76d",
+      "size": 79
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera1_video.avi",
+      "sha256": "aef5b27dd5fd3ef20c2536d146f3fcd6fe4addd98a5462fcdc406a1ddcdc6b18",
+      "size": 6885074554
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera1_video.json",
+      "sha256": "d7c397c7999d39caa7c8d1318d90dff248f69fb32d699d173c7da0d03b55aa6c",
+      "size": 778
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera2_video.avi",
+      "sha256": "f80b929dfa08633852f72ce6faaab209729187502c31fd57452c2a888c152dfc",
+      "size": 6904034268
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera2_video.json",
+      "sha256": "cd1d111a8ce619d9e6163553968f8fbaaa1d24c24ff78a060cd87efe703591dc",
+      "size": 778
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera3_video.avi",
+      "sha256": "8fad2e8522a0cc2369e451474d020f8f07c97703ff691b86de10c5ec599bfb86",
+      "size": 6975098978
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera3_video.json",
+      "sha256": "12a98a279df37f430574c26f5d5aa47d5dc5fe71a516bb720b4cb1f794ce9897",
+      "size": 778
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera4_video.avi",
+      "sha256": "0191c5ece688216217ceb7cabcf863519f205ede98cdf8d28f5c006993962e74",
+      "size": 6914804814
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera4_video.json",
+      "sha256": "6e1b94c3912d36153e56f0de9a4a22b9f12abac2fc99fb765694e18c3ea2c0f7",
+      "size": 778
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera5_video.avi",
+      "sha256": "5a3966e38619c5bf770a2fd1ea9911b8cd70d266dccadbde8185c69c7a296d00",
+      "size": 7049704544
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera5_video.json",
+      "sha256": "ef6047ecb0704ef7be7491f3fd8cba4da99ec07393b9f9b60e0b6d0f9fabad2f",
+      "size": 778
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera6_video.avi",
+      "sha256": "604e9041ef3abe83cbab0f38d7ea121d456213f077889d2ab717a95602cad2bf",
+      "size": 7057152290
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera6_video.json",
+      "sha256": "2e6272e9cfbc6ae18040ad0eaba2258dd6cc69999b994ccd4f5043df805d4497",
+      "size": 778
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera7_video.avi",
+      "sha256": "83b3d59f31696f38b969cae267eb3c8abd6622fb08e07d0e4d5c9a876a525791",
+      "size": 6316905756
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/beh/sub-cohort1_ses-20261105_task-unknown_recording-camera7_video.json",
+      "sha256": "a4a03002dfdbbbb06393c37af32b57a5331ee6e8a93bf19a6e7b35e0023356b6",
+      "size": 721
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/sub-cohort1_ses-20261105_scans.json",
+      "sha256": "b63f6b2ee8278f738ff0a129c14023ebd4ad0bd46e36ffe380adcfcdd24bff3d",
+      "size": 239
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/ses-20261105/sub-cohort1_ses-20261105_scans.tsv",
+      "sha256": "ef75ab8b3b7a32ce5eb08c20e416896bb0475fd1dc88e536adfbf4e359831c54",
+      "size": 690
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/sub-cohort1_sessions.json",
+      "sha256": "10a94cc21a9b3445ea3fd2faf3d09b5c6fd286030a7a46bf8e58d5dccafc67d3",
+      "size": 305
+    },
+    {
+      "path": "sourcedata/rawbids/sub-cohort1/sub-cohort1_sessions.tsv",
+      "sha256": "bdec4feec90d1f0ebab1ca47598206042a944a77744d2f7d7fe56f807f990914",
+      "size": 116
+    }
+  ]
+}
