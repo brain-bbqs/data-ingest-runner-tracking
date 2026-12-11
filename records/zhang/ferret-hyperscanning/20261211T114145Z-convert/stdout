@@ -1,0 +1,16 @@
+Converting 1 recording(s) across 1 worker(s)
+0235HS4_0236HS3_20260316_163942.rec: 35778 frame pulses from 0235HS4_0236HS3_20260316_163942.rec
+cam14 calibration: pulses none, frames 6649, trimmed 0, method provisional
+cam14 video: pulses 35778, frames 35778, trimmed 0, method pulses
+cam46 calibration: pulses none, frames 6649, trimmed 0, method provisional
+cam46 video: pulses 35778, frames 35778, trimmed 0, method pulses
+cam58 calibration: pulses none, frames 6649, trimmed 0, method provisional
+cam58 video: pulses 35778, frames 35778, trimmed 0, method pulses
+cam67 calibration: pulses none, frames 6649, trimmed 0, method provisional
+cam67 video: pulses 35778, frames 35778, trimmed 0, method pulses
+cam68 calibration: pulses none, frames 6649, trimmed 0, method provisional
+cam68 video: pulses 35778, frames 35778, trimmed 0, method pulses
+0235HS4_0236HS3_20260316_163942_0235HS4_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 538.668050 s. The timestamps skip 652 sample(s) in 633 gap(s) and repeat 491 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+0235HS4_0236HS3_20260316_163942_0236HS3_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 538.611550 s. The timestamps skip 2117 sample(s) in 424 gap(s) and repeat 201 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+Converted 0235HS4_0236HS3_20260316_163942.rec -> /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260316T163942_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0236/sub-0236_ses-20260316T163942_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260316T163942calibration_image.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
