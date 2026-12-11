@@ -22,11 +22,11 @@
       "converted_at": "2026-12-11T08:29:56+00:00",
       "script_sha256": "0787d8570bf03bf57efbadcfbdae4ddb802afaf0195689b8b2640d16a41854b0",
       "source_path": "sourcedata/raw/20261105_Mele_Mew",
-      "uploaded": false
+      "uploaded": true
     }
   },
   "last_run_at": "2026-12-11T08:29:56+00:00",
   "script_sha256": "0787d8570bf03bf57efbadcfbdae4ddb802afaf0195689b8b2640d16a41854b0",
   "unconverted": {},
-  "upload_pending": true
+  "upload_pending": false
 }
