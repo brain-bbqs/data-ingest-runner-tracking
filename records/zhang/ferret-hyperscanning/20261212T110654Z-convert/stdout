@@ -1,0 +1,21 @@
+Converting 1 recording(s) across 1 worker(s)
+0235HS5_0236HS6_20260430_144826.rec: 91494 frame pulses from 0235HS5_0236HS6_20260430_144826.rec
+cam14 calibration: pulses none, frames 10546, trimmed 0, method provisional
+WARNING: cam14 has 5 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam14 video: pulses 91494, frames 91489, trimmed 5, method pulses_trim_end
+cam46 calibration: pulses none, frames 10546, trimmed 0, method provisional
+WARNING: cam46 has 6 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam46 video: pulses 91494, frames 91488, trimmed 6, method pulses_trim_end
+cam58 calibration: pulses none, frames 10546, trimmed 0, method provisional
+WARNING: cam58 has 6 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam58 video: pulses 91494, frames 91488, trimmed 6, method pulses_trim_end
+cam67 calibration: pulses none, frames 10546, trimmed 0, method provisional
+WARNING: cam67 has 5 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam67 video: pulses 91494, frames 91489, trimmed 5, method pulses_trim_end
+cam68 calibration: pulses none, frames 10546, trimmed 0, method provisional
+WARNING: cam68 has 6 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam68 video: pulses 91494, frames 91488, trimmed 6, method pulses_trim_end
+0235HS5_0236HS6_20260430_144826_0235HS5_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 410.452200 s. The timestamps skip 902 sample(s) in 635 gap(s) and repeat 653 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+0235HS5_0236HS6_20260430_144826_0236HS6_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 410.150500 s. The timestamps skip 1091 sample(s) in 1057 gap(s) and repeat 1142 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+Converted 0235HS5_0236HS6_20260430_144826.rec -> /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260430T144826_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0236/sub-0236_ses-20260430T144826_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260430T144826calibration_image.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
