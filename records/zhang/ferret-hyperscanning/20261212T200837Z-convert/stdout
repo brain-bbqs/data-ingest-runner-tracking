@@ -1,0 +1,16 @@
+Converting 1 recording(s) across 1 worker(s)
+0235HS3_0237HS4_20260326_151316.rec: 47251 frame pulses from 0235HS3_0237HS4_20260326_151316.rec
+cam14 calibration: pulses none, frames 6002, trimmed 0, method provisional
+cam14 video: pulses 47251, frames 47251, trimmed 0, method pulses
+cam46 calibration: pulses none, frames 6002, trimmed 0, method provisional
+cam46 video: pulses 47251, frames 47251, trimmed 0, method pulses
+cam58 calibration: pulses none, frames 6002, trimmed 0, method provisional
+cam58 video: pulses 47251, frames 47251, trimmed 0, method pulses
+cam67 calibration: pulses none, frames 6002, trimmed 0, method provisional
+cam67 video: pulses 47251, frames 47251, trimmed 0, method pulses
+cam68 calibration: pulses none, frames 6002, trimmed 0, method provisional
+cam68 video: pulses 47251, frames 47251, trimmed 0, method pulses
+0235HS3_0237HS4_20260326_151316_0235HS3_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 477.026300 s. The timestamps skip 601 sample(s) in 587 gap(s) and repeat 293 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+0235HS3_0237HS4_20260326_151316_0237HS4_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 477.086650 s. The timestamps skip 2755 sample(s) in 1074 gap(s) and repeat 850 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+Converted 0235HS3_0237HS4_20260326_151316.rec -> /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260326T151316_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0237/sub-0237_ses-20260326T151316_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260326T151316calibration_image.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
