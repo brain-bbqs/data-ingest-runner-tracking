@@ -1,0 +1,16 @@
+Converting 1 recording(s) across 1 worker(s)
+0235HS3_0237HS4_Session1_20260308_142653.rec: 41140 frame pulses from 0235HS3_0237HS4_Session1_20260308_142653.rec
+cam14 calibration: pulses none, frames 5403, trimmed 0, method provisional
+cam14 video: pulses 41140, frames 41140, trimmed 0, method pulses
+cam46 calibration: pulses none, frames 5403, trimmed 0, method provisional
+cam46 video: pulses 41140, frames 41140, trimmed 0, method pulses
+cam58 calibration: pulses none, frames 5403, trimmed 0, method provisional
+cam58 video: pulses 41140, frames 41140, trimmed 0, method pulses
+cam67 calibration: pulses none, frames 5403, trimmed 0, method provisional
+cam67 video: pulses 41140, frames 41140, trimmed 0, method pulses
+cam68 calibration: pulses none, frames 5403, trimmed 0, method provisional
+cam68 video: pulses 41140, frames 41140, trimmed 0, method pulses
+0235HS3_0237HS4_Session1_20260308_142653_0235HS3merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 550.112200 s. The timestamps skip 285 sample(s) in 279 gap(s) and repeat 132 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+0235HS3_0237HS4_Session1_20260308_142653_0237HS4_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 30.224850 s. The timestamps skip 917 sample(s) in 908 gap(s) and repeat 720 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+Converted 0235HS3_0237HS4_Session1_20260308_142653.rec -> /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260308T142653_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0237/sub-0237_ses-20260308T142653_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260308T142653calibration_image.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
