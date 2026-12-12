@@ -1,0 +1,16 @@
+Converting 1 recording(s) across 1 worker(s)
+0235HS5_0236HS6_20260424_144606.rec: 81704 frame pulses from 0235HS5_0236HS6_20260424_144606.rec
+cam14 calibration: pulses none, frames 11308, trimmed 0, method provisional
+cam14 video: pulses 81704, frames 81704, trimmed 0, method pulses
+cam46 calibration: pulses none, frames 11308, trimmed 0, method provisional
+cam46 video: pulses 81704, frames 81704, trimmed 0, method pulses
+cam58 calibration: pulses none, frames 11308, trimmed 0, method provisional
+cam58 video: pulses 81704, frames 81704, trimmed 0, method pulses
+cam67 calibration: pulses none, frames 11308, trimmed 0, method provisional
+cam67 video: pulses 81704, frames 81704, trimmed 0, method pulses
+cam68 calibration: pulses none, frames 11308, trimmed 0, method provisional
+cam68 video: pulses 81704, frames 81704, trimmed 0, method pulses
+0235HS5_0236HS6_20260424_144606_0235HS5_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 313.599850 s. The timestamps skip 517 sample(s) in 489 gap(s) and repeat 499 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+0235HS5_0236HS6_20260424_144606_0236HS6_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 313.615650 s. The timestamps skip 894 sample(s) in 864 gap(s) and repeat 935 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+Converted 0235HS5_0236HS6_20260424_144606.rec -> /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260424T144606_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0236/sub-0236_ses-20260424T144606_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260424T144606calibration_image.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
