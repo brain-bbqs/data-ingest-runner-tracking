@@ -1,0 +1,21 @@
+Converting 1 recording(s) across 1 worker(s)
+0235HS7_0237HS8_20260414_164051.rec: 47395 frame pulses from 0235HS7_0237HS8_20260414_164051.rec
+cam14 calibration: pulses none, frames 9157, trimmed 0, method provisional
+WARNING: cam14 video left unsynchronized: 12561 more frames than trigger pulses
+cam14 video: pulses 47395, frames 59956, trimmed 0, method provisional
+cam46 calibration: pulses none, frames 9158, trimmed 0, method provisional
+WARNING: cam46 video left unsynchronized: 12560 more frames than trigger pulses
+cam46 video: pulses 47395, frames 59955, trimmed 0, method provisional
+cam58 calibration: pulses none, frames 9158, trimmed 0, method provisional
+WARNING: cam58 video left unsynchronized: 12560 more frames than trigger pulses
+cam58 video: pulses 47395, frames 59955, trimmed 0, method provisional
+cam67 calibration: pulses none, frames 9157, trimmed 0, method provisional
+WARNING: cam67 video left unsynchronized: 12561 more frames than trigger pulses
+cam67 video: pulses 47395, frames 59956, trimmed 0, method provisional
+cam68 calibration: pulses none, frames 9158, trimmed 0, method provisional
+WARNING: cam68 video left unsynchronized: 12560 more frames than trigger pulses
+cam68 video: pulses 47395, frames 59955, trimmed 0, method provisional
+0235HS7_0237HS8_20260414_164051_0235HS7_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 554.264700 s. The timestamps skip 105 sample(s) in 103 gap(s) and repeat 114 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+0235HS7_0237HS8_20260414_164051_0237HS8_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 554.291400 s. The timestamps skip 1844 sample(s) in 166 gap(s) and repeat 164 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+Converted 0235HS7_0237HS8_20260414_164051.rec -> /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260414T164051_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0237/sub-0237_ses-20260414T164051_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260414T164051calibration_image.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
