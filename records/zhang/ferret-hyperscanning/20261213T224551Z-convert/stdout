@@ -1,0 +1,21 @@
+Converting 1 recording(s) across 1 worker(s)
+0235HS5_0237HS6_20260518_130304.rec: 79296 frame pulses from 0235HS5_0237HS6_20260518_130304.rec
+cam14 calibration: pulses none, frames 9200, trimmed 0, method provisional
+WARNING: cam14 has 77453 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam14 video: pulses 79296, frames 1843, trimmed 77453, method pulses_trim_end
+cam46 calibration: pulses none, frames 9200, trimmed 0, method provisional
+WARNING: cam46 has 17 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam46 video: pulses 79296, frames 79279, trimmed 17, method pulses_trim_end
+cam58 calibration: pulses none, frames 9200, trimmed 0, method provisional
+WARNING: cam58 has 22 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam58 video: pulses 79296, frames 79274, trimmed 22, method pulses_trim_end
+cam67 calibration: pulses none, frames 9200, trimmed 0, method provisional
+WARNING: cam67 has 77453 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam67 video: pulses 79296, frames 1843, trimmed 77453, method pulses_trim_end
+cam68 calibration: pulses none, frames 9200, trimmed 0, method provisional
+WARNING: cam68 has 28 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam68 video: pulses 79296, frames 79268, trimmed 28, method pulses_trim_end
+0235HS5_0237HS6_20260518_130304_0235HS5_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 329.876200 s. The timestamps skip 504 sample(s) in 474 gap(s) and repeat 496 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+0235HS5_0237HS6_20260518_130304_0237HS6_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 329.953300 s. The timestamps skip 851 sample(s) in 828 gap(s) and repeat 908 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+Converted 0235HS5_0237HS6_20260518_130304.rec -> /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260518T130304_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0237/sub-0237_ses-20260518T130304_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260518T130304calibration_image.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
