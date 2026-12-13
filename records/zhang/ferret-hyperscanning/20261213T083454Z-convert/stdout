@@ -1,0 +1,22 @@
+Converting 1 recording(s) across 1 worker(s)
+0235HS6_0237HS6_20260425_132118.rec: read through its correction. The recording name puts both animals on HS6. The 0235HS5/ folder, both merged file names and 0235's serial say 0235 wore HS5.
+0235HS6_0237HS6_20260425_132118.rec: 45003 frame pulses from 0235HS6_0237HS6_20260425_132118.rec
+cam14 calibration: pulses none, frames 11084, trimmed 0, method provisional
+WARNING: cam14 has 23 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam14 video: pulses 45003, frames 44980, trimmed 23, method pulses_trim_end
+cam46 calibration: pulses none, frames 11084, trimmed 0, method provisional
+WARNING: cam46 has 25 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam46 video: pulses 45003, frames 44978, trimmed 25, method pulses_trim_end
+cam58 calibration: pulses none, frames 11084, trimmed 0, method provisional
+WARNING: cam58 has 25 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam58 video: pulses 45003, frames 44978, trimmed 25, method pulses_trim_end
+cam67 calibration: pulses none, frames 11084, trimmed 0, method provisional
+WARNING: cam67 has 23 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam67 video: pulses 45003, frames 44980, trimmed 23, method pulses_trim_end
+cam68 calibration: pulses none, frames 11084, trimmed 0, method provisional
+WARNING: cam68 has 25 more trigger pulse(s) than frames, dropped by pulses_trim_end
+cam68 video: pulses 45003, frames 44978, trimmed 25, method pulses_trim_end
+0235HS5_0237HS6_20260425_132118_0235HS5_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 376.344250 s. The timestamps skip 308 sample(s) in 285 gap(s) and repeat 323 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+0235HS5_0237HS6_20260425_132118_0237HS6_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 376.430750 s. The timestamps skip 440 sample(s) in 431 gap(s) and repeat 475 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+Converted 0235HS6_0237HS6_20260425_132118.rec -> /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260425T132118_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0237/sub-0237_ses-20260425T132118_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0235/sub-0235_ses-20260425T132118calibration_image.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
