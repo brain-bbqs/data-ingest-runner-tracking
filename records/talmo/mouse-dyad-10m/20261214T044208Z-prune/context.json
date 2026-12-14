@@ -1,0 +1,14 @@
+{
+  "conversion_hash": "3e7369487a2ad0c4c2daddf91a0bc2271e746cb3fd1fd545f16813b45b2aae63",
+  "current_code_since": "2026-12-14T01:50:01+00:00",
+  "project": "talmo/mouse-dyad-10m",
+  "retired": [
+    "derivatives/pipeline-luc3d/sub-*/ses-*/*.json",
+    "sourcedata/rawbids/sub-*/sub-*_sessions.json",
+    "sourcedata/rawbids/sub-*/ses-*/sub-*_scans.json",
+    "derivatives/pipeline-luc3d/sub-*/ses-*/*_pose.*",
+    "derivatives/pipeline-luc3d/*_pose.json"
+  ],
+  "standardized_dandiset_id": "000643",
+  "step": "prune"
+}
