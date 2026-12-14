@@ -4,7 +4,7 @@
 envs/<image>.sif                         Container images, annexed (content stays on the runner)
 .datalad/config                          Each image's digest-pinned docker:// URL and call format
 records/<project>/<UTC stamp>-<step>/    One directory per conversion or upload
-  context.json                           Project, dandisets, pinned image, task-force commit, sessions
+  context.json                           Project, dandisets, pinned image, bbqs-ash commit, sessions
   info.json, usage.jsonl                 con-duct's run summary and resource usage
   stdout, stderr                         The step's captured output
   manifest.json                          Conversions only: every file written, with its sha256
