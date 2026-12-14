@@ -7,10 +7,10 @@
       "uploaded": true
     },
     "20250827_145223": {
-      "converted_at": "2026-12-10T21:12:29+00:00",
-      "script_sha256": "1743dfadbf6c189a81f4b356be5299728f8cdd55442981c9a97351eff793dcc9",
+      "converted_at": "2026-12-14T04:37:53+00:00",
+      "script_sha256": "3e7369487a2ad0c4c2daddf91a0bc2271e746cb3fd1fd545f16813b45b2aae63",
       "source_path": "sourcedata/raw/luc3d/MouseDyad-10M/sessions/20250827_145223",
-      "uploaded": true
+      "uploaded": false
     },
     "20250827_152238": {
       "converted_at": "2026-12-14T04:34:45+00:00",
@@ -331,8 +331,8 @@
       "uploaded": true
     }
   },
-  "last_run_at": "2026-12-14T04:34:45+00:00",
+  "last_run_at": "2026-12-14T04:37:53+00:00",
   "script_sha256": "3e7369487a2ad0c4c2daddf91a0bc2271e746cb3fd1fd545f16813b45b2aae63",
   "unconverted": {},
-  "upload_pending": false
+  "upload_pending": true
 }
