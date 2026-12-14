@@ -1,0 +1,14 @@
+{
+  "conversion_hash": "21bc7026a0f99eda3527c27d51bb6b9bf91d2052363b974494d067e3a26cb191",
+  "current_code_since": "2026-12-14T01:49:45+00:00",
+  "project": "talmo/slap-2m",
+  "retired": [
+    "derivatives/pipeline-luc3d/sub-*/ses-*/*.json",
+    "sourcedata/rawbids/sub-*/sub-*_sessions.json",
+    "sourcedata/rawbids/sub-*/ses-*/sub-*_scans.json",
+    "derivatives/pipeline-luc3d/sub-*/ses-*/*_pose.*",
+    "derivatives/pipeline-luc3d/*_pose.json"
+  ],
+  "standardized_dandiset_id": "000642",
+  "step": "prune"
+}
