@@ -1,0 +1,16 @@
+Converting 1 recording(s) across 1 worker(s)
+0236HS5_0237HS6_20260413_160009.rec: 81748 frame pulses from 0236HS5_0237HS6_20260413_160009.rec
+cam14 calibration: pulses none, frames 8655, trimmed 0, method provisional
+cam14 video: pulses 81748, frames 81748, trimmed 0, method pulses
+cam46 calibration: pulses none, frames 8655, trimmed 0, method provisional
+cam46 video: pulses 81748, frames 81748, trimmed 0, method pulses
+cam58 calibration: pulses none, frames 8655, trimmed 0, method provisional
+cam58 video: pulses 81748, frames 81748, trimmed 0, method pulses
+cam67 calibration: pulses none, frames 8655, trimmed 0, method provisional
+cam67 video: pulses 81748, frames 81748, trimmed 0, method pulses
+cam68 calibration: pulses none, frames 8655, trimmed 0, method provisional
+cam68 video: pulses 81748, frames 81748, trimmed 0, method pulses
+0236HS5_0237HS6_20260413_160009_0236HS5_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 412.180550 s. The timestamps skip 431 sample(s) in 402 gap(s) and repeat 422 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+0236HS5_0237HS6_20260413_160009_0237HS6_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 412.194450 s. The timestamps skip 1221 sample(s) in 1198 gap(s) and repeat 1252 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+Converted 0236HS5_0237HS6_20260413_160009.rec -> /vol/storage/ember/ash-work/ember-standardized/000547/sub-0236/sub-0236_ses-20260413T160009_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0237/sub-0237_ses-20260413T160009_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0236/sub-0236_ses-20260413T160009calibration_image.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
