@@ -1,0 +1,18 @@
+{
+  "ash_commit": "62f15b333a744e9bd7098d3bc4b0a0c2fc84a39d",
+  "downloaded": [
+    "sourcedata/raw/Ferret_Hyperscanning/0235-0237/05.19.2026/0235HS5_0237HS6_20260519_103735.rec/",
+    "sourcedata/raw/Ferret_Hyperscanning/0235-0237/05.19.2026/Videos/"
+  ],
+  "force_overwrite": true,
+  "image": "docker://ghcr.io/brain-bbqs/zhang-ferret-hyperscanning-r34da061924-ingest@sha256:7b32fc8e820941f56542227d77fc9bee379cb9fac19ee4ec5075e839b11657e5",
+  "incoming_dandiset_id": "000480",
+  "project": "zhang/ferret-hyperscanning",
+  "script_path": "labs/zhang/ferret-hyperscanning/code/_zhang_ferret_hyperscanning_to_nwb.py",
+  "script_sha256": "e2f3d47f1f7d0313d62b79f132f64ef56f07568a05018440d6f1f8f504fabd61",
+  "sessions": [
+    "0235HS5_0237HS6_20260519_103735.rec"
+  ],
+  "standardized_dandiset_id": "000547",
+  "step": "convert"
+}
