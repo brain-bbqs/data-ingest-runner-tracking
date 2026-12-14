@@ -1,0 +1,7 @@
+{
+  "attempt": 1,
+  "image": "docker://ghcr.io/brain-bbqs/dandi-cli@sha256:224796542262094efd584bea30f3dd393142553ef13f18be99315de37e06cd8d",
+  "project": "talmo/mouse-dyad-10m",
+  "standardized_dandiset_id": "000643",
+  "step": "upload"
+}
