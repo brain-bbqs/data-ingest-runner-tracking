@@ -310,7 +310,7 @@
       "converted_at": "2026-12-14T01:59:17+00:00",
       "script_sha256": "3e7369487a2ad0c4c2daddf91a0bc2271e746cb3fd1fd545f16813b45b2aae63",
       "source_path": "sourcedata/raw/luc3d/MouseDyad-10M/sessions/20250908_161812",
-      "uploaded": false
+      "uploaded": true
     },
     "20250908_164528": {
       "converted_at": "2026-12-14T01:56:10+00:00",
@@ -334,5 +334,5 @@
   "last_run_at": "2026-12-14T01:59:17+00:00",
   "script_sha256": "3e7369487a2ad0c4c2daddf91a0bc2271e746cb3fd1fd545f16813b45b2aae63",
   "unconverted": {},
-  "upload_pending": true
+  "upload_pending": false
 }
