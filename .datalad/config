@@ -1,7 +1,7 @@
 [datalad "dataset"]
 	id = 86d7fcd9-cbde-413b-8423-a7cd6adc0cce
 [datalad "containers.dandi-cli"]
-	updateurl = docker://ghcr.io/brain-bbqs/dandi-cli@sha256:97b5f420bb55cef0149486ba60ca34b2169e70c3a1e896e8296914b09e3b3944
+	updateurl = docker://ghcr.io/brain-bbqs/dandi-cli@sha256:224796542262094efd584bea30f3dd393142553ef13f18be99315de37e06cd8d
 	image = envs/dandi-cli.sif
 	cmdexec = duct --fail-time 0 apptainer exec --cleanenv {img} {cmd}
 [datalad "containers.kemere-r34da059514-ingest"]
