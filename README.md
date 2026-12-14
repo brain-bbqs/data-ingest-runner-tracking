@@ -1,6 +1,6 @@
 # Data Ingest (Runner tracking)
 
-A [DataLad](https://www.datalad.org) dataset tracking the provenance of every action the [data ingest runner](https://github.com/brain-bbqs/data-ingest-runner) takes.
+A [DataLad](https://www.datalad.org) dataset tracking the provenance of every action the [ASH Runner](https://github.com/brain-bbqs-runners/ash-runner) takes.
 
 ## Runner disk usage
 
