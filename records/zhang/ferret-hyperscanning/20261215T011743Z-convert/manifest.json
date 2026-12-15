@@ -1,0 +1,87 @@
+{
+  "command": [
+    "python3",
+    "/vol/storage/ember/actions-runner-1/_work/ash-runner/ash-runner/bbqs-ash/labs/zhang/ferret-hyperscanning/code/batch_convert.py",
+    "--input",
+    "/vol/storage/ember/ash-work/ember-incoming/000480",
+    "--output",
+    "/vol/storage/ember/ash-work/ember-standardized/000547",
+    "--config",
+    "/vol/storage/ember/actions-runner-1/_work/ash-runner/ash-runner/bbqs-ash/labs/zhang/ferret-hyperscanning/code/config.yaml",
+    "--results",
+    "/vol/storage/ember/ash-work/ember-tracking-jobs/zhang__ferret-hyperscanning/records/zhang/ferret-hyperscanning/20261215T011743Z-convert/results.json",
+    "--overwrite"
+  ],
+  "exit_code": 0,
+  "finished_at": "2026-12-15T01:33:48+00:00",
+  "removed": [],
+  "root": "/vol/storage/ember/ash-work/ember-standardized/000547",
+  "started_at": "2026-12-15T01:17:46+00:00",
+  "written": [
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_behavior+ecephys.nwb",
+      "sha256": "33ad5d46927b2ab46e76932bda3aad642c67d24f4cca232d9f2a2978ec8b02a2",
+      "size": 2355956260
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam14_calibration.avi",
+      "sha256": "faf4b2548618302ec02ea5c4367f5ee0efa97d330b1eb2d39bb96c10c58b069f",
+      "size": 5234399014
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam14_video.avi",
+      "sha256": "267c553c64d1a5cf04ab981f6eeb659c1a02a2c87c2ba3273d8002587f6726d6",
+      "size": 47978885110
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam46_calibration.avi",
+      "sha256": "0a074dd20ae0b357804563b2187c34681fb39c264ec49b655efb494e285dacfc",
+      "size": 5233815798
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam46_video.avi",
+      "sha256": "7f77e03b55543320d0a1c2dca909747b151c3759072b64d9d6d1cd0a427b7bfe",
+      "size": 47977135462
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam58_calibration.avi",
+      "sha256": "d0961dbd9daf5faca3c8ab0ba776cddd432cdfe8f69c052a4f61f9583957c54a",
+      "size": 5233815798
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam58_video.avi",
+      "sha256": "0a632551cd5482b12879e308135f88d1c77d74ee953aef246350e01f065f4a6b",
+      "size": 47977135462
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam67_calibration.avi",
+      "sha256": "d93457642368b8ecfe005d4096e34da695786b23f89c6da32d6822a41378ab51",
+      "size": 5234399014
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam67_video.avi",
+      "sha256": "dae1958a769c83a8e7d02697fd79689af498521875150db1f6936240dc7d01a8",
+      "size": 47978301894
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam68_calibration.avi",
+      "sha256": "20c953950912c9c130964a3527ba73d91c1d8e9d67ff5f02615bb5d93c30b837",
+      "size": 5233815798
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534_cam68_video.avi",
+      "sha256": "aebc27a9fd54a84b2ad0f99c86b394e102bf4f6c9106f194e2354ebe71208235",
+      "size": 47976552246
+    },
+    {
+      "path": "sub-0236/sub-0236_ses-20260425T115534calibration_image.nwb",
+      "sha256": "6c7fa73a839faf4e6b1e066bd6b23f19ce56c63c6845abfcb086f34e017c3412",
+      "size": 213152
+    },
+    {
+      "path": "sub-0237/sub-0237_ses-20260425T115534_behavior+ecephys.nwb",
+      "sha256": "fa367be7423ac65e7e7d131f1626da1790941a533a9b64a8974e8a4323d55577",
+      "size": 2365103802
+    }
+  ]
+}
