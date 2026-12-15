@@ -1,0 +1,16 @@
+Converting 1 recording(s) across 1 worker(s)
+0236HS7_0237HS8_20260512_163836.rec: 47476 frame pulses from 0236HS7_0237HS8_20260512_163836.rec
+cam14 calibration: pulses none, frames 11898, trimmed 0, method provisional
+cam14 video: pulses 47476, frames 47476, trimmed 0, method pulses
+cam46 calibration: pulses none, frames 11898, trimmed 0, method provisional
+cam46 video: pulses 47476, frames 47476, trimmed 0, method pulses
+cam58 calibration: pulses none, frames 11899, trimmed 0, method provisional
+cam58 video: pulses 47476, frames 47476, trimmed 0, method pulses
+cam67 calibration: pulses none, frames 11898, trimmed 0, method provisional
+cam67 video: pulses 47476, frames 47476, trimmed 0, method pulses
+cam68 calibration: pulses none, frames 11897, trimmed 0, method provisional
+cam68 video: pulses 47476, frames 47476, trimmed 0, method pulses
+0236HS7_0237HS8_20260512_163836_0236HS7_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 541.253650 s. The timestamps skip 2062 sample(s) in 379 gap(s) and repeat 408 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+0236HS7_0237HS8_20260512_163836_0237HS8_merged.rec: Sample times are Trodes timestamps in seconds from timestampAtCreation, the session start. The first sample is at 541.318700 s. The timestamps skip 407 sample(s) in 397 gap(s) and repeat 401 time(s), so each sample's own timestamp is stored. Gaps are left unfilled and a repeated timestamp is kept as recorded.
+Converted 0236HS7_0237HS8_20260512_163836.rec -> /vol/storage/ember/ash-work/ember-standardized/000547/sub-0236/sub-0236_ses-20260512T163836_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0237/sub-0237_ses-20260512T163836_behavior+ecephys.nwb, /vol/storage/ember/ash-work/ember-standardized/000547/sub-0236/sub-0236_ses-20260512T163836calibration_image.nwb
+Converted 1, skipped 0, failed 0 of 1 recording(s)
