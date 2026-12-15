@@ -607,10 +607,10 @@
       "uploaded": true
     },
     "0236HS7_0237HS8_20260428_131255.rec": {
-      "converted_at": null,
-      "script_sha256": "f3e46bf11ef874cf06765f79a5116067e06ef2e680527e839bdafa6ced69ddd6",
+      "converted_at": "2026-12-15T02:57:28+00:00",
+      "script_sha256": "e2f3d47f1f7d0313d62b79f132f64ef56f07568a05018440d6f1f8f504fabd61",
       "source_path": "sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.28.2026/Session_1/0236HS7_0237HS8_20260428_131255.rec",
-      "uploaded": true
+      "uploaded": false
     },
     "0236HS7_0237HS8_20260428_161814.rec": {
       "converted_at": null,
@@ -643,7 +643,7 @@
       "uploaded": true
     }
   },
-  "last_run_at": "2026-12-15T01:50:56+00:00",
+  "last_run_at": "2026-12-15T02:57:28+00:00",
   "script_sha256": "e2f3d47f1f7d0313d62b79f132f64ef56f07568a05018440d6f1f8f504fabd61",
   "unconverted": {
     "0236HS3_0237HS4_20260331_101851.rec": {
@@ -662,5 +662,5 @@
       "reason": "no merged ephys file at /vol/storage/ember/ash-work/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.01.2026/0236HS3_0237HS4_20260401_130419.rec/0236HS3/0236HS3_0237HS4_20260401_130419_0236HS3_merged.rec, /vol/storage/ember/ash-work/ember-incoming/000480/sourcedata/raw/Ferret_Hyperscanning/0236-0237/04.01.2026/0236HS3_0237HS4_20260401_130419.rec/0237HS4/0236HS3_0237HS4_20260401_130419_0237HS4_merged.rec"
     }
   },
-  "upload_pending": false
+  "upload_pending": true
 }
