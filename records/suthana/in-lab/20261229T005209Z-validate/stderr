@@ -1,0 +1,4 @@
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+2026-12-29 00:52:17,482 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-29 00:52:27,725 [    INFO] Validation companion saved to /home/cbaker/.local/state/dandi-cli/log/2026.12.29-00.52.13Z-1393263_validation.jsonl
+2026-12-29 00:52:27,726 [    INFO] Logs saved in /home/cbaker/.local/state/dandi-cli/log/2026.12.29-00.52.13Z-1393263.log
