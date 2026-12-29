@@ -1,0 +1,7 @@
+{
+  "attempt": 1,
+  "image": "docker://ghcr.io/brain-bbqs/dandi-cli@sha256:3f00a635afd9e4985181f8800c707a442d32755bc0439be157ac9c0f7184d111",
+  "project": "suthana/in-lab",
+  "standardized_dandiset_id": "000531",
+  "step": "upload"
+}
