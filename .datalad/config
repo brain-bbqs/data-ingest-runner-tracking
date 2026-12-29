@@ -21,7 +21,7 @@
 	image = envs/suthana-in-lab-r61mh135106-ingest.sif
 	cmdexec = duct --fail-time 0 apptainer exec --cleanenv {img} {cmd}
 [datalad "containers.suthana-seeber-2024-r61mh135106-ingest"]
-	updateurl = docker://ghcr.io/brain-bbqs/suthana-seeber-2024-r61mh135106-ingest@sha256:1ff662764846bb2f68aa109d448cc932aaae29918084386ce66b176e8cceddb6
+	updateurl = docker://ghcr.io/brain-bbqs/suthana-seeber-2024-r61mh135106-ingest@sha256:10e76d660636d9121e05f19c4c8a0cd83460397ba9acdb16c1420dd47ab3930e
 	image = envs/suthana-seeber-2024-r61mh135106-ingest.sif
 	cmdexec = duct --fail-time 0 apptainer exec --cleanenv {img} {cmd}
 [datalad "containers.zhang-ferret-hyperscanning-r34da061924-ingest"]
