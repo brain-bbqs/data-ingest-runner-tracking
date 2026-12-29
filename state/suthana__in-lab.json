@@ -4,11 +4,11 @@
       "converted_at": "2026-12-29T00:52:05+00:00",
       "script_sha256": "8b3cfea0476f20e29ef8acb9e2582c19d2e26c72e94b2a83e3e57d55fb09350f",
       "source_path": "sourcedata/raw/Suthana-R61MH135106_In-Lab",
-      "uploaded": false
+      "uploaded": true
     }
   },
   "last_run_at": "2026-12-29T00:52:05+00:00",
   "script_sha256": "8b3cfea0476f20e29ef8acb9e2582c19d2e26c72e94b2a83e3e57d55fb09350f",
   "unconverted": {},
-  "upload_pending": true
+  "upload_pending": false
 }
